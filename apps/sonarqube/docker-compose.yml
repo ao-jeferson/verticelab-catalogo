@@ -1,0 +1,18 @@
+# SonarQube: gerado por verticelab-catalogo. Não edite aqui: a próxima verificação sobrescreve.
+# Versão atual da imagem: 24.04
+services:
+  sonarqube:
+    image: sonarqube:latest
+    container_name: sonarqube
+    restart: unless-stopped
+    environment:
+      TZ: "America/Sao_Paulo"
+      PUID: "1000"
+      PGID: "1000"
+    volumes:
+      - /srv/stacks/sonarqube/data:/opt/sonarqube/data
+      - /srv/stacks/sonarqube/extensions:/opt/sonarqube/extensions
+      - /srv/stacks/sonarqube/logs:/opt/sonarqube/logs
+      - /srv/stacks/sonarqube/temp:/opt/sonarqube/temp
+    ports:
+      - "9000:9000"

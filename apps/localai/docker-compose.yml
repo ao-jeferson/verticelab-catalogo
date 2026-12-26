@@ -1,0 +1,18 @@
+# LocalAI: gerado por verticelab-catalogo. Não edite aqui: a próxima verificação sobrescreve.
+# Versão atual da imagem: v5.3.1
+services:
+  localai:
+    image: localai/localai:latest
+    container_name: localai
+    restart: unless-stopped
+    environment:
+      TZ: "America/Sao_Paulo"
+      PUID: "1000"
+      PGID: "1000"
+    volumes:
+      - /srv/stacks/localai/models:/models
+      - /srv/stacks/localai/backends:/backends
+      - /srv/stacks/localai/configuration:/configuration
+      - /srv/stacks/localai/data:/data
+    ports:
+      - "8080:8080"

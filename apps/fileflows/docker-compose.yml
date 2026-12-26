@@ -1,0 +1,18 @@
+# FileFlows: gerado por verticelab-catalogo. Não edite aqui: a próxima verificação sobrescreve.
+# Versão atual da imagem: 26.12.3.9081
+services:
+  fileflows:
+    image: revenz/fileflows:latest
+    container_name: fileflows
+    restart: unless-stopped
+    environment:
+      TZ: "America/Sao_Paulo"
+      PUID: "1000"
+      PGID: "1000"
+    volumes:
+      - /srv/stacks/fileflows/Data:/app/Data
+      - /srv/stacks/fileflows/Logs:/app/Logs
+      - /srv/stacks/fileflows/common:/app/common
+      - /srv/stacks/fileflows/temp:/temp
+    ports:
+      - "5000:5000"

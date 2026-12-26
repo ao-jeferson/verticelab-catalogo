@@ -1,0 +1,16 @@
+# Adguard Home: gerado por verticelab-catalogo. Não edite aqui: a próxima verificação sobrescreve.
+# Versão atual da imagem: v1.0.3
+services:
+  adguard-home:
+    image: adguard/adguardhome:latest
+    container_name: adguard-home
+    restart: unless-stopped
+    environment:
+      TZ: "America/Sao_Paulo"
+      PUID: "1000"
+      PGID: "1000"
+    volumes:
+      - /srv/stacks/adguard-home/conf:/opt/adguardhome/conf
+      - /srv/stacks/adguard-home/work:/opt/adguardhome/work
+    ports:
+      - "3000:3000"

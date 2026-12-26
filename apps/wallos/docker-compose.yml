@@ -1,0 +1,16 @@
+# Wallos: gerado por verticelab-catalogo. Não edite aqui: a próxima verificação sobrescreve.
+# Versão atual da imagem: 6.2.1
+services:
+  wallos:
+    image: bellamy/wallos:latest
+    container_name: wallos
+    restart: unless-stopped
+    environment:
+      TZ: "America/Sao_Paulo"
+      PUID: "1000"
+      PGID: "1000"
+    volumes:
+      - /srv/stacks/wallos/db:/var/www/html/db
+      - /srv/stacks/wallos/logos:/var/www/html/images/uploads/logos
+    ports:
+      - "8080:80"

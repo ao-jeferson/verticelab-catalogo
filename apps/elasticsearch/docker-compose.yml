@@ -1,0 +1,15 @@
+# Elasticsearch: gerado por verticelab-catalogo. Não edite aqui: a próxima verificação sobrescreve.
+# Versão atual da imagem: 9.5.3
+services:
+  elasticsearch:
+    image: elasticsearch:9.5.3
+    container_name: elasticsearch
+    restart: unless-stopped
+    environment:
+      TZ: "America/Sao_Paulo"
+      PUID: "1000"
+      PGID: "1000"
+    volumes:
+      - /srv/stacks/elasticsearch/data:/usr/share/elasticsearch/data
+    ports:
+      - "9200:9200"

@@ -1,0 +1,16 @@
+# LibreChat: gerado por verticelab-catalogo. Não edite aqui: a próxima verificação sobrescreve.
+services:
+  librechat:
+    image: ghcr.io/danny-avila/librechat:latest
+    container_name: librechat
+    restart: unless-stopped
+    environment:
+      TZ: "America/Sao_Paulo"
+      PUID: "1000"
+      PGID: "1000"
+    volumes:
+      - /srv/stacks/librechat/logs:/app/api/logs
+      - /srv/stacks/librechat/images:/app/client/public/images
+      - /srv/stacks/librechat/uploads:/app/uploads
+    ports:
+      - "3080:3080"

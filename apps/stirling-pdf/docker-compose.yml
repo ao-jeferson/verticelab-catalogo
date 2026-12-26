@@ -1,0 +1,17 @@
+# Stirling PDF: gerado por verticelab-catalogo. Não edite aqui: a próxima verificação sobrescreve.
+# Versão atual da imagem: 3.6.3
+services:
+  stirling-pdf:
+    image: stirlingtools/stirling-pdf:latest
+    container_name: stirling-pdf
+    restart: unless-stopped
+    environment:
+      TZ: "America/Sao_Paulo"
+      PUID: "1000"
+      PGID: "1000"
+    volumes:
+      - /srv/stacks/stirling-pdf/configs:/configs
+      - /srv/stacks/stirling-pdf/logs:/logs
+      - /srv/stacks/stirling-pdf/pipeline:/pipeline
+    ports:
+      - "8080:8080"

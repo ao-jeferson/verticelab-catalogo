@@ -1,0 +1,15 @@
+# Manyfold: gerado por verticelab-catalogo. Não edite aqui: a próxima verificação sobrescreve.
+services:
+  manyfold:
+    image: lscr.io/linuxserver/manyfold:latest
+    container_name: manyfold
+    restart: unless-stopped
+    environment:
+      TZ: "America/Sao_Paulo"
+      PUID: "1000"
+      PGID: "1000"
+    volumes:
+      - /srv/stacks/manyfold/config:/config
+      - /srv/stacks/manyfold/libraries:/libraries
+    ports:
+      - "3214:3214"

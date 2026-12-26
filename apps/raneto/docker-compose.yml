@@ -1,0 +1,14 @@
+# Raneto: gerado por verticelab-catalogo. Não edite aqui: a próxima verificação sobrescreve.
+services:
+  raneto:
+    image: lscr.io/linuxserver/raneto:latest
+    container_name: raneto
+    restart: unless-stopped
+    environment:
+      TZ: "America/Sao_Paulo"
+      PUID: "1000"
+      PGID: "1000"
+    volumes:
+      - /srv/stacks/raneto/config:/config
+    ports:
+      - "3000:3000"

@@ -1,0 +1,15 @@
+# XWiki: gerado por verticelab-catalogo. Não edite aqui: a próxima verificação sobrescreve.
+# Versão atual da imagem: 26.04
+services:
+  xwiki:
+    image: xwiki:latest
+    container_name: xwiki
+    restart: unless-stopped
+    environment:
+      TZ: "America/Sao_Paulo"
+      PUID: "1000"
+      PGID: "1000"
+    volumes:
+      - /srv/stacks/xwiki/xwiki:/usr/local/xwiki
+    ports:
+      - "8080:8080"

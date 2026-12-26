@@ -1,0 +1,15 @@
+# Nginx Proxy Manager: gerado por verticelab-catalogo. Não edite aqui: a próxima verificação sobrescreve.
+services:
+  nginx-proxy-manager:
+    image: jc21/nginx-proxy-manager:latest
+    container_name: nginx-proxy-manager
+    restart: unless-stopped
+    environment:
+      TZ: "America/Sao_Paulo"
+      PUID: "1000"
+      PGID: "1000"
+    volumes:
+      - /srv/stacks/nginx-proxy-manager/data:/data
+      - /srv/stacks/nginx-proxy-manager/letsencrypt:/etc/letsencrypt
+    ports:
+      - "8080:81"

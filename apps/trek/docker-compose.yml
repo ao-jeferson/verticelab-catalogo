@@ -1,0 +1,16 @@
+# TREK: gerado por verticelab-catalogo. Não edite aqui: a próxima verificação sobrescreve.
+# Versão atual da imagem: 5.3.0
+services:
+  trek:
+    image: mauriceboe/trek:latest
+    container_name: trek
+    restart: unless-stopped
+    environment:
+      TZ: "America/Sao_Paulo"
+      PUID: "1000"
+      PGID: "1000"
+    volumes:
+      - /srv/stacks/trek/data:/app/data
+      - /srv/stacks/trek/uploads:/app/uploads
+    ports:
+      - "3000:3000"

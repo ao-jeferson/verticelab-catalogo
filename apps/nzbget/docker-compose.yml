@@ -1,0 +1,15 @@
+# NZBGet: gerado por verticelab-catalogo. Não edite aqui: a próxima verificação sobrescreve.
+services:
+  nzbget:
+    image: lscr.io/linuxserver/nzbget:latest
+    container_name: nzbget
+    restart: unless-stopped
+    environment:
+      TZ: "America/Sao_Paulo"
+      PUID: "1000"
+      PGID: "1000"
+    volumes:
+      - /srv/stacks/nzbget/config:/config
+      - /srv/stacks/nzbget/downloads:/downloads
+    ports:
+      - "6789:6789"

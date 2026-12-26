@@ -1,0 +1,14 @@
+# ROMarr: gerado por verticelab-catalogo. Não edite aqui: a próxima verificação sobrescreve.
+services:
+  romarr:
+    image: ghcr.io/blizzhacker/romarr:latest
+    container_name: romarr
+    restart: unless-stopped
+    environment:
+      TZ: "America/Sao_Paulo"
+      PUID: "1000"
+      PGID: "1000"
+    volumes:
+      - /srv/stacks/romarr/config:/config
+    ports:
+      - "6868:6868"

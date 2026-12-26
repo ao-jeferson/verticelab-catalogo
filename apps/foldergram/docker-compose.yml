@@ -1,0 +1,17 @@
+# Foldergram: gerado por verticelab-catalogo. Não edite aqui: a próxima verificação sobrescreve.
+services:
+  foldergram:
+    image: ghcr.io/foldergram/foldergram:latest
+    container_name: foldergram
+    restart: unless-stopped
+    environment:
+      TZ: "America/Sao_Paulo"
+      PUID: "1000"
+      PGID: "1000"
+    volumes:
+      - /srv/stacks/foldergram/db:/app/data/db
+      - /srv/stacks/foldergram/gallery:/app/data/gallery
+      - /srv/stacks/foldergram/previews:/app/data/previews
+      - /srv/stacks/foldergram/thumbnails:/app/data/thumbnails
+    ports:
+      - "4141:4141"

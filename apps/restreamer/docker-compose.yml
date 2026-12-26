@@ -1,0 +1,15 @@
+# Restreamer: gerado por verticelab-catalogo. Não edite aqui: a próxima verificação sobrescreve.
+services:
+  restreamer:
+    image: datarhei/restreamer:latest
+    container_name: restreamer
+    restart: unless-stopped
+    environment:
+      TZ: "America/Sao_Paulo"
+      PUID: "1000"
+      PGID: "1000"
+    volumes:
+      - /srv/stacks/restreamer/config:/core/config
+      - /srv/stacks/restreamer/data:/core/data
+    ports:
+      - "8080:8080"

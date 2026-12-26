@@ -1,0 +1,16 @@
+# Pingvin Share: gerado por verticelab-catalogo. Não edite aqui: a próxima verificação sobrescreve.
+# Versão atual da imagem: v1.13.0
+services:
+  pingvin-share:
+    image: stonith404/pingvin-share:latest
+    container_name: pingvin-share
+    restart: unless-stopped
+    environment:
+      TZ: "America/Sao_Paulo"
+      PUID: "1000"
+      PGID: "1000"
+    volumes:
+      - /srv/stacks/pingvin-share/data:/opt/app/backend/data
+      - /srv/stacks/pingvin-share/img:/opt/app/frontend/public/img
+    ports:
+      - "3000:3000"

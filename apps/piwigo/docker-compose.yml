@@ -1,0 +1,15 @@
+# Piwigo: gerado por verticelab-catalogo. Não edite aqui: a próxima verificação sobrescreve.
+services:
+  piwigo:
+    image: lscr.io/linuxserver/piwigo:latest
+    container_name: piwigo
+    restart: unless-stopped
+    environment:
+      TZ: "America/Sao_Paulo"
+      PUID: "1000"
+      PGID: "1000"
+    volumes:
+      - /srv/stacks/piwigo/config:/config
+      - /srv/stacks/piwigo/gallery:/gallery
+    ports:
+      - "8080:80"

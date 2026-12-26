@@ -1,0 +1,15 @@
+# Frigate: gerado por verticelab-catalogo. Não edite aqui: a próxima verificação sobrescreve.
+services:
+  frigate:
+    image: ghcr.io/blakeblackshear/frigate:stable
+    container_name: frigate
+    restart: unless-stopped
+    environment:
+      TZ: "America/Sao_Paulo"
+      PUID: "1000"
+      PGID: "1000"
+    volumes:
+      - /srv/stacks/frigate/config:/config
+      - /srv/stacks/frigate/frigate:/media/frigate
+    ports:
+      - "8971:8971"

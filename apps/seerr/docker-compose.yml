@@ -1,0 +1,14 @@
+# Seerr: gerado por verticelab-catalogo. Não edite aqui: a próxima verificação sobrescreve.
+services:
+  seerr:
+    image: ghcr.io/seerr-team/seerr:latest
+    container_name: seerr
+    restart: unless-stopped
+    environment:
+      TZ: "America/Sao_Paulo"
+      PUID: "1000"
+      PGID: "1000"
+    volumes:
+      - /srv/stacks/seerr/config:/app/config
+    ports:
+      - "5055:5055"

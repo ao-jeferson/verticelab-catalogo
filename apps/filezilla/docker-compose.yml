@@ -1,0 +1,14 @@
+# FileZilla: gerado por verticelab-catalogo. Não edite aqui: a próxima verificação sobrescreve.
+services:
+  filezilla:
+    image: lscr.io/linuxserver/filezilla:latest
+    container_name: filezilla
+    restart: unless-stopped
+    environment:
+      TZ: "America/Sao_Paulo"
+      PUID: "1000"
+      PGID: "1000"
+    volumes:
+      - /srv/stacks/filezilla/config:/config
+    ports:
+      - "3000:3000"

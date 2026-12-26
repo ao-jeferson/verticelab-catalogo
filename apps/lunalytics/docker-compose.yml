@@ -1,0 +1,15 @@
+# Lunalytics: gerado por verticelab-catalogo. Não edite aqui: a próxima verificação sobrescreve.
+services:
+  lunalytics:
+    image: ksjaay/lunalytics:latest
+    container_name: lunalytics
+    restart: unless-stopped
+    environment:
+      TZ: "America/Sao_Paulo"
+      PUID: "1000"
+      PGID: "1000"
+    volumes:
+      - /srv/stacks/lunalytics/data:/app/data
+      - /srv/stacks/lunalytics/logs:/app/logs
+    ports:
+      - "2308:2308"

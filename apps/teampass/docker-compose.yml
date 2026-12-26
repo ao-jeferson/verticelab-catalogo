@@ -1,0 +1,19 @@
+# Teampass: gerado por verticelab-catalogo. Não edite aqui: a próxima verificação sobrescreve.
+# Versão atual da imagem: 3.2.5.2
+services:
+  teampass:
+    image: teampass/teampass:latest
+    container_name: teampass
+    restart: unless-stopped
+    environment:
+      TZ: "America/Sao_Paulo"
+      PUID: "1000"
+      PGID: "1000"
+    volumes:
+      - /srv/stacks/teampass/secrets:/var/www/html/secrets
+      - /srv/stacks/teampass/config:/var/www/html/storage/config
+      - /srv/stacks/teampass/files:/var/www/html/storage/files
+      - /srv/stacks/teampass/sk:/var/www/html/storage/sk
+      - /srv/stacks/teampass/upload:/var/www/html/storage/upload
+    ports:
+      - "8080:80"

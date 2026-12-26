@@ -1,0 +1,17 @@
+# openHAB: gerado por verticelab-catalogo. Não edite aqui: a próxima verificação sobrescreve.
+# Versão atual da imagem: 5.3.0
+services:
+  openhab:
+    image: openhab/openhab:latest
+    container_name: openhab
+    restart: unless-stopped
+    environment:
+      TZ: "America/Sao_Paulo"
+      PUID: "1000"
+      PGID: "1000"
+    volumes:
+      - /srv/stacks/openhab/addons:/openhab/addons
+      - /srv/stacks/openhab/conf:/openhab/conf
+      - /srv/stacks/openhab/userdata:/openhab/userdata
+    ports:
+      - "8080:8080"

@@ -1,0 +1,16 @@
+# Resilio Sync: gerado por verticelab-catalogo. Não edite aqui: a próxima verificação sobrescreve.
+services:
+  resilio-sync:
+    image: lscr.io/linuxserver/resilio-sync:latest
+    container_name: resilio-sync
+    restart: unless-stopped
+    environment:
+      TZ: "America/Sao_Paulo"
+      PUID: "1000"
+      PGID: "1000"
+    volumes:
+      - /srv/stacks/resilio-sync/config:/config
+      - /srv/stacks/resilio-sync/sync:/sync
+      - /srv/stacks/resilio-sync/downloads:/downloads
+    ports:
+      - "8888:8888"

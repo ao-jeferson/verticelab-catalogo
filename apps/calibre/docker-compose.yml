@@ -1,0 +1,14 @@
+# Calibre: gerado por verticelab-catalogo. Não edite aqui: a próxima verificação sobrescreve.
+services:
+  calibre:
+    image: lscr.io/linuxserver/calibre:latest
+    container_name: calibre
+    restart: unless-stopped
+    environment:
+      TZ: "America/Sao_Paulo"
+      PUID: "1000"
+      PGID: "1000"
+    volumes:
+      - /srv/stacks/calibre/config:/config
+    ports:
+      - "3000:3000"

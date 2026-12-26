@@ -1,0 +1,17 @@
+# Apprise: gerado por verticelab-catalogo. Não edite aqui: a próxima verificação sobrescreve.
+# Versão atual da imagem: 2.4.0
+services:
+  apprise:
+    image: caronc/apprise:latest
+    container_name: apprise
+    restart: unless-stopped
+    environment:
+      TZ: "America/Sao_Paulo"
+      PUID: "1000"
+      PGID: "1000"
+    volumes:
+      - /srv/stacks/apprise/config:/config
+      - /srv/stacks/apprise/attach:/attach
+      - /srv/stacks/apprise/plugin:/plugin
+    ports:
+      - "8000:8000"

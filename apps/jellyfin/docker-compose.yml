@@ -1,0 +1,14 @@
+# Jellyfin: gerado por verticelab-catalogo. Não edite aqui: a próxima verificação sobrescreve.
+services:
+  jellyfin:
+    image: lscr.io/linuxserver/jellyfin:latest
+    container_name: jellyfin
+    restart: unless-stopped
+    environment:
+      TZ: "America/Sao_Paulo"
+      PUID: "1000"
+      PGID: "1000"
+    volumes:
+      - /srv/stacks/jellyfin/config:/config
+    ports:
+      - "8096:8096"

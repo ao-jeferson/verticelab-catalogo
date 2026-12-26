@@ -1,0 +1,14 @@
+# LibreOffice: gerado por verticelab-catalogo. Não edite aqui: a próxima verificação sobrescreve.
+services:
+  libreoffice:
+    image: lscr.io/linuxserver/libreoffice:latest
+    container_name: libreoffice
+    restart: unless-stopped
+    environment:
+      TZ: "America/Sao_Paulo"
+      PUID: "1000"
+      PGID: "1000"
+    volumes:
+      - /srv/stacks/libreoffice/config:/config
+    ports:
+      - "3000:3000"

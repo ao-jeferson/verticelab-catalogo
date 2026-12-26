@@ -1,0 +1,16 @@
+# Mylar3: gerado por verticelab-catalogo. Não edite aqui: a próxima verificação sobrescreve.
+services:
+  mylar3:
+    image: lscr.io/linuxserver/mylar3:latest
+    container_name: mylar3
+    restart: unless-stopped
+    environment:
+      TZ: "America/Sao_Paulo"
+      PUID: "1000"
+      PGID: "1000"
+    volumes:
+      - /srv/stacks/mylar3/config:/config
+      - /srv/stacks/mylar3/comics:/comics
+      - /srv/stacks/mylar3/downloads:/downloads
+    ports:
+      - "8090:8090"

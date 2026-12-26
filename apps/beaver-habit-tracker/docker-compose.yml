@@ -1,0 +1,13 @@
+# Beaver Habit Tracker: gerado por verticelab-catalogo. Não edite aqui: a próxima verificação sobrescreve.
+# Versão atual da imagem: v0.11.1
+services:
+  beaver-habit-tracker:
+    image: daya0576/beaverhabits:latest
+    container_name: beaver-habit-tracker
+    restart: unless-stopped
+    environment:
+      TZ: "America/Sao_Paulo"
+      PUID: "1000"
+      PGID: "1000"
+    ports:
+      - "8080:8080"

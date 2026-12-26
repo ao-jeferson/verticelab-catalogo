@@ -1,0 +1,15 @@
+# Node-RED: gerado por verticelab-catalogo. Não edite aqui: a próxima verificação sobrescreve.
+# As pastas precisam pertencer a 1000:1000: sudo chown -R 1000:1000 /srv/stacks/node-red
+services:
+  node-red:
+    image: nodered/node-red:latest
+    container_name: node-red
+    restart: unless-stopped
+    environment:
+      TZ: "America/Sao_Paulo"
+      PUID: "1000"
+      PGID: "1000"
+    volumes:
+      - /srv/stacks/node-red/data:/data
+    ports:
+      - "1880:1880"

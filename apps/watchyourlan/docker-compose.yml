@@ -1,0 +1,14 @@
+# WatchYourLAN: gerado por verticelab-catalogo. Não edite aqui: a próxima verificação sobrescreve.
+services:
+  watchyourlan:
+    image: aceberg/watchyourlan:latest
+    container_name: watchyourlan
+    restart: unless-stopped
+    environment:
+      TZ: "America/Sao_Paulo"
+      PUID: "1000"
+      PGID: "1000"
+    volumes:
+      - /srv/stacks/watchyourlan/WatchYourLAN:/data/WatchYourLAN
+    ports:
+      - "8840:8840"

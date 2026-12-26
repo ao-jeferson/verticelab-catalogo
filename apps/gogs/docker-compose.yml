@@ -1,0 +1,15 @@
+# Gogs: gerado por verticelab-catalogo. Não edite aqui: a próxima verificação sobrescreve.
+services:
+  gogs:
+    image: gogs/gogs:latest
+    container_name: gogs
+    restart: unless-stopped
+    environment:
+      TZ: "America/Sao_Paulo"
+      PUID: "1000"
+      PGID: "1000"
+    volumes:
+      - /srv/stacks/gogs/backup:/backup
+      - /srv/stacks/gogs/data:/data
+    ports:
+      - "3000:3000"

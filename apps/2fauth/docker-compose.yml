@@ -1,0 +1,16 @@
+# 2FAuth: gerado por verticelab-catalogo. Não edite aqui: a próxima verificação sobrescreve.
+# Versão atual da imagem: 10.0.0
+# As pastas precisam pertencer a 1000:1000: sudo chown -R 1000:1000 /srv/stacks/2fauth
+services:
+  2fauth:
+    image: 2fauth/2fauth:latest
+    container_name: 2fauth
+    restart: unless-stopped
+    environment:
+      TZ: "America/Sao_Paulo"
+      PUID: "1000"
+      PGID: "1000"
+    volumes:
+      - /srv/stacks/2fauth/2fauth:/2fauth
+    ports:
+      - "8000:8000"

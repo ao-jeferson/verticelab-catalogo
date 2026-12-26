@@ -1,0 +1,43 @@
+name: Atualizar catálogo
+
+on:
+  schedule:
+    - cron: "17 6 * * *" # 3h17 em São Paulo
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["fontes/**", "gerador/**"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: atualizar
+
+jobs:
+  atualizar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install pyyaml==6.0.2
+      - name: Verificar selfh.st e registros
+        run: python3 gerador/gerar.py
+      - name: Testar o que foi gerado
+        run: python3 -m unittest discover testes
+      - name: Conferir com o Docker Compose
+        run: |
+          find apps -name docker-compose.yml -print0 | xargs -0 -P 4 -I{} \
+            sh -c 'docker compose -f "$1" config --quiet --no-interpolate || { echo "Recusado: $1"; exit 1; }' _ {}
+      - name: Gravar as mudanças
+        run: |
+          git add -A
+          if git diff --cached --quiet; then echo "Nada mudou."; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "chore: atualiza o catálogo"
+          git pull --rebase origin main
+          git push

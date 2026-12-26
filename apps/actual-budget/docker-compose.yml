@@ -1,0 +1,14 @@
+# Actual Budget: gerado por verticelab-catalogo. Não edite aqui: a próxima verificação sobrescreve.
+services:
+  actual-budget:
+    image: actualbudget/actual-server:latest
+    container_name: actual-budget
+    restart: unless-stopped
+    environment:
+      TZ: "America/Sao_Paulo"
+      PUID: "1000"
+      PGID: "1000"
+    volumes:
+      - /srv/stacks/actual-budget/data:/data
+    ports:
+      - "5006:5006"

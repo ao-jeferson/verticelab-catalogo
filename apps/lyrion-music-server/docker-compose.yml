@@ -1,0 +1,15 @@
+# Lyrion Music Server: gerado por verticelab-catalogo. Não edite aqui: a próxima verificação sobrescreve.
+services:
+  lyrion-music-server:
+    image: lmscommunity/lyrionmusicserver:latest
+    container_name: lyrion-music-server
+    restart: unless-stopped
+    environment:
+      TZ: "America/Sao_Paulo"
+      PUID: "1000"
+      PGID: "1000"
+    volumes:
+      - /srv/stacks/lyrion-music-server/config:/config
+      - /srv/stacks/lyrion-music-server/playlist:/playlist
+    ports:
+      - "9000:9000"

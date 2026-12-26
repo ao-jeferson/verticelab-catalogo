@@ -1,0 +1,15 @@
+# DDNS Updater: gerado por verticelab-catalogo. Não edite aqui: a próxima verificação sobrescreve.
+# As pastas precisam pertencer a 1000:1000: sudo chown -R 1000:1000 /srv/stacks/ddns-updater
+services:
+  ddns-updater:
+    image: qmcgaw/ddns-updater:latest
+    container_name: ddns-updater
+    restart: unless-stopped
+    environment:
+      TZ: "America/Sao_Paulo"
+      PUID: "1000"
+      PGID: "1000"
+    volumes:
+      - /srv/stacks/ddns-updater/data:/updater/data
+    ports:
+      - "8000:8000"

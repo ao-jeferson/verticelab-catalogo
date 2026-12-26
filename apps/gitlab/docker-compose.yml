@@ -1,0 +1,17 @@
+# GitLab: gerado por verticelab-catalogo. Não edite aqui: a próxima verificação sobrescreve.
+# Versão atual da imagem: 24.04
+services:
+  gitlab:
+    image: gitlab/gitlab-ce:latest
+    container_name: gitlab
+    restart: unless-stopped
+    environment:
+      TZ: "America/Sao_Paulo"
+      PUID: "1000"
+      PGID: "1000"
+    volumes:
+      - /srv/stacks/gitlab/etc-gitlab:/etc/gitlab
+      - /srv/stacks/gitlab/var-log-gitlab:/var/log/gitlab
+      - /srv/stacks/gitlab/var-opt-gitlab:/var/opt/gitlab
+    ports:
+      - "8080:80"

@@ -1,0 +1,16 @@
+# Healthchecks: gerado por verticelab-catalogo. Não edite aqui: a próxima verificação sobrescreve.
+services:
+  healthchecks:
+    image: lscr.io/linuxserver/healthchecks:latest
+    container_name: healthchecks
+    restart: unless-stopped
+    environment:
+      TZ: "America/Sao_Paulo"
+      PUID: "1000"
+      PGID: "1000"
+      SITE_ROOT: "${APP_URL:-http://localhost:8000}"
+      SITE_NAME: "Healthchecks"
+    volumes:
+      - /srv/stacks/healthchecks/config:/config
+    ports:
+      - "8000:8000"

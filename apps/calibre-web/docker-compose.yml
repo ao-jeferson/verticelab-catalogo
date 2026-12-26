@@ -1,0 +1,15 @@
+# Calibre-Web: gerado por verticelab-catalogo. Não edite aqui: a próxima verificação sobrescreve.
+services:
+  calibre-web:
+    image: lscr.io/linuxserver/calibre-web:latest
+    container_name: calibre-web
+    restart: unless-stopped
+    environment:
+      TZ: "America/Sao_Paulo"
+      PUID: "1000"
+      PGID: "1000"
+    volumes:
+      - /srv/stacks/calibre-web/config:/config
+      - /srv/stacks/calibre-web/books:/books
+    ports:
+      - "8083:8083"
