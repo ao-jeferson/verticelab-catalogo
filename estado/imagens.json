@@ -5078,9 +5078,9 @@
   "versao": "v4.3.5"
  },
  "ghcr.io/windmill-labs/windmill:latest": {
-  "digest": "sha256:4b10519b5b40042e0cf543c0a8b12ba64f9f8fa880249da27df96d12dd5bd847",
+  "digest": "sha256:e2482e80e46d81d180d260466655a73a6da44e04e542717818213109541fb409",
   "leitor": 2,
-  "lido": "sha256:4b10519b5b40042e0cf543c0a8b12ba64f9f8fa880249da27df96d12dd5bd847",
+  "lido": "sha256:e2482e80e46d81d180d260466655a73a6da44e04e542717818213109541fb409",
   "pastas": [],
   "portas": [
    8000

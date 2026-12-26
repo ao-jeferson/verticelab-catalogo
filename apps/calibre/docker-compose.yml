@@ -1,5 +1,6 @@
 # Calibre: gerado por verticelab-catalogo. Não edite aqui: a próxima verificação sobrescreve.
 # Versão atual da imagem: v9.21.0-ls440
+# Abra por https://IP-DO-SERVIDOR:8080. O certificado é do próprio app, e o navegador avisa.
 services:
   calibre:
     image: lscr.io/linuxserver/calibre:latest
@@ -14,4 +15,4 @@ services:
     volumes:
       - /srv/stacks/calibre/config:/config
     ports:
-      - "8080:8080"
+      - "8080:8181"
