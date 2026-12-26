@@ -49,6 +49,8 @@ def build(app: dict) -> str:
         out.append(f"# Versão atual da imagem: {app['version']}")
     if app.get("user"):
         out.append(f"# As pastas precisam pertencer a {app['user']}: sudo chown -R {app['user']} {STACKS_DIR}/{app_id}")
+    if "volumes" not in app:
+        out.append("# ATENÇÃO: não se sabe onde este app guarda dados. Confira na documentação e ligue a pasta, ou eles se perdem ao atualizar.")
     out += ["services:", f"  {app_id}:", f"    image: {app['image']}", f"    container_name: {app_id}", "    restart: unless-stopped"]
     out.append("    environment:")
     out += [f"      {name}: {_quoted(value)}" for name, value in BASE_ENV]

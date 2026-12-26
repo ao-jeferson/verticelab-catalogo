@@ -48,7 +48,7 @@ class Estado(unittest.TestCase):
 
     def test_sem_mudanca_nao_le_a_imagem_de_novo(self):
         with mock.patch.object(registro, "digest", return_value="d"), mock.patch.object(registro, "config") as config:
-            gerar.check_image("a:1", {"digest": "d", "lido": "d"})
+            gerar.check_image("a:1", {"digest": "d", "lido": "d", "leitor": registro.READER})
         config.assert_not_called()
 
     def test_versao_antiga_nao_aparece_com_digest_novo(self):
@@ -88,6 +88,12 @@ class Compose(unittest.TestCase):
         self.assertEqual(service["environment"]["C"], "a$$b")
         self.assertEqual(service["volumes"], ["/srv/stacks/x/a-data:/a/data", "/srv/stacks/x/b-data:/b/data"])
         self.assertEqual((service["ports"], service["command"]), (["8080:80"], ["serve", "--a"]))
+
+
+    def test_avisa_quando_nao_sabe_a_pasta_de_dados(self):
+        app = {"id": "x", "name": "X", "image": "a/x:1", "port": 80}
+        self.assertIn("ATENÇÃO", compose.build(app))
+        self.assertNotIn("ATENÇÃO", compose.build({**app, "volumes": []}))
 
 
 class Publicado(unittest.TestCase):

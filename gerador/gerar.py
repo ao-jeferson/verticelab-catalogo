@@ -124,9 +124,9 @@ def check_image(image: str, old: dict) -> dict:
     except registro.Unavailable:
         return old
     new = {k: v for k, v in old.items() if k != "falhas"} | {"digest": current}
-    if old.get("lido") != current:
+    if old.get("lido") != current or old.get("leitor") != registro.READER:
         try:
-            new |= registro.config(image, current) | {"lido": current}
+            new |= registro.config(image, current) | {"lido": current, "leitor": registro.READER}
         except (registro.Missing, registro.Unavailable):
             pass  # tenta de novo na próxima execução, porque `lido` ficou diferente de `digest`
     return new

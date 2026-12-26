@@ -9,6 +9,7 @@ import urllib.request
 INDEX = ("application/vnd.oci.image.index.v1+json", "application/vnd.docker.distribution.manifest.list.v2+json")
 MANIFEST = ("application/vnd.oci.image.manifest.v1+json", "application/vnd.docker.distribution.manifest.v2+json")
 AGENT = "verticelab-catalogo"
+READER = 2  # aumente quando config() passar a ler algo diferente: as imagens são lidas de novo
 # lscr.io só redireciona para o ghcr.io, onde o LinuxServer publica.
 MIRRORS = {"docker.io": "registry-1.docker.io", "lscr.io": "ghcr.io"}
 
@@ -126,6 +127,9 @@ def config(image: str, ref: str) -> dict:
         raise Unavailable("resposta inesperada") from None
     labels = cfg.get("Labels") or {}
     version = str(labels.get("org.opencontainers.image.version") or "").strip()
+    # O Ubuntu deixa a versão dele nas imagens que partem dele, e alguns projetos usam o commit.
+    if labels.get("org.opencontainers.image.ref.name") == "ubuntu" or re.fullmatch(r"[0-9a-f]{40}", version):
+        version = ""
     return {
         "versao": version if re.fullmatch(r"[\w.+-]{1,60}", version) and re.search(r"\d", version) else "",
         "portas": sorted(int(p.split("/")[0]) for p in cfg.get("ExposedPorts") or {} if re.fullmatch(r"\d+(/tcp)?", p)),
