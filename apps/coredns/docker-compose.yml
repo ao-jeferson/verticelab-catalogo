@@ -1,4 +1,5 @@
 # CoreDNS: gerado por verticelab-catalogo. Não edite aqui: a próxima verificação sobrescreve.
+# ATENÇÃO: não se sabe onde este app guarda dados. Confira na documentação e ligue a pasta, ou eles se perdem ao atualizar.
 services:
   coredns:
     image: coredns/coredns:latest

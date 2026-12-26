@@ -1,5 +1,6 @@
 # Note Mark: gerado por verticelab-catalogo. Não edite aqui: a próxima verificação sobrescreve.
 # Versão atual da imagem: 1
+# ATENÇÃO: não se sabe onde este app guarda dados. Confira na documentação e ligue a pasta, ou eles se perdem ao atualizar.
 services:
   note-mark:
     image: ghcr.io/enchant97/note-mark:latest

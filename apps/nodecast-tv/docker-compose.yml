@@ -1,5 +1,6 @@
 # nodecast-tv: gerado por verticelab-catalogo. Não edite aqui: a próxima verificação sobrescreve.
 # Versão atual da imagem: 2.2.8
+# ATENÇÃO: não se sabe onde este app guarda dados. Confira na documentação e ligue a pasta, ou eles se perdem ao atualizar.
 services:
   nodecast-tv:
     image: ghcr.io/technomancer702/nodecast-tv:latest

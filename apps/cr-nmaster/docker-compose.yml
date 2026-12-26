@@ -1,5 +1,6 @@
 # Cr*nMaster: gerado por verticelab-catalogo. Não edite aqui: a próxima verificação sobrescreve.
 # Versão atual da imagem: 2.5.1-amd64
+# ATENÇÃO: não se sabe onde este app guarda dados. Confira na documentação e ligue a pasta, ou eles se perdem ao atualizar.
 services:
   cr-nmaster:
     image: ghcr.io/fccview/cronmaster:latest

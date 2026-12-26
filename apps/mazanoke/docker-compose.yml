@@ -1,5 +1,6 @@
 # Mazanoke: gerado por verticelab-catalogo. Não edite aqui: a próxima verificação sobrescreve.
 # Versão atual da imagem: v1.1.7
+# ATENÇÃO: não se sabe onde este app guarda dados. Confira na documentação e ligue a pasta, ou eles se perdem ao atualizar.
 services:
   mazanoke:
     image: ghcr.io/civilblur/mazanoke:latest

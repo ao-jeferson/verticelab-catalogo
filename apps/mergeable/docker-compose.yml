@@ -1,5 +1,5 @@
 # Mergeable: gerado por verticelab-catalogo. Não edite aqui: a próxima verificação sobrescreve.
-# Versão atual da imagem: 8afbafc3c13b17f39a9686368b0f9b62c9466ef6
+# ATENÇÃO: não se sabe onde este app guarda dados. Confira na documentação e ligue a pasta, ou eles se perdem ao atualizar.
 services:
   mergeable:
     image: ghcr.io/pvcnt/mergeable:latest

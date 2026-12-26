@@ -1,5 +1,4 @@
 # Sentry: gerado por verticelab-catalogo. Não edite aqui: a próxima verificação sobrescreve.
-# Versão atual da imagem: 39ae09db6f3c433fdc9a4a864205819164712cac
 services:
   sentry:
     image: ghcr.io/getsentry/sentry:latest

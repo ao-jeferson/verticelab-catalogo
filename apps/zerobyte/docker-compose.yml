@@ -1,5 +1,6 @@
 # Zerobyte: gerado por verticelab-catalogo. Não edite aqui: a próxima verificação sobrescreve.
 # Versão atual da imagem: v0.47.1
+# ATENÇÃO: não se sabe onde este app guarda dados. Confira na documentação e ligue a pasta, ou eles se perdem ao atualizar.
 services:
   zerobyte:
     image: ghcr.io/nicotsx/zerobyte:latest

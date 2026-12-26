@@ -1,5 +1,6 @@
 # JellySwarrm: gerado por verticelab-catalogo. Não edite aqui: a próxima verificação sobrescreve.
 # Versão atual da imagem: 1.0.0-linux-amd64
+# ATENÇÃO: não se sabe onde este app guarda dados. Confira na documentação e ligue a pasta, ou eles se perdem ao atualizar.
 services:
   jellyswarrm:
     image: ghcr.io/llukas22/jellyswarrm:latest
