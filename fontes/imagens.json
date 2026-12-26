@@ -27,7 +27,6 @@
   "bugsink": {"image": "bugsink/bugsink:latest"},
   "caddy": {"image": "caddy:latest", "port": 80, "volumes": ["/data"]},
   "cairn": {"image": "ghcr.io/morgankryze/cairn:latest", "port": 8080, "volumes": ["/config"]},
-  "calibre": {"image": "lscr.io/linuxserver/calibre:latest", "port": 3000, "volumes": ["/config"]},
   "caprover": {"image": "caprover/caprover:latest", "port": 3000},
   "chaptarr": {"image": "chaptarr/chaptarr:latest", "port": 8789},
   "chatwoot": {"image": "chatwoot/chatwoot:latest", "port": 3000},
