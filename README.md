@@ -9,7 +9,7 @@ O número de apps e as pendências estão em [SITUACAO.md](SITUACAO.md).
 | Caminho | Conteúdo | Quem altera |
 |---|---|---|
 | `apps/<app>/` | `docker-compose.yml` e ícone | gerador |
-| `catalogo.json` | todos os apps, em um arquivo só | gerador |
+| `catalogo.json` | todos os apps, em um arquivo só; a Loja mostra os que têm `compose` | gerador |
 | `estado/` | o que já foi lido dos registros | gerador |
 | `fontes/curados.json` | apps conferidos à mão, com descrição e variáveis | pessoas |
 | `fontes/imagens.json` | imagem, porta e pastas de outros apps | pessoas |
@@ -23,7 +23,8 @@ O GitHub Actions roda `gerador/gerar.py` às 3h17 (São Paulo) e quando `fontes/
 2. Confere cada imagem no registro e lê a versão atual.
 3. Para app sem imagem, procura `ghcr.io/<dono>/<projeto>` do repositório oficial. Só o dono publica nesse endereço, então não há palpite pelo nome.
 4. Se o compose do projeto cita outros serviços, como PostgreSQL, o app fica marcado com `needs` e não ganha compose pronto.
-5. Grava um commit só se algo mudou.
+5. Só ganha `compose`, e aparece na Loja, o app com imagem confirmada no registro e compose pronto. Se o Docker Compose recusar algum arquivo, nada é publicado. Os outros ficam contados em `SITUACAO.md`.
+6. Grava um commit só se algo mudou.
 
 Quando um registro não responde, vale o que já se sabia. Uma imagem só sai do catálogo depois de 3 verificações seguidas em que o registro diz que ela não existe.
 

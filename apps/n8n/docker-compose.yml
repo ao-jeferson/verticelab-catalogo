@@ -1,8 +1,9 @@
 # n8n: gerado por verticelab-catalogo. Não edite aqui: a próxima verificação sobrescreve.
+# Versão atual da imagem: 3.7.6
 # As pastas precisam pertencer a 1000:1000: sudo chown -R 1000:1000 /srv/stacks/n8n
 services:
   n8n:
-    image: docker.n8n.io/n8nio/n8n:latest
+    image: n8nio/n8n:latest
     container_name: n8n
     restart: unless-stopped
     environment:

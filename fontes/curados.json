@@ -978,7 +978,7 @@
   },
   "n8n": {
     "description": "Automatiza tarefas conectando serviços em um editor visual.",
-    "image": "docker.n8n.io/n8nio/n8n:latest",
+    "image": "n8nio/n8n:latest",
     "port": 5678,
     "source": "Curadoria manual do VerticeLab (o índice selfh.st não traz descrições)",
     "screenshots": [],
