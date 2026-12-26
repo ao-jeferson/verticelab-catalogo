@@ -49,6 +49,8 @@ def build(app: dict) -> str:
         out.append(f"# Versão atual da imagem: {app['version']}")
     if app.get("user"):
         out.append(f"# As pastas precisam pertencer a {app['user']}: sudo chown -R {app['user']} {STACKS_DIR}/{app_id}")
+    if app.get("https_port"):
+        out.append(f"# Abra por https://IP-DO-SERVIDOR:{port}. O certificado é do próprio app, e o navegador avisa.")
     if "volumes" not in app:
         out.append("# ATENÇÃO: não se sabe onde este app guarda dados. Confira na documentação e ligue a pasta, ou eles se perdem ao atualizar.")
     out += ["services:", f"  {app_id}:", f"    image: {app['image']}", f"    container_name: {app_id}", "    restart: unless-stopped"]
@@ -60,5 +62,5 @@ def build(app: dict) -> str:
         out += [f"      - {host}:{path}" for path, host in mounts(app_id, app["volumes"]).items()]
     if defaults.get("command"):
         out.append(f"    command: [{', '.join(_quoted(a) for a in defaults['command'].split())}]")
-    out += ["    ports:", f'      - "{port}:{app["port"]}"']
+    out += ["    ports:", f'      - "{port}:{app.get("https_port", app["port"])}"']
     return "\n".join(out) + "\n"

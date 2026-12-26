@@ -90,6 +90,11 @@ class Compose(unittest.TestCase):
         self.assertEqual((service["ports"], service["command"]), (["8080:80"], ["serve", "--a"]))
 
 
+    def test_app_que_por_ip_so_abre_em_https(self):
+        text = compose.build({"id": "x", "name": "X", "image": "a/x:1", "port": 8080, "https_port": 8181, "volumes": []})
+        self.assertEqual(yaml.safe_load(text)["services"]["x"]["ports"], ["8080:8181"])
+        self.assertIn("https://IP-DO-SERVIDOR:8080", text)
+
     def test_avisa_quando_nao_sabe_a_pasta_de_dados(self):
         app = {"id": "x", "name": "X", "image": "a/x:1", "port": 80}
         self.assertIn("ATENÇÃO", compose.build(app))

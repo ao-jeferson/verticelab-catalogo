@@ -158,6 +158,8 @@ def entry(base: dict, source: dict, origin: str, state: dict, summary: str) -> d
     port = source.get("port") or pick_port(state.get("portas", []))
     if port:
         app["port"] = port
+    if source.get("https_port"):
+        app["https_port"] = source["https_port"]  # por IP, o app só abre nesta porta, com certificado próprio
     # Sem pasta conhecida o campo não existe: quem consome sabe que precisa perguntar.
     volumes = source.get("volumes", [v.rstrip("/") for v in state.get("pastas", []) if compose.valid_path(v.rstrip("/"))] or None)
     if volumes is not None:
