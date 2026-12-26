@@ -4937,13 +4937,13 @@
  "ghcr.io/ulsklyc/yuvomi:latest": {
   "digest": "sha256:08c58894a14e2317e92c479e1d009c30bad5e486f62687716cea1676558c305f",
   "leitor": 2,
-  "lido": "sha256:9dd5d4a54eecacbfc528b03034e29d5ce080450a661b8fcd419d3eb70881268e",
+  "lido": "sha256:08c58894a14e2317e92c479e1d009c30bad5e486f62687716cea1676558c305f",
   "pastas": [],
   "portas": [
    3000
   ],
   "usuario": "",
-  "versao": "2.101.1"
+  "versao": "2.102.0"
  },
  "ghcr.io/umami-software/umami:latest": {
   "digest": "sha256:3a7d6bc4a873db874c0674fd38cddb2507d416dc7beccacd19e2d196d02222a0",
