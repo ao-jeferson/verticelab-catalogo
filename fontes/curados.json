@@ -181,6 +181,7 @@
     "description": "Organiza e converte livros digitais, com o programa completo no navegador.",
     "image": "lscr.io/linuxserver/calibre:latest",
     "port": 8080,
+    "https_port": 8181,
     "source": "Curadoria manual do VerticeLab (o índice selfh.st não traz descrições)",
     "screenshots": [],
     "volumes": [
@@ -198,7 +199,7 @@
           "required": true
         }
       ],
-      "note": "CUSTOM_USER e PASSWORD são o login da página: sem eles, quem alcançar o endereço controla o container. A imagem exige HTTPS para mostrar a tela do programa. Com domínio, isso já funciona. Só pelo IP, adicione a porta 8181 em Opções avançadas e abra https://IP-DO-SERVIDOR:8181, aceitando o aviso de certificado."
+      "note": "CUSTOM_USER e PASSWORD são o login da página: sem eles, quem alcançar o endereço controla o container. A imagem exige HTTPS para mostrar a tela do programa. Com domínio, isso já funciona. Só pelo IP, abra o endereço com https:// e aceite o aviso de certificado do navegador."
     }
   },
   "calibre-web": {
