@@ -61,6 +61,46 @@
       "/data"
     ]
   },
+  "aria2": {
+    "description": "Baixa arquivos por HTTP, FTP, torrent e magnet, com a interface AriaNg.",
+    "image": "wahyd4/aria2-ui:latest",
+    "port": 80,
+    "source": "Curadoria manual do VerticeLab (o índice selfh.st não traz descrições)",
+    "screenshots": [],
+    "volumes": [
+      "/data"
+    ],
+    "defaults": {
+      "env": [
+        {
+          "name": "ENABLE_AUTH",
+          "value": "true"
+        },
+        {
+          "name": "ARIA2_USER",
+          "value": "admin"
+        },
+        {
+          "name": "ARIA2_PWD",
+          "secret": true,
+          "required": true
+        },
+        {
+          "name": "ENABLE_FILEBROWSER",
+          "value": "false"
+        },
+        {
+          "name": "ENABLE_RCLONE",
+          "value": "false"
+        },
+        {
+          "name": "FIX_DATA_VOLUME_PERMISSIONS",
+          "value": "true"
+        }
+      ],
+      "note": "O aria2 não tem imagem oficial. Esta, da comunidade, junta o aria2 e a página AriaNg. ARIA2_USER e ARIA2_PWD são o login da página. Os arquivos baixados ficam na pasta /data; a lista de downloads pendentes some quando o app é recriado."
+    }
+  },
   "audiobookshelf": {
     "description": "Biblioteca de audiolivros e podcasts, com progresso sincronizado.",
     "image": "ghcr.io/advplyr/audiobookshelf:latest",
@@ -136,6 +176,30 @@
     "volumes": [
       "/beszel_data"
     ]
+  },
+  "calibre": {
+    "description": "Organiza e converte livros digitais, com o programa completo no navegador.",
+    "image": "lscr.io/linuxserver/calibre:latest",
+    "port": 8080,
+    "source": "Curadoria manual do VerticeLab (o índice selfh.st não traz descrições)",
+    "screenshots": [],
+    "volumes": [
+      "/config"
+    ],
+    "defaults": {
+      "env": [
+        {
+          "name": "CUSTOM_USER",
+          "value": "admin"
+        },
+        {
+          "name": "PASSWORD",
+          "secret": true,
+          "required": true
+        }
+      ],
+      "note": "CUSTOM_USER e PASSWORD são o login da página: sem eles, quem alcançar o endereço controla o container. A imagem exige HTTPS para mostrar a tela do programa. Com domínio, isso já funciona. Só pelo IP, adicione a porta 8181 em Opções avançadas e abra https://IP-DO-SERVIDOR:8181, aceitando o aviso de certificado."
+    }
   },
   "calibre-web": {
     "description": "Navegue e leia sua biblioteca do Calibre pelo navegador.",
