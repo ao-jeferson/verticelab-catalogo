@@ -1,4 +1,5 @@
 # MediaElch: gerado por verticelab-catalogo. Não edite aqui: a próxima verificação sobrescreve.
+# Versão atual da imagem: v2.12.0-ls162
 services:
   mediaelch:
     image: lscr.io/linuxserver/mediaelch:latest

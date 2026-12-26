@@ -1975,7 +1975,7 @@
  "ghcr.io/chibisafe/chibisafe:latest": {
   "digest": "sha256:17d1da83ba5645651a15882958717d7b929a4cf01c1ab4e17119f63f8b6f846f",
   "leitor": 2,
-  "lido": "sha256:7aebdc0ebe25359e02084c3f92f4d385349b7167d61913751109e65c6f161d8a",
+  "lido": "sha256:17d1da83ba5645651a15882958717d7b929a4cf01c1ab4e17119f63f8b6f846f",
   "pastas": [],
   "portas": [
    24424
@@ -2126,7 +2126,7 @@
  "ghcr.io/dagucloud/dagu:latest": {
   "digest": "sha256:8132f4ccba348a135137264dd7e97f42823d540b1b5c72a981342a07dcbd8744",
   "leitor": 2,
-  "lido": "sha256:1fd2fc5805409759ec26b4a5e4edd978f511aabe5700826e1668cf2d068c1c77",
+  "lido": "sha256:8132f4ccba348a135137264dd7e97f42823d540b1b5c72a981342a07dcbd8744",
   "pastas": [],
   "portas": [
    8080
@@ -2483,13 +2483,13 @@
  "ghcr.io/fccview/jotty:latest": {
   "digest": "sha256:69eb3713eca81a855453c41718bea2e7c192e71886d23dbb0b71acf2c8c73b91",
   "leitor": 2,
-  "lido": "sha256:120aa34a66ae5a496c9a56810737199a9df394b268ea657a9945537b8a93936a",
+  "lido": "sha256:69eb3713eca81a855453c41718bea2e7c192e71886d23dbb0b71acf2c8c73b91",
   "pastas": [],
   "portas": [
    3000
   ],
   "usuario": "",
-  "versao": "1.32.0-amd64"
+  "versao": "1.33.0-amd64"
  },
  "ghcr.io/fclairamb/solidping:latest": {
   "digest": "sha256:3b677e9b6f9963a866e60ed48159da1f29fcb6ea8b669c8be8bde2516a80b9b3",
@@ -2740,13 +2740,13 @@
  "ghcr.io/getwud/wud:latest": {
   "digest": "sha256:f2f3d2e14b6e9b69ba372a64c99076d5a927ba8e6bc2f4d4cbcc936ed3200f48",
   "leitor": 2,
-  "lido": "sha256:8712a77abef7b5df8098b9f13d97da2fe2c162b9140369e7d5f1f53bafeb8539",
+  "lido": "sha256:f2f3d2e14b6e9b69ba372a64c99076d5a927ba8e6bc2f4d4cbcc936ed3200f48",
   "pastas": [],
   "portas": [
    3000
   ],
   "usuario": "",
-  "versao": "9.11.0"
+  "versao": "9.12.0"
  },
  "ghcr.io/gitroomhq/postiz-app:latest": {
   "digest": "sha256:60ea50479116d319b1feda4a74398492c251a5cae0cc1b9a1889ca64aa017397",
@@ -3646,7 +3646,7 @@
  "ghcr.io/mbinorg/mbin:latest": {
   "digest": "sha256:fd51cb2b20017104854c2538d950b4c4611b5a1e109ad787fa7f687aa1b45444",
   "leitor": 2,
-  "lido": "sha256:40cc591d9e684ddae3738c7a03585c33dc61a5e874414ead10db67e08b353175",
+  "lido": "sha256:fd51cb2b20017104854c2538d950b4c4611b5a1e109ad787fa7f687aa1b45444",
   "pastas": [
    "/app/var/"
   ],
@@ -3656,7 +3656,7 @@
    2019
   ],
   "usuario": "",
-  "versao": "v1.12.0-rc1"
+  "versao": "v1.12.0-rc2"
  },
  "ghcr.io/mealie-recipes/mealie:latest": {
   "digest": "sha256:43e341f29ce3929e90ba3492e6f72046793bb18833d81138b0b0149903882392",
@@ -3879,7 +3879,7 @@
  "ghcr.io/nodebb/nodebb:latest": {
   "digest": "sha256:33d199be5ffa5779c8355e68a5e679ed549358e366badbe9a4b7cb4730d5f8c1",
   "leitor": 2,
-  "lido": "sha256:da0334d6b03526dbf342044bb077271f7a836da17a7bf058011befbb60131e1c",
+  "lido": "sha256:33d199be5ffa5779c8355e68a5e679ed549358e366badbe9a4b7cb4730d5f8c1",
   "pastas": [
    "/opt/config/",
    "/usr/src/app/build",
@@ -3993,7 +3993,7 @@
  "ghcr.io/opentodoapp/opentodo:latest": {
   "digest": "sha256:f2dbbac21e9756d9ddc99c195f9394d41a1f6761aec85c39db4749b237ba6e0e",
   "leitor": 2,
-  "lido": "sha256:30d1e17f3c03140c481f74781c20468eee5c92a3f2718079473e4effb7981069",
+  "lido": "sha256:f2dbbac21e9756d9ddc99c195f9394d41a1f6761aec85c39db4749b237ba6e0e",
   "pastas": [
    "/data"
   ],
@@ -4347,7 +4347,7 @@
  "ghcr.io/rcourtman/pulse:latest": {
   "digest": "sha256:31571c65f479726000aeaffcf1ae17f881f4f79b1d9b71766471a4e93e02bbf4",
   "leitor": 2,
-  "lido": "sha256:c53654e9a5e8789791d037d5e7027dda07aa40353e92ee8828261feea7042b64",
+  "lido": "sha256:31571c65f479726000aeaffcf1ae17f881f4f79b1d9b71766471a4e93e02bbf4",
   "pastas": [],
   "portas": [
    7655
@@ -4423,7 +4423,7 @@
  "ghcr.io/richardr1126/openreader:latest": {
   "digest": "sha256:5e0898c3316e6458bd60135f60942beaedc808ff9c267202913209162b39d662",
   "leitor": 2,
-  "lido": "sha256:f00742f294c74f978b7885dbc421f4d9ce7b895d1d7c37f1450b792e6bcb05a7",
+  "lido": "sha256:5e0898c3316e6458bd60135f60942beaedc808ff9c267202913209162b39d662",
   "pastas": [],
   "portas": [
    3003,
@@ -4915,7 +4915,7 @@
  "ghcr.io/tt-rss/tt-rss:latest": {
   "digest": "sha256:cc36c2497cc45fe080c059536c3daeef57c8df8461df31a24cc37306d7f6a562",
   "leitor": 2,
-  "lido": "sha256:88fe7569ea879218af7e2bffc41b922fa4ea7fd50aa93e0593c2f58f41b3cc77",
+  "lido": "sha256:cc36c2497cc45fe080c059536c3daeef57c8df8461df31a24cc37306d7f6a562",
   "pastas": [],
   "portas": [
    9000
@@ -5058,7 +5058,7 @@
  "ghcr.io/wekan/wekan:latest": {
   "digest": "sha256:e4543cf29c3187291bc1598b189b7a407e2f00e30d4545ca78c58dec3bde9654",
   "leitor": 2,
-  "lido": "sha256:7299ebef5d50b9219c37baaf483272492dd9c84c5b59910908b606f62ab06154",
+  "lido": "sha256:e4543cf29c3187291bc1598b189b7a407e2f00e30d4545ca78c58dec3bde9654",
   "pastas": [],
   "portas": [
    8080
@@ -6424,7 +6424,7 @@
  "lscr.io/linuxserver/grav:latest": {
   "digest": "sha256:73945719cbe4d18ff7268982c68ab757e33227d610468cccb60277d64525d9a0",
   "leitor": 2,
-  "lido": "sha256:8b5eaaf918e27ed3d99fdfbb91fe936a0ad659e7dfbb9bbb5890ed2c3ba8beee",
+  "lido": "sha256:73945719cbe4d18ff7268982c68ab757e33227d610468cccb60277d64525d9a0",
   "pastas": [
    "/config"
   ],
@@ -6433,7 +6433,7 @@
    443
   ],
   "usuario": "",
-  "versao": "2.2.48-ls310"
+  "versao": "2.2.48-ls311"
  },
  "lscr.io/linuxserver/grocy:latest": {
   "digest": "sha256:93975fb6e86b4580ed0306160e604ef32e05779ad4462175bbc28d6da88bef81",
@@ -6653,7 +6653,7 @@
  "lscr.io/linuxserver/mediaelch:latest": {
   "digest": "sha256:7afc853ddd980f0175ca85c164cbd663378b485ea7ae02e43941dc2dcfedc694",
   "leitor": 2,
-  "lido": "sha256:94c76530bdd8ff5c760b5433463df244bfa2a8784df1b6ba46bf806938bfd6ca",
+  "lido": "sha256:7afc853ddd980f0175ca85c164cbd663378b485ea7ae02e43941dc2dcfedc694",
   "pastas": [
    "/config"
   ],
@@ -6662,7 +6662,7 @@
    3001
   ],
   "usuario": "",
-  "versao": "v2.12.0-ls161"
+  "versao": "v2.12.0-ls162"
  },
  "lscr.io/linuxserver/mstream:latest": {
   "digest": "sha256:bc2a8176ffa42b1fd27e4a911b6ca32d707d3df166daa917865f465e976905df",
@@ -6744,7 +6744,7 @@
  "lscr.io/linuxserver/oscam:latest": {
   "digest": "sha256:d1ea9ea5889339267823420d639446b9e7eae495f7af3f91cf7bc770f18a50ac",
   "leitor": 2,
-  "lido": "sha256:c8c3eb6fc5ae07890ef40debfc95805bbc32037f9c879fc95512d0a2c079707e",
+  "lido": "sha256:d1ea9ea5889339267823420d639446b9e7eae495f7af3f91cf7bc770f18a50ac",
   "pastas": [
    "/config"
   ],
@@ -6752,7 +6752,7 @@
    8888
   ],
   "usuario": "",
-  "versao": "12091-ls33"
+  "versao": "12092-ls33"
  },
  "lscr.io/linuxserver/overseerr:latest": {
   "digest": "sha256:53a1b839ffa81f139e1552840772bff8a5d13f5c78a69cce22458b9a6cd0844d",
@@ -7013,7 +7013,7 @@
  "lscr.io/linuxserver/speedtest-tracker:latest": {
   "digest": "sha256:86d16096a03ec2c436c4b385d1567c240bf7618ee26b9aaa6bdbc1783c109c2a",
   "leitor": 2,
-  "lido": "sha256:0d89bd1c513f1ead8d926135c086fd46cc2b0f7e928922223c124498727d6cbf",
+  "lido": "sha256:86d16096a03ec2c436c4b385d1567c240bf7618ee26b9aaa6bdbc1783c109c2a",
   "pastas": [
    "/config"
   ],
@@ -7022,7 +7022,7 @@
    443
   ],
   "usuario": "",
-  "versao": "v1.16.0-ls190"
+  "versao": "v1.16.1-ls190"
  },
  "lscr.io/linuxserver/syncthing:latest": {
   "digest": "sha256:1c9a0bc82dcbdde972fa092718673f507c4bb9a23a584d14329333674b9f58a9",
