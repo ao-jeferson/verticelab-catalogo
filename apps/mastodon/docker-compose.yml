@@ -1,4 +1,5 @@
 # Mastodon: gerado por verticelab-catalogo. Não edite aqui: a próxima verificação sobrescreve.
+# Versão atual da imagem: v5.0.4-ls235
 services:
   mastodon:
     image: lscr.io/linuxserver/mastodon:latest

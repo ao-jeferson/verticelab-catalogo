@@ -1,4 +1,5 @@
 # Heimdall: gerado por verticelab-catalogo. Não edite aqui: a próxima verificação sobrescreve.
+# Versão atual da imagem: v2.8.8-ls379
 services:
   heimdall:
     image: lscr.io/linuxserver/heimdall:latest

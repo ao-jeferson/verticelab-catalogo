@@ -1,4 +1,5 @@
 # Sonarr: gerado por verticelab-catalogo. Não edite aqui: a próxima verificação sobrescreve.
+# Versão atual da imagem: 4.0.20.3014-ls11
 services:
   sonarr:
     image: lscr.io/linuxserver/sonarr:latest

@@ -1,0 +1,14 @@
+# Prometheus: gerado por verticelab-catalogo. Não edite aqui: a próxima verificação sobrescreve.
+services:
+  prometheus:
+    image: ghcr.io/prometheus/prometheus:latest
+    container_name: prometheus
+    restart: unless-stopped
+    environment:
+      TZ: "America/Sao_Paulo"
+      PUID: "1000"
+      PGID: "1000"
+    volumes:
+      - /srv/stacks/prometheus/prometheus:/prometheus
+    ports:
+      - "9090:9090"

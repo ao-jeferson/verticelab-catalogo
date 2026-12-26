@@ -5,12 +5,12 @@ Gerado a cada verificação. O histórico deste arquivo no Git mostra o que mudo
 | | Apps |
 |---|---|
 | No selfh.st | 2271 |
-| Com compose pronto | 466 |
+| Com compose pronto | 649 |
 | Conferidos à mão | 139 |
-| Imagem conferida no registro | 327 |
-| Encontrados automaticamente | 0 |
-| Com imagem, mas que precisam de outros serviços | 0 |
-| Sem imagem conhecida | 1771 |
+| Imagem conferida no registro | 330 |
+| Encontrados automaticamente | 180 |
+| Com imagem, mas que precisam de outros serviços | 47 |
+| Sem imagem conhecida | 1544 |
 
 ## Imagens que sumiram do registro
 
@@ -18,4 +18,50 @@ Nenhuma.
 
 ## Precisam de outros serviços
 
-Nenhum.
+- **AdventureLog** (`adventurelog`): PostgreSQL
+- **AliasVault** (`aliasvault`): PostgreSQL
+- **bewCloud** (`bewcloud`): PostgreSQL
+- **BookOrbit** (`bookorbit`): PostgreSQL
+- **Bracket** (`bracket`): PostgreSQL
+- **Canine** (`canine`): PostgreSQL
+- **Coolify** (`coolify`): PostgreSQL, Redis
+- **Dockerizalo** (`dockerizalo`): PostgreSQL
+- **Domain Watchdog** (`domain-watchdog`): PostgreSQL, Redis
+- **Drivebase** (`drivebase`): MinIO, PostgreSQL, Redis
+- **DVinyl** (`dvinyl`): MongoDB
+- **Ganymede** (`ganymede`): PostgreSQL
+- **Hollo** (`hollo`): PostgreSQL
+- **Hoodik** (`hoodik`): PostgreSQL
+- **Ideon** (`ideon`): PostgreSQL
+- **Invoicerr** (`invoicerr`): PostgreSQL, Redis
+- **Jellystat** (`jellystat`): PostgreSQL
+- **Kaneo** (`kaneo`): PostgreSQL
+- **Kener** (`kener`): Redis
+- **Mbin** (`mbin`): PostgreSQL, RabbitMQ, Redis
+- **Meetable** (`meetable`): MariaDB, Redis
+- **MyFin** (`myfin`): MySQL
+- **NodeBB** (`nodebb`): MongoDB, PostgreSQL, Redis
+- **OTS** (`ots`): Redis
+- **OxiCloud** (`oxicloud`): PostgreSQL
+- **Pixelfed** (`pixelfed`): MySQL, Redis
+- **Puter** (`puter`): MariaDB, Redis
+- **Relaticle** (`relaticle`): PostgreSQL, Redis
+- **Scrob** (`scrob`): PostgreSQL
+- **Self-Hosted Metrics** (`self-hosted-metrics`): PostgreSQL
+- **Shiori** (`shiori`): MariaDB, MySQL, PostgreSQL
+- **SnappyMail** (`snappymail`): MySQL
+- **SolidInvoice** (`solidinvoice`): MySQL
+- **Spliit** (`spliit`): PostgreSQL
+- **Storyden** (`storyden`): PostgreSQL, RabbitMQ, Redis
+- **Subatic** (`subatic`): MinIO, PostgreSQL
+- **TaxHacker** (`taxhacker`): PostgreSQL
+- **Tianji** (`tianji`): PostgreSQL
+- **Tiny Tiny RSS** (`tiny-tiny-rss`): PostgreSQL
+- **TypeType** (`typetype`): PostgreSQL
+- **Wakapi** (`wakapi`): PostgreSQL
+- **Wapy.dev** (`wapy-dev`): PostgreSQL
+- **Windmill** (`windmill`): PostgreSQL
+- **Workout.cool** (`workout-cool`): PostgreSQL
+- **World Monitor** (`world-monitor`): Redis
+- **WriteFreely** (`writefreely`): MariaDB
+- **YeetFile** (`yeetfile`): PostgreSQL

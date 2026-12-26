@@ -1,4 +1,5 @@
 # SABnzbd: gerado por verticelab-catalogo. Não edite aqui: a próxima verificação sobrescreve.
+# Versão atual da imagem: 5.2.0-ls289
 services:
   sabnzbd:
     image: lscr.io/linuxserver/sabnzbd:latest

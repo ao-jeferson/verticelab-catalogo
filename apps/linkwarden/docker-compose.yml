@@ -1,4 +1,5 @@
 # Linkwarden: gerado por verticelab-catalogo. Não edite aqui: a próxima verificação sobrescreve.
+# Versão atual da imagem: v2.18.0
 services:
   linkwarden:
     image: ghcr.io/linkwarden/linkwarden:latest

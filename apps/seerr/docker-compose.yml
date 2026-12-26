@@ -1,4 +1,5 @@
 # Seerr: gerado por verticelab-catalogo. Não edite aqui: a próxima verificação sobrescreve.
+# Versão atual da imagem: v3.5.2
 services:
   seerr:
     image: ghcr.io/seerr-team/seerr:latest

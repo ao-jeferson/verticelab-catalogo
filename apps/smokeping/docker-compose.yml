@@ -1,4 +1,5 @@
 # SmokePing: gerado por verticelab-catalogo. Não edite aqui: a próxima verificação sobrescreve.
+# Versão atual da imagem: 2.9.0-r0-ls196
 services:
   smokeping:
     image: lscr.io/linuxserver/smokeping:latest

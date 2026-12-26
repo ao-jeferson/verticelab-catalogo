@@ -1,4 +1,5 @@
 # ProjectSend: gerado por verticelab-catalogo. Não edite aqui: a próxima verificação sobrescreve.
+# Versão atual da imagem: r2098-ls14
 services:
   projectsend:
     image: lscr.io/linuxserver/projectsend:latest

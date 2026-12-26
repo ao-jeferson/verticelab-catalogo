@@ -8,5 +8,7 @@ services:
       TZ: "America/Sao_Paulo"
       PUID: "1000"
       PGID: "1000"
+    volumes:
+      - /srv/stacks/wiki-js/content:/wiki/data/content
     ports:
       - "3000:3000"

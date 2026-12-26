@@ -1,1 +1,1022 @@
-{}
+{
+ "adventurelog": {
+  "image": "ghcr.io/seanmorley15/adventurelog:latest",
+  "needs": [
+   "PostgreSQL"
+  ]
+ },
+ "aliasvault": {
+  "image": "ghcr.io/aliasvault/aliasvault:latest",
+  "needs": [
+   "PostgreSQL"
+  ]
+ },
+ "anchor-notes": {
+  "image": "ghcr.io/zhfahim/anchor:latest",
+  "needs": []
+ },
+ "anibridge": {
+  "image": "ghcr.io/anibridge/anibridge:latest",
+  "needs": []
+ },
+ "anonymousoverflow": {
+  "image": "ghcr.io/httpjamesm/anonymousoverflow:latest",
+  "needs": []
+ },
+ "argus": {
+  "image": "ghcr.io/release-argus/argus:latest",
+  "needs": []
+ },
+ "atlas-network": {
+  "image": "ghcr.io/karam-ajaj/atlas:latest",
+  "needs": []
+ },
+ "aurral": {
+  "image": "ghcr.io/lklynet/aurral:latest",
+  "needs": []
+ },
+ "authportal": {
+  "image": "ghcr.io/modom-ofn/auth-portal:latest",
+  "needs": []
+ },
+ "autocaliweb": {
+  "image": "ghcr.io/gelbphoenix/autocaliweb:latest",
+  "needs": []
+ },
+ "azuracast": {
+  "image": "ghcr.io/azuracast/azuracast:latest",
+  "needs": []
+ },
+ "basic-memory": {
+  "image": "ghcr.io/basicmachines-co/basic-memory:latest",
+  "needs": []
+ },
+ "bewcloud": {
+  "image": "ghcr.io/bewcloud/bewcloud:latest",
+  "needs": [
+   "PostgreSQL"
+  ]
+ },
+ "black-candy": {
+  "image": "ghcr.io/blackcandy-org/blackcandy:latest",
+  "needs": []
+ },
+ "bookorbit": {
+  "image": "ghcr.io/bookorbit/bookorbit:latest",
+  "needs": [
+   "PostgreSQL"
+  ]
+ },
+ "boxarr": {
+  "image": "ghcr.io/iongpt/boxarr:latest",
+  "needs": []
+ },
+ "bracket": {
+  "image": "ghcr.io/evroon/bracket:latest",
+  "needs": [
+   "PostgreSQL"
+  ]
+ },
+ "bulwark": {
+  "image": "ghcr.io/bulwarkmail/webmail:latest",
+  "needs": []
+ },
+ "bunkerweb": {
+  "image": "ghcr.io/bunkerity/bunkerweb:latest",
+  "needs": []
+ },
+ "bytestash": {
+  "image": "ghcr.io/jordan-dalby/bytestash:latest",
+  "needs": []
+ },
+ "cadvisor": {
+  "image": "ghcr.io/google/cadvisor:latest",
+  "needs": []
+ },
+ "canine": {
+  "image": "ghcr.io/caninehq/canine:latest",
+  "needs": [
+   "PostgreSQL"
+  ]
+ },
+ "cerbos": {
+  "image": "ghcr.io/cerbos/cerbos:latest",
+  "needs": []
+ },
+ "cert-warden": {
+  "image": "ghcr.io/gregtwallace/certwarden:latest",
+  "needs": []
+ },
+ "chartdb": {
+  "image": "ghcr.io/chartdb/chartdb:latest",
+  "needs": []
+ },
+ "chatto": {
+  "image": "ghcr.io/chattocorp/chatto:latest",
+  "needs": []
+ },
+ "checkmate": {
+  "image": "ghcr.io/bluewave-labs/checkmate:latest",
+  "needs": []
+ },
+ "chevereto": {
+  "image": "ghcr.io/chevereto/chevereto:latest",
+  "needs": []
+ },
+ "chibisafe": {
+  "image": "ghcr.io/chibisafe/chibisafe:latest",
+  "needs": []
+ },
+ "chronoframe": {
+  "image": "ghcr.io/hoshinosuzumi/chronoframe:latest",
+  "needs": []
+ },
+ "cobalt": {
+  "image": "ghcr.io/imputnet/cobalt:latest",
+  "needs": []
+ },
+ "commafeed": {
+  "image": "ghcr.io/athou/commafeed:latest",
+  "needs": []
+ },
+ "container-hub": {
+  "image": "ghcr.io/eznix86/docker-registry-ui:latest",
+  "needs": []
+ },
+ "cookcli": {
+  "image": "ghcr.io/cooklang/cookcli:latest",
+  "needs": []
+ },
+ "coolify": {
+  "image": "ghcr.io/coollabsio/coolify:latest",
+  "needs": [
+   "PostgreSQL",
+   "Redis"
+  ]
+ },
+ "cr-nmaster": {
+  "image": "ghcr.io/fccview/cronmaster:latest",
+  "needs": []
+ },
+ "crosswatch": {
+  "image": "ghcr.io/cenodude/crosswatch:latest",
+  "needs": []
+ },
+ "crowdsec-manager": {
+  "image": "ghcr.io/hhftechnology/crowdsec_manager:latest",
+  "needs": []
+ },
+ "crumbs-notes": {
+  "image": "ghcr.io/bretzel-app/crumbs:latest",
+  "needs": []
+ },
+ "cup-updates": {
+  "image": "ghcr.io/sergi0g/cup:latest",
+  "needs": []
+ },
+ "dashlit": {
+  "image": "ghcr.io/codewec/dashlit:latest",
+  "needs": []
+ },
+ "davis": {
+  "image": "ghcr.io/tchapi/davis:latest",
+  "needs": []
+ },
+ "decypharr": {
+  "image": "ghcr.io/sirrobot01/decypharr:latest",
+  "needs": []
+ },
+ "degoog": {
+  "image": "ghcr.io/degoog-org/degoog:latest",
+  "needs": []
+ },
+ "dockerizalo": {
+  "image": "ghcr.io/undernightcore/dockerizalo:latest",
+  "needs": [
+   "PostgreSQL"
+  ]
+ },
+ "dockman": {
+  "image": "ghcr.io/ra341/dockman:latest",
+  "needs": []
+ },
+ "dockwatch": {
+  "image": "ghcr.io/notifiarr/dockwatch:latest",
+  "needs": []
+ },
+ "doco-cd": {
+  "image": "ghcr.io/kimdre/doco-cd:latest",
+  "needs": []
+ },
+ "domain-watchdog": {
+  "image": "ghcr.io/maelgangloff/domain-watchdog:latest",
+  "needs": [
+   "PostgreSQL",
+   "Redis"
+  ]
+ },
+ "drawdb": {
+  "image": "ghcr.io/drawdb-io/drawdb:latest",
+  "needs": []
+ },
+ "dreeve": {
+  "image": "ghcr.io/dreeveapp/dreeve:latest",
+  "needs": []
+ },
+ "drivebase": {
+  "image": "ghcr.io/drivebase/drivebase:latest",
+  "needs": [
+   "MinIO",
+   "PostgreSQL",
+   "Redis"
+  ]
+ },
+ "dvinyl": {
+  "image": "ghcr.io/kyonew/dvinyl:latest",
+  "needs": [
+   "MongoDB"
+  ]
+ },
+ "dynacat": {
+  "image": "ghcr.io/panonim/dynacat:latest",
+  "needs": []
+ },
+ "ergo": {
+  "image": "ghcr.io/ergochat/ergo:latest",
+  "needs": []
+ },
+ "erugo": {
+  "image": "ghcr.io/erugooss/erugo:latest",
+  "needs": []
+ },
+ "faridoon": {
+  "image": "ghcr.io/jamesread/faridoon:latest",
+  "needs": []
+ },
+ "fasten-health": {
+  "image": "ghcr.io/fastenhealth/fasten-onprem:latest",
+  "needs": []
+ },
+ "ferrishare": {
+  "image": "ghcr.io/tobiasmarschner/ferrishare:latest",
+  "needs": []
+ },
+ "ferron": {
+  "image": "ghcr.io/ferronweb/ferron:latest",
+  "needs": []
+ },
+ "figranium": {
+  "image": "ghcr.io/figranium/figranium:latest",
+  "needs": []
+ },
+ "filebrowser-quantum": {
+  "image": "ghcr.io/gtsteffaniak/filebrowser:latest",
+  "needs": []
+ },
+ "fizzy": {
+  "image": "ghcr.io/basecamp/fizzy:latest",
+  "needs": []
+ },
+ "fladder": {
+  "image": "ghcr.io/donutware/fladder:latest",
+  "needs": []
+ },
+ "flashpaper": {
+  "image": "ghcr.io/andrewpaglusch/flashpaper:latest",
+  "needs": []
+ },
+ "flood": {
+  "image": "ghcr.io/jesec/flood:latest",
+  "needs": []
+ },
+ "fluxer": {
+  "image": "ghcr.io/fluxerapp/fluxer:latest",
+  "needs": []
+ },
+ "formbricks": {
+  "image": "ghcr.io/formbricks/formbricks:latest",
+  "needs": []
+ },
+ "gameyfin": {
+  "image": "ghcr.io/gameyfin/gameyfin:latest",
+  "needs": []
+ },
+ "ganymede": {
+  "image": "ghcr.io/zibbp/ganymede:latest",
+  "needs": [
+   "PostgreSQL"
+  ]
+ },
+ "gmail-cleaner": {
+  "image": "ghcr.io/gururagavendra/gmail-cleaner:latest",
+  "needs": []
+ },
+ "gocron": {
+  "image": "ghcr.io/flohoss/gocron:latest",
+  "needs": []
+ },
+ "grimoire-ttrpg": {
+  "image": "ghcr.io/hunter-read/grimoire:latest",
+  "needs": []
+ },
+ "habitsync": {
+  "image": "ghcr.io/jofoerster/habitsync:latest",
+  "needs": []
+ },
+ "hister": {
+  "image": "ghcr.io/asciimoo/hister:latest",
+  "needs": []
+ },
+ "hollo": {
+  "image": "ghcr.io/fedify-dev/hollo:latest",
+  "needs": [
+   "PostgreSQL"
+  ]
+ },
+ "home-assistant-time-machine": {
+  "image": "ghcr.io/saihgupr/homeassistanttimemachine:latest",
+  "needs": []
+ },
+ "homebutler": {
+  "image": "ghcr.io/higangssh/homebutler:latest",
+  "needs": []
+ },
+ "hometube": {
+  "image": "ghcr.io/egalitarianmonkey/hometube:latest",
+  "needs": []
+ },
+ "honey": {
+  "image": "ghcr.io/dani3l0/honey:latest",
+  "needs": []
+ },
+ "hoodik": {
+  "image": "ghcr.io/hudikhq/hoodik:latest",
+  "needs": [
+   "PostgreSQL"
+  ]
+ },
+ "ideon": {
+  "image": "ghcr.io/3xpyth0n/ideon:latest",
+  "needs": [
+   "PostgreSQL"
+  ]
+ },
+ "ignidash": {
+  "image": "ghcr.io/schelskedevco/ignidash:latest",
+  "needs": []
+ },
+ "immich-power-tools": {
+  "image": "ghcr.io/immich-power-tools/immich-power-tools:latest",
+  "needs": []
+ },
+ "invio": {
+  "image": "ghcr.io/kittendevv/invio:latest",
+  "needs": []
+ },
+ "invoice-builder": {
+  "image": "ghcr.io/piratuks/invoice-builder:latest",
+  "needs": []
+ },
+ "invoicerr": {
+  "image": "ghcr.io/invoicerr-app/invoicerr:latest",
+  "needs": [
+   "PostgreSQL",
+   "Redis"
+  ]
+ },
+ "jellyplist": {
+  "image": "ghcr.io/kamilkosek/jellyplist:latest",
+  "needs": []
+ },
+ "jellystat": {
+  "image": "ghcr.io/cyfershepard/jellystat:latest",
+  "needs": [
+   "PostgreSQL"
+  ]
+ },
+ "jellyswarrm": {
+  "image": "ghcr.io/llukas22/jellyswarrm:latest",
+  "needs": []
+ },
+ "jellysweep": {
+  "image": "ghcr.io/jon4hz/jellysweep:latest",
+  "needs": []
+ },
+ "kaneo": {
+  "image": "ghcr.io/usekaneo/kaneo:latest",
+  "needs": [
+   "PostgreSQL"
+  ]
+ },
+ "kener": {
+  "image": "ghcr.io/rajnandan1/kener:latest",
+  "needs": [
+   "Redis"
+  ]
+ },
+ "kite-kubernetes": {
+  "image": "ghcr.io/kite-org/kite:latest",
+  "needs": []
+ },
+ "koffan": {
+  "image": "ghcr.io/pansalut/koffan:latest",
+  "needs": []
+ },
+ "ktistec": {
+  "image": "ghcr.io/toddsundsted/ktistec:latest",
+  "needs": []
+ },
+ "lab-dash": {
+  "image": "ghcr.io/anthonygress/lab-dash:latest",
+  "needs": []
+ },
+ "lan-orangutan": {
+  "image": "ghcr.io/291-group/lan-orangutan:latest",
+  "needs": []
+ },
+ "liwan": {
+  "image": "ghcr.io/explodingcamera/liwan:latest",
+  "needs": []
+ },
+ "logchef": {
+  "image": "ghcr.io/mr-karan/logchef:latest",
+  "needs": []
+ },
+ "mafl": {
+  "image": "ghcr.io/hywax/mafl:latest",
+  "needs": []
+ },
+ "mailpit": {
+  "image": "ghcr.io/axllent/mailpit:latest",
+  "needs": []
+ },
+ "maintenant": {
+  "image": "ghcr.io/kolapsis/maintenant:latest",
+  "needs": []
+ },
+ "marreta": {
+  "image": "ghcr.io/manualdousuario/marreta:latest",
+  "needs": []
+ },
+ "mbin": {
+  "image": "ghcr.io/mbinorg/mbin:latest",
+  "needs": [
+   "PostgreSQL",
+   "RabbitMQ",
+   "Redis"
+  ]
+ },
+ "medama": {
+  "image": "ghcr.io/medama-io/medama:latest",
+  "needs": []
+ },
+ "medialyze": {
+  "image": "ghcr.io/frederikemmer/medialyze:latest",
+  "needs": []
+ },
+ "medikeep": {
+  "image": "ghcr.io/afairgiant/medikeep:latest",
+  "needs": []
+ },
+ "meerkat-crm": {
+  "image": "ghcr.io/fbuchner/meerkat-crm:latest",
+  "needs": []
+ },
+ "meetable": {
+  "image": "ghcr.io/aaronpk/meetable:latest",
+  "needs": [
+   "MariaDB",
+   "Redis"
+  ]
+ },
+ "mergeable": {
+  "image": "ghcr.io/pvcnt/mergeable:latest",
+  "needs": []
+ },
+ "meshcentral": {
+  "image": "ghcr.io/ylianst/meshcentral:latest",
+  "needs": []
+ },
+ "mini-qr": {
+  "image": "ghcr.io/lyqht/mini-qr:latest",
+  "needs": []
+ },
+ "minne": {
+  "image": "ghcr.io/perstarkse/minne:latest",
+  "needs": []
+ },
+ "mkcert-web-ui": {
+  "image": "ghcr.io/jeffcaldwellca/mkcertweb:latest",
+  "needs": []
+ },
+ "movim": {
+  "image": "ghcr.io/movim/movim:latest",
+  "needs": []
+ },
+ "multi-scrobbler": {
+  "image": "ghcr.io/foxxmd/multi-scrobbler:latest",
+  "needs": []
+ },
+ "myfin": {
+  "image": "ghcr.io/afaneca/myfin:latest",
+  "needs": [
+   "MySQL"
+  ]
+ },
+ "nezha": {
+  "image": "ghcr.io/nezhahq/nezha:latest",
+  "needs": []
+ },
+ "nodebb": {
+  "image": "ghcr.io/nodebb/nodebb:latest",
+  "needs": [
+   "MongoDB",
+   "PostgreSQL",
+   "Redis"
+  ]
+ },
+ "nodecast-tv": {
+  "image": "ghcr.io/technomancer702/nodecast-tv:latest",
+  "needs": []
+ },
+ "note-mark": {
+  "image": "ghcr.io/enchant97/note-mark:latest",
+  "needs": []
+ },
+ "notifiarr": {
+  "image": "ghcr.io/notifiarr/notifiarr:latest",
+  "needs": []
+ },
+ "nutritrace": {
+  "image": "ghcr.io/traceapps/nutritrace:latest",
+  "needs": []
+ },
+ "nzb-dav": {
+  "image": "ghcr.io/nzbdav-dev/nzbdav:latest",
+  "needs": []
+ },
+ "octo-fiesta": {
+  "image": "ghcr.io/v1ck3s/octo-fiesta:latest",
+  "needs": []
+ },
+ "ocular": {
+  "image": "ghcr.io/simonwep/ocular:latest",
+  "needs": []
+ },
+ "onwatch": {
+  "image": "ghcr.io/onllm-dev/onwatch:latest",
+  "needs": []
+ },
+ "open-dronelog": {
+  "image": "ghcr.io/arpanghosh8453/open-dronelog:latest",
+  "needs": []
+ },
+ "openreader": {
+  "image": "ghcr.io/richardr1126/openreader:latest",
+  "needs": []
+ },
+ "operational": {
+  "image": "ghcr.io/operational-co/operational.co:latest",
+  "needs": []
+ },
+ "origamivault": {
+  "image": "ghcr.io/origamivault/origamivault:latest",
+  "needs": []
+ },
+ "ots": {
+  "image": "ghcr.io/luzifer/ots:latest",
+  "needs": [
+   "Redis"
+  ]
+ },
+ "oxicloud": {
+  "image": "ghcr.io/atalayalabs/oxicloud:latest",
+  "needs": [
+   "PostgreSQL"
+  ]
+ },
+ "paperless-ai": {
+  "image": "ghcr.io/clusterzx/paperless-ai:latest",
+  "needs": []
+ },
+ "pasta": {
+  "image": "ghcr.io/cglatot/pasta:latest",
+  "needs": []
+ },
+ "peekaping": {
+  "image": "ghcr.io/0xfurai/peekaping:latest",
+  "needs": []
+ },
+ "pelican-panel": {
+  "image": "ghcr.io/pelican/panel:latest",
+  "needs": []
+ },
+ "photofield": {
+  "image": "ghcr.io/smilyorg/photofield:latest",
+  "needs": []
+ },
+ "pigeonpod": {
+  "image": "ghcr.io/aizhimou/pigeon-pod:latest",
+  "needs": []
+ },
+ "pingvin-share-x": {
+  "image": "ghcr.io/smp46/pingvin-share-x:latest",
+  "needs": []
+ },
+ "pixelfed": {
+  "image": "ghcr.io/pixelfed/pixelfed:latest",
+  "needs": [
+   "MySQL",
+   "Redis"
+  ]
+ },
+ "pixelfin": {
+  "image": "ghcr.io/nothing2obvi/pixelfin:latest",
+  "needs": []
+ },
+ "plex-rewind": {
+  "image": "ghcr.io/raunot/plex-rewind:latest",
+  "needs": []
+ },
+ "poenskelisten": {
+  "image": "ghcr.io/aunefyren/poenskelisten:latest",
+  "needs": []
+ },
+ "posterizarr": {
+  "image": "ghcr.io/fscorrupt/posterizarr:latest",
+  "needs": []
+ },
+ "private-captcha": {
+  "image": "ghcr.io/privatecaptcha/privatecaptcha:latest",
+  "needs": []
+ },
+ "profilarr": {
+  "image": "ghcr.io/dictionarry-hub/profilarr:latest",
+  "needs": []
+ },
+ "prometheus": {
+  "image": "ghcr.io/prometheus/prometheus:latest",
+  "needs": []
+ },
+ "pterodactyl": {
+  "image": "ghcr.io/pterodactyl/panel:latest",
+  "needs": []
+ },
+ "pulsarr": {
+  "image": "ghcr.io/jamcalli/pulsarr:latest",
+  "needs": []
+ },
+ "pulse": {
+  "image": "ghcr.io/rcourtman/pulse:latest",
+  "needs": []
+ },
+ "puter": {
+  "image": "ghcr.io/heyputer/puter:latest",
+  "needs": [
+   "MariaDB",
+   "Redis"
+  ]
+ },
+ "qbit-manage": {
+  "image": "ghcr.io/stuffanthings/qbit_manage:latest",
+  "needs": []
+ },
+ "rackpad": {
+  "image": "ghcr.io/kobii-git/rackpad:latest",
+  "needs": []
+ },
+ "rackula": {
+  "image": "ghcr.io/rackulalives/rackula:latest",
+  "needs": []
+ },
+ "readmeabook": {
+  "image": "ghcr.io/kikootwo/readmeabook:latest",
+  "needs": []
+ },
+ "relaticle": {
+  "image": "ghcr.io/relaticle/relaticle:latest",
+  "needs": [
+   "PostgreSQL",
+   "Redis"
+  ]
+ },
+ "runtipi": {
+  "image": "ghcr.io/runtipi/runtipi:latest",
+  "needs": []
+ },
+ "sablier": {
+  "image": "ghcr.io/sablierapp/sablier:latest",
+  "needs": []
+ },
+ "safebucket": {
+  "image": "ghcr.io/safebucket/safebucket:latest",
+  "needs": []
+ },
+ "scraparr": {
+  "image": "ghcr.io/thecfu/scraparr:latest",
+  "needs": []
+ },
+ "scrob": {
+  "image": "ghcr.io/ellite/scrob:latest",
+  "needs": [
+   "PostgreSQL"
+  ]
+ },
+ "scrutiny": {
+  "image": "ghcr.io/analogj/scrutiny:latest",
+  "needs": []
+ },
+ "self-hosted-metrics": {
+  "image": "ghcr.io/kolapsis/shm:latest",
+  "needs": [
+   "PostgreSQL"
+  ]
+ },
+ "sentry": {
+  "image": "ghcr.io/getsentry/sentry:latest",
+  "needs": []
+ },
+ "shelfmark": {
+  "image": "ghcr.io/calibrain/shelfmark:latest",
+  "needs": []
+ },
+ "shiori": {
+  "image": "ghcr.io/go-shiori/shiori:latest",
+  "needs": [
+   "MariaDB",
+   "MySQL",
+   "PostgreSQL"
+  ]
+ },
+ "skysend": {
+  "image": "ghcr.io/skyfay/skysend:latest",
+  "needs": []
+ },
+ "snappymail": {
+  "image": "ghcr.io/the-djmaze/snappymail:latest",
+  "needs": [
+   "MySQL"
+  ]
+ },
+ "soft-serve": {
+  "image": "ghcr.io/charmbracelet/soft-serve:latest",
+  "needs": []
+ },
+ "solidinvoice": {
+  "image": "ghcr.io/solidinvoice/solidinvoice:latest",
+  "needs": [
+   "MySQL"
+  ]
+ },
+ "sortarr": {
+  "image": "ghcr.io/jaredharper1/sortarr:latest",
+  "needs": []
+ },
+ "soulsync": {
+  "image": "ghcr.io/nezreka/soulsync:latest",
+  "needs": []
+ },
+ "spacepad": {
+  "image": "ghcr.io/magweter/spacepad:latest",
+  "needs": []
+ },
+ "sparkybudget": {
+  "image": "ghcr.io/codewithcj/sparkybudget:latest",
+  "needs": []
+ },
+ "spliit": {
+  "image": "ghcr.io/spliit-app/spliit:latest",
+  "needs": [
+   "PostgreSQL"
+  ]
+ },
+ "starbase-80": {
+  "image": "ghcr.io/notclickable-jordan/starbase-80:latest",
+  "needs": []
+ },
+ "storyden": {
+  "image": "ghcr.io/southclaws/storyden:latest",
+  "needs": [
+   "PostgreSQL",
+   "RabbitMQ",
+   "Redis"
+  ]
+ },
+ "subatic": {
+  "image": "ghcr.io/orthdron/subatic:latest",
+  "needs": [
+   "MinIO",
+   "PostgreSQL"
+  ]
+ },
+ "subtrackr": {
+  "image": "ghcr.io/bscott/subtrackr:latest",
+  "needs": []
+ },
+ "suggestarr": {
+  "image": "ghcr.io/giuseppe99barchetta/suggestarr:latest",
+  "needs": []
+ },
+ "sunshine": {
+  "image": "ghcr.io/lizardbyte/sunshine:latest",
+  "needs": []
+ },
+ "sure-finance": {
+  "image": "ghcr.io/we-promise/sure:latest",
+  "needs": []
+ },
+ "surmai": {
+  "image": "ghcr.io/rohitkumbhar/surmai:latest",
+  "needs": []
+ },
+ "tagr": {
+  "image": "ghcr.io/suitux/tagr:latest",
+  "needs": []
+ },
+ "tasmoadmin": {
+  "image": "ghcr.io/tasmoadmin/tasmoadmin:latest",
+  "needs": []
+ },
+ "taxhacker": {
+  "image": "ghcr.io/vas3k/taxhacker:latest",
+  "needs": [
+   "PostgreSQL"
+  ]
+ },
+ "tdarr": {
+  "image": "ghcr.io/haveagitgat/tdarr:latest",
+  "needs": []
+ },
+ "tianji": {
+  "image": "ghcr.io/msgbyte/tianji:latest",
+  "needs": [
+   "PostgreSQL"
+  ]
+ },
+ "ticky": {
+  "image": "ghcr.io/dkorecko/ticky:latest",
+  "needs": []
+ },
+ "tiny-tiny-rss": {
+  "image": "ghcr.io/tt-rss/tt-rss:latest",
+  "needs": [
+   "PostgreSQL"
+  ]
+ },
+ "tracearr": {
+  "image": "ghcr.io/connorgallopo/tracearr:latest",
+  "needs": []
+ },
+ "tracktor": {
+  "image": "ghcr.io/javedh-dev/tracktor:latest",
+  "needs": []
+ },
+ "traefik-manager": {
+  "image": "ghcr.io/chr0nzz/traefik-manager:latest",
+  "needs": []
+ },
+ "trala": {
+  "image": "ghcr.io/dannybouwers/trala:latest",
+  "needs": []
+ },
+ "tubesync": {
+  "image": "ghcr.io/meeb/tubesync:latest",
+  "needs": []
+ },
+ "tugtainer": {
+  "image": "ghcr.io/quenary/tugtainer:latest",
+  "needs": []
+ },
+ "tunarr": {
+  "image": "ghcr.io/chrisbenincasa/tunarr:latest",
+  "needs": []
+ },
+ "typetype": {
+  "image": "ghcr.io/typetype-video/typetype:latest",
+  "needs": [
+   "PostgreSQL"
+  ]
+ },
+ "unpackerr": {
+  "image": "ghcr.io/unpackerr/unpackerr:latest",
+  "needs": []
+ },
+ "unregistry": {
+  "image": "ghcr.io/psviderski/unregistry:latest",
+  "needs": []
+ },
+ "upvote-rss": {
+  "image": "ghcr.io/johnwarne/upvote-rss:latest",
+  "needs": []
+ },
+ "vaultls": {
+  "image": "ghcr.io/7ritn/vaultls:latest",
+  "needs": []
+ },
+ "viniplay": {
+  "image": "ghcr.io/ardoviniandrea/viniplay:latest",
+  "needs": []
+ },
+ "vykar": {
+  "image": "ghcr.io/borgbase/vykar:latest",
+  "needs": []
+ },
+ "wakapi": {
+  "image": "ghcr.io/muety/wakapi:latest",
+  "needs": [
+   "PostgreSQL"
+  ]
+ },
+ "wapy-dev": {
+  "image": "ghcr.io/meceware/wapy.dev:latest",
+  "needs": [
+   "PostgreSQL"
+  ]
+ },
+ "watcharr": {
+  "image": "ghcr.io/sbondco/watcharr:latest",
+  "needs": []
+ },
+ "watchstate": {
+  "image": "ghcr.io/arabcoders/watchstate:latest",
+  "needs": []
+ },
+ "wgdashboard": {
+  "image": "ghcr.io/wgdashboard/wgdashboard:latest",
+  "needs": []
+ },
+ "windmill": {
+  "image": "ghcr.io/windmill-labs/windmill:latest",
+  "needs": [
+   "PostgreSQL"
+  ]
+ },
+ "workout-cool": {
+  "image": "ghcr.io/snouzy/workout-cool:latest",
+  "needs": [
+   "PostgreSQL"
+  ]
+ },
+ "workout-tracker": {
+  "image": "ghcr.io/jovandeginste/workout-tracker:latest",
+  "needs": []
+ },
+ "world-monitor": {
+  "image": "ghcr.io/koala73/worldmonitor:latest",
+  "needs": [
+   "Redis"
+  ]
+ },
+ "writefreely": {
+  "image": "ghcr.io/writefreely/writefreely:latest",
+  "needs": [
+   "MariaDB"
+  ]
+ },
+ "wud": {
+  "image": "ghcr.io/getwud/wud:latest",
+  "needs": []
+ },
+ "xyops": {
+  "image": "ghcr.io/pixlcore/xyops:latest",
+  "needs": []
+ },
+ "yarr": {
+  "image": "ghcr.io/nkanaev/yarr:latest",
+  "needs": []
+ },
+ "yeetfile": {
+  "image": "ghcr.io/benbusby/yeetfile:latest",
+  "needs": [
+   "PostgreSQL"
+  ]
+ },
+ "yt-dlp-web-player": {
+  "image": "ghcr.io/matszwe02/ytdlp_web_player:latest",
+  "needs": []
+ },
+ "yt-zero": {
+  "image": "ghcr.io/pelski/ytzero:latest",
+  "needs": []
+ },
+ "ytptube": {
+  "image": "ghcr.io/arabcoders/ytptube:latest",
+  "needs": []
+ },
+ "yubal": {
+  "image": "ghcr.io/guillevc/yubal:latest",
+  "needs": []
+ },
+ "zerobyte": {
+  "image": "ghcr.io/nicotsx/zerobyte:latest",
+  "needs": []
+ },
+ "zitadel": {
+  "image": "ghcr.io/zitadel/zitadel:latest",
+  "needs": []
+ },
+ "zoneminder": {
+  "image": "ghcr.io/zoneminder/zoneminder:latest",
+  "needs": []
+ }
+}

@@ -1,4 +1,5 @@
 # Gitea Mirror: gerado por verticelab-catalogo. Não edite aqui: a próxima verificação sobrescreve.
+# Versão atual da imagem: v3.99.4
 services:
   gitea-mirror:
     image: ghcr.io/raylabshq/gitea-mirror:latest

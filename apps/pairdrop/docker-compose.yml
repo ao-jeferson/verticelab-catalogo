@@ -1,4 +1,5 @@
 # PairDrop: gerado por verticelab-catalogo. Não edite aqui: a próxima verificação sobrescreve.
+# Versão atual da imagem: v1.11.3-ls153
 services:
   pairdrop:
     image: lscr.io/linuxserver/pairdrop:latest

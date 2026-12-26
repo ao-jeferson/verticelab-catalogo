@@ -1,4 +1,5 @@
 # Cairn: gerado por verticelab-catalogo. Não edite aqui: a próxima verificação sobrescreve.
+# Versão atual da imagem: 1.29.0
 services:
   cairn:
     image: ghcr.io/morgankryze/cairn:latest

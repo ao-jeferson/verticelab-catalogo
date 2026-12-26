@@ -1,0 +1,15 @@
+# Formbricks: gerado por verticelab-catalogo. Não edite aqui: a próxima verificação sobrescreve.
+services:
+  formbricks:
+    image: ghcr.io/formbricks/formbricks:latest
+    container_name: formbricks
+    restart: unless-stopped
+    environment:
+      TZ: "America/Sao_Paulo"
+      PUID: "1000"
+      PGID: "1000"
+    volumes:
+      - /srv/stacks/formbricks/saml-connection:/home/nextjs/apps/web/saml-connection
+      - /srv/stacks/formbricks/uploads:/home/nextjs/apps/web/uploads
+    ports:
+      - "3000:3000"

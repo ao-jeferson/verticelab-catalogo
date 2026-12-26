@@ -1,0 +1,23 @@
+# AzuraCast: gerado por verticelab-catalogo. Não edite aqui: a próxima verificação sobrescreve.
+services:
+  azuracast:
+    image: ghcr.io/azuracast/azuracast:latest
+    container_name: azuracast
+    restart: unless-stopped
+    environment:
+      TZ: "America/Sao_Paulo"
+      PUID: "1000"
+      PGID: "1000"
+    volumes:
+      - /srv/stacks/azuracast/backups:/var/azuracast/backups
+      - /srv/stacks/azuracast/stations:/var/azuracast/stations
+      - /srv/stacks/azuracast/acme:/var/azuracast/storage/acme
+      - /srv/stacks/azuracast/geoip:/var/azuracast/storage/geoip
+      - /srv/stacks/azuracast/rsas:/var/azuracast/storage/rsas
+      - /srv/stacks/azuracast/sftpgo:/var/azuracast/storage/sftpgo
+      - /srv/stacks/azuracast/shoutcast2:/var/azuracast/storage/shoutcast2
+      - /srv/stacks/azuracast/stereo_tool:/var/azuracast/storage/stereo_tool
+      - /srv/stacks/azuracast/uploads:/var/azuracast/storage/uploads
+      - /srv/stacks/azuracast/mysql:/var/lib/mysql
+    ports:
+      - "8080:80"

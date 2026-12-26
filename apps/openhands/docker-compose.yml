@@ -1,4 +1,5 @@
 # OpenHands: gerado por verticelab-catalogo. Não edite aqui: a próxima verificação sobrescreve.
+# Versão atual da imagem: main-amd64
 services:
   openhands:
     image: ghcr.io/openhands/openhands:latest

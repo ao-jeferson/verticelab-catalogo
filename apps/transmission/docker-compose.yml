@@ -1,4 +1,5 @@
 # Transmission: gerado por verticelab-catalogo. Não edite aqui: a próxima verificação sobrescreve.
+# Versão atual da imagem: 4.1.5-r0-ls377
 services:
   transmission:
     image: lscr.io/linuxserver/transmission:latest

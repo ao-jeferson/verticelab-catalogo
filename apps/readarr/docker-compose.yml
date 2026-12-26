@@ -1,4 +1,5 @@
 # Readarr: gerado por verticelab-catalogo. Não edite aqui: a próxima verificação sobrescreve.
+# Versão atual da imagem: 0.4.19.2811-ls400
 services:
   readarr:
     image: lscr.io/linuxserver/readarr:0.4.19-nightly

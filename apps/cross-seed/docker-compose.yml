@@ -1,0 +1,17 @@
+# cross-seed: gerado por verticelab-catalogo. Não edite aqui: a próxima verificação sobrescreve.
+# Versão atual da imagem: version-6.13.10
+services:
+  cross-seed:
+    image: ghcr.io/cross-seed/cross-seed:latest
+    container_name: cross-seed
+    restart: unless-stopped
+    environment:
+      TZ: "America/Sao_Paulo"
+      PUID: "1000"
+      PGID: "1000"
+    volumes:
+      - /srv/stacks/cross-seed/config:/config
+      - /srv/stacks/cross-seed/cross-seeds:/cross-seeds
+      - /srv/stacks/cross-seed/torrents:/torrents
+    ports:
+      - "2468:2468"

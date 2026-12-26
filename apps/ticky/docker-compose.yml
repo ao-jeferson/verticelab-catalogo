@@ -1,0 +1,13 @@
+# Ticky: gerado por verticelab-catalogo. Não edite aqui: a próxima verificação sobrescreve.
+# Versão atual da imagem: 24.04
+services:
+  ticky:
+    image: ghcr.io/dkorecko/ticky:latest
+    container_name: ticky
+    restart: unless-stopped
+    environment:
+      TZ: "America/Sao_Paulo"
+      PUID: "1000"
+      PGID: "1000"
+    ports:
+      - "8080:8080"

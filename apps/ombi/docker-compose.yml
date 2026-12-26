@@ -1,4 +1,5 @@
 # Ombi: gerado por verticelab-catalogo. Não edite aqui: a próxima verificação sobrescreve.
+# Versão atual da imagem: v4.53.10-ls282
 services:
   ombi:
     image: lscr.io/linuxserver/ombi:latest

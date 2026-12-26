@@ -1,0 +1,20 @@
+# SoulSync: gerado por verticelab-catalogo. Não edite aqui: a próxima verificação sobrescreve.
+services:
+  soulsync:
+    image: ghcr.io/nezreka/soulsync:latest
+    container_name: soulsync
+    restart: unless-stopped
+    environment:
+      TZ: "America/Sao_Paulo"
+      PUID: "1000"
+      PGID: "1000"
+    volumes:
+      - /srv/stacks/soulsync/MusicVideos:/app/MusicVideos
+      - /srv/stacks/soulsync/Transfer:/app/Transfer
+      - /srv/stacks/soulsync/config:/app/config
+      - /srv/stacks/soulsync/data:/app/data
+      - /srv/stacks/soulsync/downloads:/app/downloads
+      - /srv/stacks/soulsync/logs:/app/logs
+      - /srv/stacks/soulsync/scripts:/app/scripts
+    ports:
+      - "8008:8008"

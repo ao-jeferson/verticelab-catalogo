@@ -1,4 +1,5 @@
 # Fail2Ban: gerado por verticelab-catalogo. Não edite aqui: a próxima verificação sobrescreve.
+# Versão atual da imagem: 1.1.0-r2-ls53
 services:
   fail2ban:
     image: lscr.io/linuxserver/fail2ban:latest

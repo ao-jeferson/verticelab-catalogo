@@ -1,4 +1,5 @@
 # pyLoad: gerado por verticelab-catalogo. Não edite aqui: a próxima verificação sobrescreve.
+# Versão atual da imagem: 0.5.0b3.dev102-ls270
 services:
   pyload:
     image: lscr.io/linuxserver/pyload-ng:latest

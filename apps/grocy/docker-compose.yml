@@ -1,4 +1,5 @@
 # Grocy: gerado por verticelab-catalogo. Não edite aqui: a próxima verificação sobrescreve.
+# Versão atual da imagem: v4.7.1-ls354
 services:
   grocy:
     image: lscr.io/linuxserver/grocy:latest

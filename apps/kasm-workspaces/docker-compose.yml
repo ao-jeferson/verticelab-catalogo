@@ -1,4 +1,5 @@
 # Kasm Workspaces: gerado por verticelab-catalogo. Não edite aqui: a próxima verificação sobrescreve.
+# Versão atual da imagem: 1.19.0.1-ls164
 services:
   kasm-workspaces:
     image: lscr.io/linuxserver/kasm:latest

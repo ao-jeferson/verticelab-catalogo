@@ -1,4 +1,5 @@
 # Bazarr: gerado por verticelab-catalogo. Não edite aqui: a próxima verificação sobrescreve.
+# Versão atual da imagem: v1.6.3-ls378
 services:
   bazarr:
     image: lscr.io/linuxserver/bazarr:latest

@@ -1,0 +1,12 @@
+# Sortarr: gerado por verticelab-catalogo. Não edite aqui: a próxima verificação sobrescreve.
+services:
+  sortarr:
+    image: ghcr.io/jaredharper1/sortarr:latest
+    container_name: sortarr
+    restart: unless-stopped
+    environment:
+      TZ: "America/Sao_Paulo"
+      PUID: "1000"
+      PGID: "1000"
+    ports:
+      - "8787:8787"

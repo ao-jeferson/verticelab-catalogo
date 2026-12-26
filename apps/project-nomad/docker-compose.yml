@@ -1,4 +1,5 @@
 # Project NOMAD: gerado por verticelab-catalogo. Não edite aqui: a próxima verificação sobrescreve.
+# Versão atual da imagem: 1.36.1
 services:
   project-nomad:
     image: ghcr.io/crosstalk-solutions/project-nomad:latest

@@ -1,0 +1,15 @@
+# Fluxer: gerado por verticelab-catalogo. Não edite aqui: a próxima verificação sobrescreve.
+# Versão atual da imagem: 2026.1223.200053
+services:
+  fluxer:
+    image: ghcr.io/fluxerapp/fluxer:latest
+    container_name: fluxer
+    restart: unless-stopped
+    environment:
+      TZ: "America/Sao_Paulo"
+      PUID: "1000"
+      PGID: "1000"
+    volumes:
+      - /srv/stacks/fluxer/fluxer:/var/lib/fluxer
+    ports:
+      - "8080:80"

@@ -1,4 +1,5 @@
 # Calibre-Web: gerado por verticelab-catalogo. Não edite aqui: a próxima verificação sobrescreve.
+# Versão atual da imagem: 0.6.28-ls415
 services:
   calibre-web:
     image: lscr.io/linuxserver/calibre-web:latest

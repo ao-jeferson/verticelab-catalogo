@@ -1,4 +1,5 @@
 # BentoPDF: gerado por verticelab-catalogo. Não edite aqui: a próxima verificação sobrescreve.
+# Versão atual da imagem: 1.31.9-alpine-slim
 services:
   bentopdf:
     image: ghcr.io/alam00000/bentopdf:latest

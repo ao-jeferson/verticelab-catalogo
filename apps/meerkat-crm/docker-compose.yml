@@ -1,0 +1,13 @@
+# Meerkat CRM: gerado por verticelab-catalogo. Não edite aqui: a próxima verificação sobrescreve.
+# Versão atual da imagem: 1.7.1
+services:
+  meerkat-crm:
+    image: ghcr.io/fbuchner/meerkat-crm:latest
+    container_name: meerkat-crm
+    restart: unless-stopped
+    environment:
+      TZ: "America/Sao_Paulo"
+      PUID: "1000"
+      PGID: "1000"
+    ports:
+      - "8080:8080"

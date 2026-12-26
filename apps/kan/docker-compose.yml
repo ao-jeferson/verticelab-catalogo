@@ -1,4 +1,5 @@
 # Kan: gerado por verticelab-catalogo. Não edite aqui: a próxima verificação sobrescreve.
+# Versão atual da imagem: v0.9.0
 services:
   kan:
     image: ghcr.io/kanbn/kan:latest

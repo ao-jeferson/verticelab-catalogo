@@ -1,4 +1,5 @@
 # Planka: gerado por verticelab-catalogo. Não edite aqui: a próxima verificação sobrescreve.
+# Versão atual da imagem: 2.3.1
 services:
   planka:
     image: ghcr.io/plankanban/planka:latest

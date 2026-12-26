@@ -1,4 +1,5 @@
 # autobrr: gerado por verticelab-catalogo. Não edite aqui: a próxima verificação sobrescreve.
+# Versão atual da imagem: v1.94.0
 services:
   autobrr:
     image: ghcr.io/autobrr/autobrr:latest

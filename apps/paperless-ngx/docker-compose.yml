@@ -1,4 +1,5 @@
 # Paperless-ngx: gerado por verticelab-catalogo. Não edite aqui: a próxima verificação sobrescreve.
+# Versão atual da imagem: 3.6.3
 services:
   paperless-ngx:
     image: ghcr.io/paperless-ngx/paperless-ngx:latest
