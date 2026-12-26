@@ -1,5 +1,4 @@
 # Dagu: gerado por verticelab-catalogo. Não edite aqui: a próxima verificação sobrescreve.
-# Versão atual da imagem: 26.04
 services:
   dagu:
     image: ghcr.io/dagucloud/dagu:latest

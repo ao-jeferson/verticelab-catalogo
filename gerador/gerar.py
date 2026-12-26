@@ -202,18 +202,19 @@ def save_icon(app: dict, etags: dict) -> tuple[str, str]:
 
 
 def report(apps: list[dict], state: dict) -> str:
+    """`apps` são todos os do selfh.st; a Loja só recebe os que têm compose."""
     ready = [a for a in apps if a.get("compose")]
     gone = sorted(image for image, s in state.items() if s.get("falhas", 0) >= MAX_FAILURES)
     lines = [
         "# Situação do catálogo", "",
         "Gerado a cada verificação. O histórico deste arquivo no Git mostra o que mudou.", "",
         "| | Apps |", "|---|---|",
-        f"| No selfh.st | {len(apps)} |", f"| Com compose pronto | {len(ready)} |",
+        f"| No selfh.st | {len(apps)} |", f"| Na Loja: imagem confirmada e compose pronto | {len(ready)} |",
         f"| Conferidos à mão | {sum(a['origin'] == 'curado' for a in ready)} |",
         f"| Imagem conferida no registro | {sum(a['origin'] == 'conferido' for a in ready)} |",
         f"| Encontrados automaticamente | {sum(a['origin'] == 'automatico' for a in ready)} |",
-        f"| Com imagem, mas que precisam de outros serviços | {sum(bool(a.get('needs')) for a in apps)} |",
-        f"| Sem imagem conhecida | {sum('image' not in a for a in apps)} |", "",
+        f"| Fora: precisam de outros serviços | {sum(bool(a.get('needs')) for a in apps)} |",
+        f"| Fora: sem imagem, porta ou confirmação do registro | {sum(not a.get('compose') and not a.get('needs') for a in apps)} |", "",
         "## Imagens que sumiram do registro", "",
         *([f"- `{image}`" for image in gone] or ["Nenhuma."]), "",
         "## Precisam de outros serviços", "",
@@ -229,11 +230,12 @@ def main() -> int:
     automatic = read("estado/automaticos.json", {})
     etags = read("estado/icones.json", {})
     previous = read("catalogo.json", {"apps": []})["apps"]
+    previous_ready = [a for a in previous if a.get("compose")]
 
     bases = installable(json.loads(fetch(INDEX_URL)[0]), set(curated) | set(images))
     directory = github_repos(json.loads(fetch(SOFTWARE_URL)[0]))
     if len(bases) < max(500, len(previous) * 0.8):
-        print(f"O selfh.st trouxe só {len(bases)} apps, contra {len(previous)} antes. Nada foi alterado.", file=sys.stderr)
+        print(f"O selfh.st trouxe só {len(bases)} apps. Nada foi alterado.", file=sys.stderr)
         return 1
 
     known = {**images, **curated}
@@ -258,11 +260,15 @@ def main() -> int:
             origin = "curado" if app_id in curated else "conferido" if app_id in images else "automatico" if app_id in automatic else "sem-imagem"
             source = known.get(app_id) or automatic.get(app_id) or {}
             app = entry(base, source, origin, state.get(source.get("image", ""), {}), directory.get(app_id, {}).get("summary", ""))
-            if app.get("image") and app.get("port") and not app.get("needs"):
+            # Só vai para a Loja o que o registro confirmou e o que sobe sozinho.
+            if app.get("digest") and app.get("port") and not app.get("needs"):
                 app["compose"] = f"apps/{app_id}/docker-compose.yml"
             apps.append(app)
 
         ready = [a for a in apps if a.get("compose")]
+        if len(ready) < len(previous_ready) * 0.8:
+            print(f"Só {len(ready)} apps prontos, contra {len(previous_ready)} antes. Nada foi alterado.", file=sys.stderr)
+            return 1
         for app in ready:
             write(app["compose"], compose.build(app))
         icons = dict(pool.map(lambda a: save_icon(a, etags), ready))
@@ -276,7 +282,8 @@ def main() -> int:
     write("estado/imagens.json", dump({k: v for k, v in state.items() if k in used}))
     write("estado/automaticos.json", dump(automatic))
     write("estado/icones.json", dump({k: v for k, v in icons.items() if v}))
-    # Uma linha por app: o diff do Git mostra só os que mudaram.
+    # Os sem `compose` ficam fora da Loja. Seguem aqui pelos ícones e porque o VerticeLab 4.0.0 recusa um
+    # catálogo que encolheu pela metade. Uma linha por app: o diff do Git mostra só os que mudaram.
     rows = ",\n".join(json.dumps(a, ensure_ascii=False, sort_keys=True) for a in apps)
     write("catalogo.json", f'{{"schema": {SCHEMA}, "apps": [\n{rows}\n]}}\n')
     write("SITUACAO.md", report(apps, state))

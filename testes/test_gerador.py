@@ -112,6 +112,7 @@ class Publicado(unittest.TestCase):
     def test_catalogo_e_composes_combinam(self):
         apps = json.loads((ROOT / "catalogo.json").read_text(encoding="utf-8"))["apps"]
         ready = {a["id"]: a for a in apps if a.get("compose")}
+        self.assertTrue(all(a.get("digest") and not a.get("needs") for a in ready.values()))
         self.assertEqual({p.name for p in (ROOT / "apps").iterdir()}, set(ready))
         for app_id, app in ready.items():
             service = yaml.safe_load((ROOT / app["compose"]).read_text(encoding="utf-8"))["services"][app_id]

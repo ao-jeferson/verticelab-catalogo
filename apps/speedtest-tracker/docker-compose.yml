@@ -1,5 +1,4 @@
 # Speedtest Tracker: gerado por verticelab-catalogo. Não edite aqui: a próxima verificação sobrescreve.
-# Versão atual da imagem: v1.16.0-ls190
 services:
   speedtest-tracker:
     image: lscr.io/linuxserver/speedtest-tracker:latest
