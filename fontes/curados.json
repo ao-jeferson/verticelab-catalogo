@@ -471,6 +471,7 @@
     "description": "Grava câmeras e detecta pessoas e objetos em tempo real.",
     "image": "ghcr.io/blakeblackshear/frigate:stable",
     "port": 8971,
+    "https_port": 8971,
     "source": "Curadoria manual do VerticeLab (o índice selfh.st não traz descrições)",
     "screenshots": [],
     "volumes": [
