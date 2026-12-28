@@ -1,4 +1,5 @@
 # LibreTranslate: gerado por verticelab-catalogo. Não edite aqui: a próxima verificação sobrescreve.
+# As pastas precisam pertencer a libretranslate: sudo chown -R libretranslate /srv/stacks/libretranslate
 services:
   libretranslate:
     image: libretranslate/libretranslate:latest

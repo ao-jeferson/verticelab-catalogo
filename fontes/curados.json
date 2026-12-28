@@ -843,6 +843,7 @@
     "port": 5000,
     "source": "Curadoria manual do VerticeLab (o índice selfh.st não traz descrições)",
     "screenshots": [],
+    "user": "libretranslate",
     "volumes": [
       "/home/libretranslate/.local"
     ]
