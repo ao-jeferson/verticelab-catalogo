@@ -1145,6 +1145,29 @@
     "screenshots": [],
     "volumes": []
   },
+  "opentodo": {
+    "description": "App de tarefas e lembretes que você hospeda no seu próprio servidor. Funciona no celular e no computador, até sem conexão, e compartilha listas com a família ou a equipe. Tudo fica em um único arquivo SQLite, sem banco nem outro serviço. Segundo a documentação do projeto, ocupa cerca de 20 MB de memória.",
+    "image": "ghcr.io/opentodoapp/opentodo:stable",
+    "port": 8080,
+    "source": "Curadoria manual do VerticeLab; descrição e imagens do repositório oficial OpenTodoApp/opentodo (AGPL-3.0)",
+    "screenshots": [
+      "https://raw.githubusercontent.com/OpenTodoApp/opentodo/main/docs/images/quick-add-light.webp",
+      "https://raw.githubusercontent.com/OpenTodoApp/opentodo/main/docs/images/day-light.webp"
+    ],
+    "defaults": {
+      "env": [
+        {
+          "name": "OPENTODO_BASE_URL",
+          "value": "{endereco}",
+          "required": false
+        }
+      ],
+      "note": "Primeiro acesso: abra o endereço do app e crie a conta do dono. A tela pede um código de configuração, que o app imprime no log do container na primeira vez (docker logs opentodo). Não há usuário nem senha padrão. Os dados ficam em /data, em um único arquivo SQLite. OPENTODO_BASE_URL é o endereço em que o app abre; se você usa um domínio próprio, escreva-o no lugar de {endereco}. Sem ele, convites e links usam o endereço da própria requisição."
+    },
+    "volumes": [
+      "/data"
+    ]
+  },
   "overseerr": {
     "description": "Recebe pedidos de filmes e séries para o Plex.",
     "image": "lscr.io/linuxserver/overseerr:latest",
