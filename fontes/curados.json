@@ -777,11 +777,14 @@
     "user": "1000:1000"
   },
   "kanboard": {
-    "description": "Quadro Kanban simples para acompanhar projetos.",
+    "description": "Quadro Kanban para acompanhar projetos e tarefas em colunas, com cartões, prazos e um quadro por projeto. Serve para uso pessoal ou de uma equipe pequena. Por padrão guarda tudo em SQLite, dentro da pasta de dados, então não precisa de banco separado. Extensões podem ser colocadas na pasta de plugins.",
     "image": "kanboard/kanboard:latest",
     "port": 80,
     "source": "Curadoria manual do VerticeLab (o índice selfh.st não traz descrições)",
     "screenshots": [],
+    "defaults": {
+      "note": "Primeiro acesso: usuário admin e senha admin. Troque a senha logo depois de entrar, no perfil do usuário. Quadros, tarefas, anexos e o banco SQLite ficam na pasta de dados (/var/www/app/data). Deixe a opção de Postgres desmarcada, a não ser que você queira um banco separado. A pasta de plugins (/var/www/app/plugins) só precisa de conteúdo se você instalar extensões."
+    },
     "volumes": [
       "/var/www/app/data",
       "/var/www/app/plugins"
