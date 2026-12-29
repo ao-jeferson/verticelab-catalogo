@@ -1558,7 +1558,7 @@
     ]
   },
   "vikunja": {
-    "description": "Listas de tarefas e projetos para você ou sua equipe.",
+    "description": "Quadro de tarefas e projetos para você ou sua equipe, com visão de lista e de quadro Kanban (colunas, como um Trello). Roda como um único container, com SQLite por padrão, então não precisa de banco separado. A IA do VerticeLab move os cartões pela API, com um token de acesso criado no próprio app.",
     "image": "vikunja/vikunja:latest",
     "port": 3456,
     "source": "Curadoria manual do VerticeLab (o índice selfh.st não traz descrições)",
@@ -1576,7 +1576,7 @@
           "required": true
         }
       ],
-      "note": "VIKUNJA_SERVICE_PUBLICURL é o endereço em que o app abre, e sem ele o Vikunja não inicia. Deixe {endereco} e o painel troca pelo endereço do app ao gerar o arquivo. Se você usa outro endereço, como um domínio próprio, escreva-o no lugar."
+      "note": "VIKUNJA_SERVICE_PUBLICURL é o endereço em que o app abre, e sem ele o Vikunja não inicia. Deixe {endereco} e o painel troca pelo endereço do app ao gerar o arquivo. Se você usa outro endereço, como um domínio próprio, escreva-o no lugar. Primeiro acesso: crie a sua conta na tela inicial do app. Os projetos e quadros ficam no banco SQLite dentro da pasta de dados (/db); os arquivos anexados ficam em /app/vikunja/files. Para a IA mover cartões, crie um token de API em Configurações do app, com permissão de tarefas, e informe o token no painel do VerticeLab. O token é um segredo: fica só no painel, nunca no Git."
     }
   },
   "wallabag": {
