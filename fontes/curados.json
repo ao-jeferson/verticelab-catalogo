@@ -175,7 +175,10 @@
     "screenshots": [],
     "volumes": [
       "/beszel_data"
-    ]
+    ],
+    "defaults": {
+      "docker_socket": true
+    }
   },
   "calibre": {
     "description": "Organiza e converte livros digitais, com o programa completo no navegador.",
@@ -322,7 +325,10 @@
     "volumes": [
       "/data"
     ],
-    "suggest": false
+    "suggest": false,
+    "defaults": {
+      "docker_socket": true
+    }
   },
   "draw-io": {
     "description": "Editor de diagramas e fluxogramas no navegador.",
@@ -1231,7 +1237,10 @@
     "volumes": [
       "/data"
     ],
-    "suggest": false
+    "suggest": false,
+    "defaults": {
+      "docker_socket": true
+    }
   },
   "privatebin": {
     "description": "Compartilha textos criptografados que podem se autodestruir.",
@@ -1530,7 +1539,10 @@
     "screenshots": [],
     "volumes": [
       "/app/data"
-    ]
+    ],
+    "defaults": {
+      "docker_socket": true
+    }
   },
   "vaultwarden": {
     "description": "Guarda senhas e funciona com os aplicativos do Bitwarden.",
