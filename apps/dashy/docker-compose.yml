@@ -1,5 +1,4 @@
 # Dashy: gerado por verticelab-catalogo. Não edite aqui: a próxima verificação sobrescreve.
-# Versão atual da imagem: 4.10.10
 services:
   dashy:
     image: ghcr.io/lissy93/dashy:latest

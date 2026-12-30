@@ -1,5 +1,4 @@
 # Ktistec: gerado por verticelab-catalogo. Não edite aqui: a próxima verificação sobrescreve.
-# Versão atual da imagem: 3.16.3
 services:
   ktistec:
     image: ghcr.io/toddsundsted/ktistec:latest

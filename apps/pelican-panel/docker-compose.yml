@@ -1,5 +1,4 @@
 # Pelican Panel: gerado por verticelab-catalogo. Não edite aqui: a próxima verificação sobrescreve.
-# Versão atual da imagem: v1.0.1
 services:
   pelican-panel:
     image: ghcr.io/pelican/panel:latest

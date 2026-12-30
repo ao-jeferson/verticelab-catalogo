@@ -1,5 +1,5 @@
 # TREK: gerado por verticelab-catalogo. Não edite aqui: a próxima verificação sobrescreve.
-# Versão atual da imagem: 5.3.0
+# Versão atual da imagem: 5.3.1
 services:
   trek:
     image: mauriceboe/trek:latest

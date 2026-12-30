@@ -4,13 +4,13 @@ Gerado a cada verificação. O histórico deste arquivo no Git mostra o que mudo
 
 | | Apps |
 |---|---|
-| No selfh.st | 2271 |
+| No selfh.st | 2277 |
 | Na Loja: imagem confirmada e compose pronto | 650 |
-| Conferidos à mão | 141 |
-| Imagem conferida no registro | 329 |
+| Conferidos à mão | 143 |
+| Imagem conferida no registro | 327 |
 | Encontrados automaticamente | 180 |
 | Fora: precisam de outros serviços | 47 |
-| Fora: sem imagem, porta ou confirmação do registro | 1574 |
+| Fora: sem imagem, porta ou confirmação do registro | 1580 |
 
 ## Imagens que sumiram do registro
 

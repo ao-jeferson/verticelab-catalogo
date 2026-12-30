@@ -1,5 +1,4 @@
 # Yuvomi: gerado por verticelab-catalogo. Não edite aqui: a próxima verificação sobrescreve.
-# Versão atual da imagem: 2.102.0
 services:
   yuvomi:
     image: ghcr.io/ulsklyc/yuvomi:latest

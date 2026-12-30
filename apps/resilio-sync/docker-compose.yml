@@ -1,5 +1,4 @@
 # Resilio Sync: gerado por verticelab-catalogo. Não edite aqui: a próxima verificação sobrescreve.
-# Versão atual da imagem: 3.1.2.1076-1-ls272
 services:
   resilio-sync:
     image: lscr.io/linuxserver/resilio-sync:latest

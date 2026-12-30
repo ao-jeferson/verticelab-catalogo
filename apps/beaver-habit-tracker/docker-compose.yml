@@ -1,5 +1,5 @@
 # Beaver Habit Tracker: gerado por verticelab-catalogo. Não edite aqui: a próxima verificação sobrescreve.
-# Versão atual da imagem: v0.11.1
+# Versão atual da imagem: v0.11.2
 # ATENÇÃO: não se sabe onde este app guarda dados. Confira na documentação e ligue a pasta, ou eles se perdem ao atualizar.
 services:
   beaver-habit-tracker:

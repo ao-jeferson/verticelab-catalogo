@@ -1,5 +1,5 @@
 # Reitti: gerado por verticelab-catalogo. Não edite aqui: a próxima verificação sobrescreve.
-# Versão atual da imagem: 5.14.4
+# Versão atual da imagem: 5.14.5
 services:
   reitti:
     image: dedicatedcode/reitti:latest

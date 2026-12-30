@@ -62,14 +62,18 @@ def yes(value) -> bool:
     return str(value).strip().lower() in ("y", "yes", "true", "1")
 
 
-def installable(index: list, known: set[str]) -> list[dict]:
-    """Linhas do índice que são apps. Ele também traz ícones de marcas e aparelhos, que não se instalam."""
+def installable(index: list, known: set[str], listed: set[str] = frozenset()) -> list[dict]:
+    """Linhas do índice que são apps. Ele também traz ícones de marcas e aparelhos, que não se instalam.
+
+    Sem a marca "Self-Hosted" (o índice deixou de trazê-la), vale o que já está no catálogo ou no
+    software.json (`listed`): quem não estiver em nenhum dos dois fica de fora.
+    """
     apps, seen = [], set()
     for row in index:
         if not isinstance(row, list) or len(row) < 8:
             continue
         app_id = str(row[1]).strip().lower()
-        if not ID_RE.fullmatch(app_id) or app_id in seen or ("Self-Hosted" not in str(row[7]) and app_id not in known):
+        if not ID_RE.fullmatch(app_id) or app_id in seen or ("Self-Hosted" not in str(row[7]) and app_id not in known and app_id not in listed):
             continue
         seen.add(app_id)
         apps.append({
@@ -232,7 +236,8 @@ def main() -> int:
     previous = read("catalogo.json", {"apps": []})["apps"]
     previous_ready = [a for a in previous if a.get("compose")]
 
-    bases = installable(json.loads(fetch(INDEX_URL)[0]), set(curated) | set(images))
+    listed = {str(row[2]).strip().lower() for row in json.loads(fetch(SOFTWARE_URL)[0]) if isinstance(row, list) and len(row) > 2}
+    bases = installable(json.loads(fetch(INDEX_URL)[0]), set(curated) | set(images) | {a["id"] for a in previous}, listed)
     directory = github_repos(json.loads(fetch(SOFTWARE_URL)[0]))
     if len(bases) < max(500, len(previous) * 0.8):
         print(f"O selfh.st trouxe só {len(bases)} apps. Nada foi alterado.", file=sys.stderr)
