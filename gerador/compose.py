@@ -62,5 +62,14 @@ def build(app: dict) -> str:
         out += [f"      - {host}:{path}" for path, host in mounts(app_id, app["volumes"]).items()]
     if defaults.get("command"):
         out.append(f"    command: [{', '.join(_quoted(a) for a in defaults['command'].split())}]")
+    if app.get("labels"):
+        out.append("    labels:")
+        out += [f"      - {_quoted(label)}" for label in app["labels"]]
+    if app.get("networks"):
+        out.append("    networks:")
+        out += [f"      - {net}" for net in app["networks"]]
     out += ["    ports:", f'      - "{port}:{app.get("https_port", app["port"])}"']
+    if app.get("networks"):
+        # Redes externas precisam existir antes da stack; a proxy é a do Traefik.
+        out += ["networks:"] + [f"  {net}:\n    external: true" for net in app["networks"]]
     return "\n".join(out) + "\n"

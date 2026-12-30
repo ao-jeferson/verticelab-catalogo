@@ -124,3 +124,14 @@ class Publicado(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class Authelia(unittest.TestCase):
+    def test_authelia_fixa_versao_e_publica_o_forward_auth(self):
+        app = json.loads((ROOT / "fontes" / "curados.json").read_text(encoding="utf-8"))["authelia"]
+        out = compose.build({**app, "id": "authelia", "name": "Authelia"})
+        self.assertNotIn(":latest", out)
+        self.assertIn("traefik.http.middlewares.authelia.forwardauth.address=http://authelia:9091/api/authz/forward-auth", out)
+        y = yaml.safe_load(out)
+        self.assertTrue(y["networks"]["proxy"]["external"])
+        self.assertIn("proxy", y["services"]["authelia"]["networks"])
