@@ -1,4 +1,5 @@
 # Frigate: gerado por verticelab-catalogo. Não edite aqui: a próxima verificação sobrescreve.
+# Abra por https://IP-DO-SERVIDOR:8971. O certificado é do próprio app, e o navegador avisa.
 services:
   frigate:
     image: ghcr.io/blakeblackshear/frigate:stable

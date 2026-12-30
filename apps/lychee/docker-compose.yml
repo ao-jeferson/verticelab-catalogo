@@ -1,5 +1,4 @@
 # Lychee: gerado por verticelab-catalogo. Não edite aqui: a próxima verificação sobrescreve.
-# Versão atual da imagem: v8.0.0-ls96
 services:
   lychee:
     image: lscr.io/linuxserver/lychee:latest

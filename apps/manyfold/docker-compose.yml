@@ -1,5 +1,4 @@
 # Manyfold: gerado por verticelab-catalogo. Não edite aqui: a próxima verificação sobrescreve.
-# Versão atual da imagem: v0.156.0-ls181
 services:
   manyfold:
     image: lscr.io/linuxserver/manyfold:latest

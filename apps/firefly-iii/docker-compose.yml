@@ -1,5 +1,5 @@
 # Firefly III: gerado por verticelab-catalogo. Não edite aqui: a próxima verificação sobrescreve.
-# Versão atual da imagem: v6.7.24
+# Versão atual da imagem: v6.7.25
 services:
   firefly-iii:
     image: fireflyiii/core:latest

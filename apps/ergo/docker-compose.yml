@@ -1,5 +1,4 @@
 # Ergo: gerado por verticelab-catalogo. Não edite aqui: a próxima verificação sobrescreve.
-# Versão atual da imagem: v2.19.1
 services:
   ergo:
     image: ghcr.io/ergochat/ergo:latest

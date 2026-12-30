@@ -1,5 +1,4 @@
 # Healthchecks: gerado por verticelab-catalogo. Não edite aqui: a próxima verificação sobrescreve.
-# Versão atual da imagem: v5.1-ls377
 services:
   healthchecks:
     image: lscr.io/linuxserver/healthchecks:latest

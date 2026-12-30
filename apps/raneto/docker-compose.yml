@@ -1,5 +1,4 @@
 # Raneto: gerado por verticelab-catalogo. Não edite aqui: a próxima verificação sobrescreve.
-# Versão atual da imagem: 0.18.1-ls219
 services:
   raneto:
     image: lscr.io/linuxserver/raneto:latest

@@ -1,5 +1,4 @@
 # Radarr: gerado por verticelab-catalogo. Não edite aqui: a próxima verificação sobrescreve.
-# Versão atual da imagem: 7.1.2.11103-ls332
 services:
   radarr:
     image: lscr.io/linuxserver/radarr:latest

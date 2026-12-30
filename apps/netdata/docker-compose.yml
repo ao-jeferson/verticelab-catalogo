@@ -1,5 +1,5 @@
 # Netdata: gerado por verticelab-catalogo. Não edite aqui: a próxima verificação sobrescreve.
-# Versão atual da imagem: v2.13.0-907-nightly
+# Versão atual da imagem: v2.13.0-970-nightly
 services:
   netdata:
     image: netdata/netdata:latest

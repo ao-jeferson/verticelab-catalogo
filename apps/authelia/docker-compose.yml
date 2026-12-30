@@ -2,7 +2,7 @@
 # Versão atual da imagem: 4.39.28
 services:
   authelia:
-    image: authelia/authelia:latest
+    image: authelia/authelia:4.39.28
     container_name: authelia
     restart: unless-stopped
     environment:
@@ -11,5 +11,16 @@ services:
       PGID: "1000"
     volumes:
       - /srv/stacks/authelia/authelia:/etc/authelia
+    command: ["--config", "/etc/authelia/configuration.yml"]
+    labels:
+      - "traefik.enable=true"
+      - "traefik.http.middlewares.authelia.forwardauth.address=http://authelia:9091/api/authz/forward-auth"
+      - "traefik.http.middlewares.authelia.forwardauth.trustForwardHeader=true"
+      - "traefik.http.middlewares.authelia.forwardauth.authResponseHeaders=Remote-User,Remote-Groups,Remote-Email,Remote-Name"
+    networks:
+      - proxy
     ports:
       - "9091:9091"
+networks:
+  proxy:
+    external: true

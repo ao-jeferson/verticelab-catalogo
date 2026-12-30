@@ -1,5 +1,4 @@
 # Hugo: gerado por verticelab-catalogo. Não edite aqui: a próxima verificação sobrescreve.
-# Versão atual da imagem: v0.173.1
 services:
   hugo:
     image: ghcr.io/gohugoio/hugo:latest

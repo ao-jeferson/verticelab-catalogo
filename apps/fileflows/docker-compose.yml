@@ -1,5 +1,5 @@
 # FileFlows: gerado por verticelab-catalogo. Não edite aqui: a próxima verificação sobrescreve.
-# Versão atual da imagem: 26.12.3.9081
+# Versão atual da imagem: 26.12.4.9117
 services:
   fileflows:
     image: revenz/fileflows:latest

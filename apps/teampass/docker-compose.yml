@@ -1,5 +1,5 @@
 # Teampass: gerado por verticelab-catalogo. Não edite aqui: a próxima verificação sobrescreve.
-# Versão atual da imagem: 3.2.5.2
+# Versão atual da imagem: 3.2.5.3
 services:
   teampass:
     image: teampass/teampass:latest

@@ -1,5 +1,5 @@
 # Databasus: gerado por verticelab-catalogo. Não edite aqui: a próxima verificação sobrescreve.
-# Versão atual da imagem: 3.86.0
+# Versão atual da imagem: 3.87.0
 services:
   databasus:
     image: databasus/databasus:latest

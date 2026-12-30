@@ -1,5 +1,4 @@
 # BookStack: gerado por verticelab-catalogo. Não edite aqui: a próxima verificação sobrescreve.
-# Versão atual da imagem: v26.12.1-ls307
 services:
   bookstack:
     image: lscr.io/linuxserver/bookstack:latest

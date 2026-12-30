@@ -71,9 +71,9 @@
   "versao": "v1.0.3"
  },
  "adibhanna/zennotes:latest": {
-  "digest": "sha256:d92ec6428b54b42dea66153c69d373477df7cd557a14a90d45eba663e6557901",
+  "digest": "sha256:019748aaefa4eb69575a75ef8b8961cbe724f0998432be91ba570a9d21d7cb21",
   "leitor": 2,
-  "lido": "sha256:d92ec6428b54b42dea66153c69d373477df7cd557a14a90d45eba663e6557901",
+  "lido": "sha256:019748aaefa4eb69575a75ef8b8961cbe724f0998432be91ba570a9d21d7cb21",
   "pastas": [
    "/data",
    "/workspace"
@@ -82,12 +82,12 @@
    7878
   ],
   "usuario": "65532:65532",
-  "versao": "2.102.1"
+  "versao": "2.103.0"
  },
  "adminer:latest": {
-  "digest": "sha256:4a422b3bb2b5b2fc425d955ec45538895581c24aebe2b784b21a89ebdb237c58",
+  "digest": "sha256:352b9b23fd11edf088515c625a9f3b4fcf8fc5c168d6d021556cfd9ef228dd36",
   "leitor": 2,
-  "lido": "sha256:4a422b3bb2b5b2fc425d955ec45538895581c24aebe2b784b21a89ebdb237c58",
+  "lido": "sha256:352b9b23fd11edf088515c625a9f3b4fcf8fc5c168d6d021556cfd9ef228dd36",
   "pastas": [],
   "portas": [
    8080
@@ -129,9 +129,9 @@
   "versao": ""
  },
  "akaunting/akaunting:latest": {
-  "digest": "sha256:053be71222eb6397924ee6d3c2250f078750ad0f07bd38364f35e55bf57a711c",
+  "digest": "sha256:f1bb9d9b1b231ec7e0908bf204df868abb32e71fc265569efa031266d2e5d1ea",
   "leitor": 2,
-  "lido": "sha256:053be71222eb6397924ee6d3c2250f078750ad0f07bd38364f35e55bf57a711c",
+  "lido": "sha256:f1bb9d9b1b231ec7e0908bf204df868abb32e71fc265569efa031266d2e5d1ea",
   "pastas": [],
   "portas": [
    80
@@ -166,15 +166,15 @@
   "versao": ""
  },
  "amruthpillai/reactive-resume:latest": {
-  "digest": "sha256:70a8d99ae3180c737d5745b65d620bdeb5e25aa08da8cfb7800d87bc8a8d2ce1",
+  "digest": "sha256:dba9a5670a1c4583beb70054fa8424d5a743b5a2b93d5664651825e3027216b3",
   "leitor": 2,
-  "lido": "sha256:70a8d99ae3180c737d5745b65d620bdeb5e25aa08da8cfb7800d87bc8a8d2ce1",
+  "lido": "sha256:dba9a5670a1c4583beb70054fa8424d5a743b5a2b93d5664651825e3027216b3",
   "pastas": [],
   "portas": [
    3000
   ],
   "usuario": "",
-  "versao": "sha-42762bb249a30c04a1f1b23fb7c28e82b8bd2a33-amd64"
+  "versao": "sha-cf4d8f86b6a536e46767109597399513153ac319-amd64"
  },
  "anirdev/slink:latest": {
   "digest": "sha256:76a397814d61d5d313bd99150eda01b28654c5605a6116d05f51c7131a227456",
@@ -226,7 +226,7 @@
   "usuario": "",
   "versao": "0.9.77"
  },
- "authelia/authelia:latest": {
+ "authelia/authelia:4.39.28": {
   "digest": "sha256:bd97cff4fcbf715b5ff1f9ae286afbe6033afce385302520b0368122d43a6f54",
   "leitor": 2,
   "lido": "sha256:bd97cff4fcbf715b5ff1f9ae286afbe6033afce385302520b0368122d43a6f54",
@@ -249,15 +249,15 @@
   "versao": ""
  },
  "b4bz/homer:latest": {
-  "digest": "sha256:8dfb24308e962e3fd0321d971103651263210ee591c85945bc05a9c755f65e92",
+  "digest": "sha256:9564a2e0a37048213bb7bd12af79c41a4f9d7f9704ba54af3aa1f2eafb780bf7",
   "leitor": 2,
-  "lido": "sha256:8dfb24308e962e3fd0321d971103651263210ee591c85945bc05a9c755f65e92",
+  "lido": "sha256:9564a2e0a37048213bb7bd12af79c41a4f9d7f9704ba54af3aa1f2eafb780bf7",
   "pastas": [],
   "portas": [
    8080
   ],
   "usuario": "1000:1000",
-  "versao": "v26.12.3"
+  "versao": "v26.12.4"
  },
  "balzack/databag:latest": {
   "digest": "sha256:859c5fe640e019f75dc28288240c82a96181cbf2e7509fc9e07270f29828f227",
@@ -322,15 +322,15 @@
   "versao": ""
  },
  "binwiederhier/ntfy:latest": {
-  "digest": "sha256:0d9454429e6ae94723076da75068319e9ad6a9a0d1a4cf73004ba9f21a48e16d",
+  "digest": "sha256:d8d5029228fea8cbb61feb0b1e1cc83d4efbf883912adf2c89faeb76cc8ea757",
   "leitor": 2,
-  "lido": "sha256:0d9454429e6ae94723076da75068319e9ad6a9a0d1a4cf73004ba9f21a48e16d",
+  "lido": "sha256:d8d5029228fea8cbb61feb0b1e1cc83d4efbf883912adf2c89faeb76cc8ea757",
   "pastas": [],
   "portas": [
    80
   ],
   "usuario": "",
-  "versao": "2.39.0"
+  "versao": "2.40.0"
  },
  "blinkospace/blinko:latest": {
   "digest": "sha256:ebbdcc375451570fad37319dea443c062d2a451a45d4f2ee0d98189d4b7615a5",
@@ -344,9 +344,9 @@
   "versao": "1.8.9"
  },
  "bpatrik/pigallery2:latest": {
-  "digest": "sha256:1fd57f8475f051f9a9c21d5af0ded4b38ac438cdefbbb810b91e2b96015982e5",
+  "digest": "sha256:a4f93181e43bdde57e81171dd03b2892100fee8bacb70983240041ba08cfb532",
   "leitor": 2,
-  "lido": "sha256:1fd57f8475f051f9a9c21d5af0ded4b38ac438cdefbbb810b91e2b96015982e5",
+  "lido": "sha256:a4f93181e43bdde57e81171dd03b2892100fee8bacb70983240041ba08cfb532",
   "pastas": [],
   "portas": [
    80
@@ -355,9 +355,9 @@
   "versao": ""
  },
  "brandawg93/peanut:latest": {
-  "digest": "sha256:95955adf44deec734469f23f264dd76c4b409da6ab63aa3a570161373acb7003",
+  "digest": "sha256:5019a89ef5d8757808f079726e35625dc88ab8d1cbd7b14ffcc7e79b9bac1ddb",
   "leitor": 2,
-  "lido": "sha256:95955adf44deec734469f23f264dd76c4b409da6ab63aa3a570161373acb7003",
+  "lido": "sha256:5019a89ef5d8757808f079726e35625dc88ab8d1cbd7b14ffcc7e79b9bac1ddb",
   "pastas": [],
   "portas": [
    8080
@@ -386,9 +386,9 @@
   "versao": ""
  },
  "bugsink/bugsink:latest": {
-  "digest": "sha256:661e8796ae4f6e505d22ca8205bc7ad77214a5e9a18c820299e0f1aa4dc6b1ad",
+  "digest": "sha256:307214ecfaa99ce0af721d4014e7b80bffb6f6a794f99d89e125f388b67b7416",
   "leitor": 2,
-  "lido": "sha256:661e8796ae4f6e505d22ca8205bc7ad77214a5e9a18c820299e0f1aa4dc6b1ad",
+  "lido": "sha256:307214ecfaa99ce0af721d4014e7b80bffb6f6a794f99d89e125f388b67b7416",
   "pastas": [],
   "portas": [],
   "usuario": "bugsink",
@@ -465,9 +465,9 @@
   "versao": "4.20.2"
  },
  "chrisvel/tududi:latest": {
-  "digest": "sha256:6f0fe7def8ae4676a5de93ea822f65383d29be894162c6c8efc78ed6effaf58e",
+  "digest": "sha256:7cc68f9ec7c0ce2ed5e99622b6b4d7419288463853aeae9970dbeb8fb7a78f81",
   "leitor": 2,
-  "lido": "sha256:6f0fe7def8ae4676a5de93ea822f65383d29be894162c6c8efc78ed6effaf58e",
+  "lido": "sha256:7cc68f9ec7c0ce2ed5e99622b6b4d7419288463853aeae9970dbeb8fb7a78f81",
   "pastas": [
    "/app/backups",
    "/app/uploads"
@@ -546,9 +546,9 @@
   "versao": ""
  },
  "coderaiser/cloudcmd:latest": {
-  "digest": "sha256:6e427317dcad6b608dbfa4e14fe6bfcb04082882cefa1ee1d236d689005dcf5b",
+  "digest": "sha256:8eb49baaed675d804179c3b130d4edc538f3444148776eac88f74521bab351fb",
   "leitor": 2,
-  "lido": "sha256:6e427317dcad6b608dbfa4e14fe6bfcb04082882cefa1ee1d236d689005dcf5b",
+  "lido": "sha256:8eb49baaed675d804179c3b130d4edc538f3444148776eac88f74521bab351fb",
   "pastas": [],
   "portas": [
    8000
@@ -654,9 +654,9 @@
   "versao": ""
  },
  "databasus/databasus:latest": {
-  "digest": "sha256:79d99dca0e8a74e3ea341f5e97bcb0806eaf8853c6efdf82ec62d656a4a9590b",
+  "digest": "sha256:ac740ee7e6b90fa9c7237037132ed70c90b354a0291990027b8280ae00fce0e9",
   "leitor": 2,
-  "lido": "sha256:79d99dca0e8a74e3ea341f5e97bcb0806eaf8853c6efdf82ec62d656a4a9590b",
+  "lido": "sha256:ac740ee7e6b90fa9c7237037132ed70c90b354a0291990027b8280ae00fce0e9",
   "pastas": [
    "/databasus-data"
   ],
@@ -664,7 +664,7 @@
    4005
   ],
   "usuario": "",
-  "versao": "3.86.0"
+  "versao": "3.87.0"
  },
  "datarhei/restreamer:latest": {
   "digest": "sha256:813acc9d41d2953b1e7fbb5b281f9a1f68d07fef4e1b30e34472b12d3db9426a",
@@ -684,15 +684,15 @@
   "versao": ""
  },
  "daya0576/beaverhabits:latest": {
-  "digest": "sha256:64d1a5e59d80c1715e2e6c1613c3b423705025ef64503de6ccb3a5fb9700ecac",
+  "digest": "sha256:2bb004d7b3da301367ca620f150ef757d88f2a73d9c1c1b52821c8dba94fae9b",
   "leitor": 2,
-  "lido": "sha256:64d1a5e59d80c1715e2e6c1613c3b423705025ef64503de6ccb3a5fb9700ecac",
+  "lido": "sha256:2bb004d7b3da301367ca620f150ef757d88f2a73d9c1c1b52821c8dba94fae9b",
   "pastas": [],
   "portas": [
    8080
   ],
   "usuario": "nobody",
-  "versao": "v0.11.1"
+  "versao": "v0.11.2"
  },
  "dbeaver/cloudbeaver:latest": {
   "digest": "sha256:d4d5e3c34fe7760625ee8f6915ba74eb0503011bcc915a828b7e6f4a41505e57",
@@ -719,15 +719,15 @@
   "versao": ""
  },
  "dedicatedcode/reitti:latest": {
-  "digest": "sha256:760316b87f6cc080d23acd2d764ebce1d6a9546dba971f6cd609e38d3a5ef11e",
+  "digest": "sha256:ce2650fbd26593f5d23515b3d9f19a1706b0250c0d567b003cea145568d84c53",
   "leitor": 2,
-  "lido": "sha256:760316b87f6cc080d23acd2d764ebce1d6a9546dba971f6cd609e38d3a5ef11e",
+  "lido": "sha256:ce2650fbd26593f5d23515b3d9f19a1706b0250c0d567b003cea145568d84c53",
   "pastas": [],
   "portas": [
    8080
   ],
   "usuario": "root",
-  "versao": "5.14.4"
+  "versao": "5.14.5"
  },
  "deluan/navidrome:latest": {
   "digest": "sha256:3df0fca81d2b81d3ccff31ab654dff091f87925aaf88ff1724fc4a6baed2e04f",
@@ -755,9 +755,9 @@
   "versao": "12.8.0"
  },
  "diygod/rsshub:latest": {
-  "digest": "sha256:7cf4407d13de5155167083dfb0688b67726f200c6e899fb914507db62ee6f84c",
+  "digest": "sha256:d5986ff32a54c8335b5cc7352259295eb41971a0845df8cd98929925419eb9f3",
   "leitor": 2,
-  "lido": "sha256:7cf4407d13de5155167083dfb0688b67726f200c6e899fb914507db62ee6f84c",
+  "lido": "sha256:d5986ff32a54c8335b5cc7352259295eb41971a0845df8cd98929925419eb9f3",
   "pastas": [],
   "portas": [
    1200
@@ -799,9 +799,9 @@
   "versao": ""
  },
  "docuseal/docuseal:latest": {
-  "digest": "sha256:50775ac082f1abcea36460c52a88a7bf7fab3624c47cf74acb9754699f65c0dd",
+  "digest": "sha256:6656895f8a5cb2c260844a823b7ed6159fc8e641eaf72f81a518d89f8d636de2",
   "leitor": 2,
-  "lido": "sha256:50775ac082f1abcea36460c52a88a7bf7fab3624c47cf74acb9754699f65c0dd",
+  "lido": "sha256:6656895f8a5cb2c260844a823b7ed6159fc8e641eaf72f81a518d89f8d636de2",
   "pastas": [],
   "portas": [
    3000
@@ -810,9 +810,9 @@
   "versao": ""
  },
  "dokploy/dokploy:latest": {
-  "digest": "sha256:a5c24515d3fe8702f1e2074ee65b82a3924a60562de207f11abad9d71c837a88",
+  "digest": "sha256:3e16e49fa2abc8419c4cf1892df2ee730c642b2e02cff6a85cc42b60fbfd5a44",
   "leitor": 2,
-  "lido": "sha256:a5c24515d3fe8702f1e2074ee65b82a3924a60562de207f11abad9d71c837a88",
+  "lido": "sha256:3e16e49fa2abc8419c4cf1892df2ee730c642b2e02cff6a85cc42b60fbfd5a44",
   "pastas": [],
   "portas": [
    3000
@@ -1021,9 +1021,9 @@
   "versao": ""
  },
  "espocrm:latest": {
-  "digest": "sha256:4b683fb5136b86199a651f6023504b65fe11638f84e347627d8d8605e1c43c93",
+  "digest": "sha256:a0e20bb89eef28dfae9606eaf6fa4b1fba6e1ec140c7f7c1f899bf2113183b1d",
   "leitor": 2,
-  "lido": "sha256:4b683fb5136b86199a651f6023504b65fe11638f84e347627d8d8605e1c43c93",
+  "lido": "sha256:a0e20bb89eef28dfae9606eaf6fa4b1fba6e1ec140c7f7c1f899bf2113183b1d",
   "pastas": [],
   "portas": [
    80
@@ -1032,15 +1032,15 @@
   "versao": ""
  },
  "etherpad/etherpad:latest": {
-  "digest": "sha256:0651f5a6b283430062cb211023693afa339fbb84ba7309032c0df1d7f0dae125",
+  "digest": "sha256:ab32a8f31cf49391625c3c16889db3da0c4f05080d5e956a5ce2fa43482699ef",
   "leitor": 2,
-  "lido": "sha256:0651f5a6b283430062cb211023693afa339fbb84ba7309032c0df1d7f0dae125",
+  "lido": "sha256:ab32a8f31cf49391625c3c16889db3da0c4f05080d5e956a5ce2fa43482699ef",
   "pastas": [],
   "portas": [
    9001
   ],
   "usuario": "etherpad",
-  "versao": "3.4.0"
+  "versao": "3.5.0"
  },
  "evanbuss/openbooks:latest": {
   "digest": "sha256:5a1640d297d5bdcb6ebbb7e164141a8f25f0264c1ab0fc2a3115e834a94a35e0",
@@ -1142,9 +1142,9 @@
   "versao": "26.04"
  },
  "fireflyiii/core:latest": {
-  "digest": "sha256:86e8bc9be181fb36f038d262b5246ba21e4dc350238096609ccb9f2dd33ea46b",
+  "digest": "sha256:725ab52491ee85353234440e831e649b6bf35de84c6d2ee283324cfe055f0d60",
   "leitor": 2,
-  "lido": "sha256:86e8bc9be181fb36f038d262b5246ba21e4dc350238096609ccb9f2dd33ea46b",
+  "lido": "sha256:725ab52491ee85353234440e831e649b6bf35de84c6d2ee283324cfe055f0d60",
   "pastas": [
    "/var/www/html/storage/upload"
   ],
@@ -1154,7 +1154,7 @@
    9000
   ],
   "usuario": "www-data",
-  "versao": "v6.7.24"
+  "versao": "v6.7.25"
  },
  "flink:latest": {
   "digest": "sha256:d2241f443a23b2283a8e95286cc604f48a6d6e3d721157c65f758e49d321bf11",
@@ -1228,9 +1228,9 @@
   "versao": ""
  },
  "g0t3nks/amutorrent:latest": {
-  "digest": "sha256:46d0146799c63b792e89357c68deb93b659a767e16f0a56833befc7d443eb9ea",
+  "digest": "sha256:9f6b095e0d813bdb661f03db0091989aa371551e92e5d38fc4ec9146beba70dd",
   "leitor": 2,
-  "lido": "sha256:46d0146799c63b792e89357c68deb93b659a767e16f0a56833befc7d443eb9ea",
+  "lido": "sha256:9f6b095e0d813bdb661f03db0091989aa371551e92e5d38fc4ec9146beba70dd",
   "pastas": [],
   "portas": [
    4000
@@ -1248,15 +1248,15 @@
   "versao": ""
  },
  "gerbera/gerbera:latest": {
-  "digest": "sha256:6bbb9de1fb625e4ea2bd2ec5e5d4dd0cc94a9754fc61b2427f8dff99450617f5",
+  "digest": "sha256:0de05e4c6fa3c51baa854ebdd4215fade772a20fa84bd8c15f193d3c5015b227",
   "leitor": 2,
-  "lido": "sha256:6bbb9de1fb625e4ea2bd2ec5e5d4dd0cc94a9754fc61b2427f8dff99450617f5",
+  "lido": "sha256:0de05e4c6fa3c51baa854ebdd4215fade772a20fa84bd8c15f193d3c5015b227",
   "pastas": [],
   "portas": [
    49494
   ],
   "usuario": "",
-  "versao": "3.3.0-debug"
+  "versao": "3.4.0-debug"
  },
  "germannewsmaker/myspeed:latest": {
   "digest": "sha256:3a3e774b3f78d930a5a962d625b99bcb3d71730bfeb4a6b93e04fd38cfe7d9a9",
@@ -1272,7 +1272,7 @@
   "versao": ""
  },
  "ghcr.io/0pandadev/ziit:latest": {
-  "digest": "sha256:658156ad67275bc1a937e464bc09372b263a9e27ea844232b1b84821c919bd5f",
+  "digest": "sha256:8776169ff35e1ba9150fc906f2093e96f9ef2a3ad3cc69ac0a9bbbba961602c9",
   "leitor": 2,
   "lido": "sha256:658156ad67275bc1a937e464bc09372b263a9e27ea844232b1b84821c919bd5f",
   "pastas": [],
@@ -1283,7 +1283,7 @@
   "versao": ""
  },
  "ghcr.io/0xfurai/peekaping:latest": {
-  "digest": "sha256:89c87fa6c1170613915ecd90534730c988367b659521740b648faacb3bc28ba5",
+  "digest": "sha256:80e44adb3b450d134aa897e148879f311e98a8e0956eda2c558aa6d295016050",
   "leitor": 2,
   "lido": "sha256:89c87fa6c1170613915ecd90534730c988367b659521740b648faacb3bc28ba5",
   "pastas": [],
@@ -1294,7 +1294,7 @@
   "versao": ""
  },
  "ghcr.io/291-group/lan-orangutan:latest": {
-  "digest": "sha256:902298992cc69ea6836920727056f6518fa8c0e1c7f07306eafae72afe68f0ab",
+  "digest": "sha256:e33087358e7b9deba4413cfe88933fa7ea00600612b7646cd26f6be2fab27ffd",
   "leitor": 2,
   "lido": "sha256:902298992cc69ea6836920727056f6518fa8c0e1c7f07306eafae72afe68f0ab",
   "pastas": [],
@@ -1360,7 +1360,7 @@
   "versao": "3.0.1"
  },
  "ghcr.io/afairgiant/medikeep:latest": {
-  "digest": "sha256:4f41afc3dc69ca1b7df106c21bc23be136760b67de894d01503e4c6dceae8a27",
+  "digest": "sha256:d2b6793df50e707dd4d3325563c3c899432b9a8938b162b4e32f8c92ec48ed24",
   "leitor": 2,
   "lido": "sha256:4f41afc3dc69ca1b7df106c21bc23be136760b67de894d01503e4c6dceae8a27",
   "pastas": [],
@@ -1371,7 +1371,7 @@
   "versao": "v0.76.1"
  },
  "ghcr.io/afaneca/myfin:latest": {
-  "digest": "sha256:2ae6669fede0158615fd53951a558f3b36f1a7bd94edf9b8bdf908f1b6bb5f01",
+  "digest": "sha256:ea923ec04895f518d27c49f92b643d8a13cd97faed22472cf374ee63b147b76d",
   "leitor": 2,
   "lido": "sha256:2ae6669fede0158615fd53951a558f3b36f1a7bd94edf9b8bdf908f1b6bb5f01",
   "pastas": [],
@@ -1496,7 +1496,7 @@
   "versao": "v1.11.3-amd64"
  },
  "ghcr.io/arabcoders/ytptube:latest": {
-  "digest": "sha256:5ac3c572b5c84511cee15a9b7a0d6dddcfc375e09196be5b4b679839d0a8dd85",
+  "digest": "sha256:4605f21c8bbdbbc3a698a2dca33d70329cb8a0281d9211a55a5e6c2768ed82a4",
   "leitor": 2,
   "lido": "sha256:5ac3c572b5c84511cee15a9b7a0d6dddcfc375e09196be5b4b679839d0a8dd85",
   "pastas": [
@@ -1596,7 +1596,7 @@
   "versao": "v1.94.0"
  },
  "ghcr.io/autobrr/netronome:latest": {
-  "digest": "sha256:6fca12258fd3290e532c49d6853f8078db4af8fd9602fe085168b812fffb14f5",
+  "digest": "sha256:31bbd3a278f37fbee67fedbdbc42c06a896827250bf15b9e78c66a8ed27c6b5e",
   "leitor": 2,
   "lido": "sha256:6fca12258fd3290e532c49d6853f8078db4af8fd9602fe085168b812fffb14f5",
   "pastas": [],
@@ -1633,7 +1633,7 @@
   "versao": ""
  },
  "ghcr.io/azuracast/azuracast:latest": {
-  "digest": "sha256:25e95c555bb08a56ce04a5f2d8881f828134c2e66251df2bd3c058d157df9bbc",
+  "digest": "sha256:9378b05a9a13b826f4554603f2efb53a9ff603b77f89e41ca6387a4e5c272a98",
   "leitor": 2,
   "lido": "sha256:25e95c555bb08a56ce04a5f2d8881f828134c2e66251df2bd3c058d157df9bbc",
   "pastas": [
@@ -1658,7 +1658,7 @@
   "versao": ""
  },
  "ghcr.io/basecamp/fizzy:latest": {
-  "digest": "sha256:b8fd0f7bc0eb3bff9b9e8c0d02790ecc2946d287271b2637def7c364c341c345",
+  "digest": "sha256:a637947f98b2a21c3916f43ca6461b25836bbe1275c3d35b3579372ea35d85dd",
   "leitor": 2,
   "lido": "sha256:b8fd0f7bc0eb3bff9b9e8c0d02790ecc2946d287271b2637def7c364c341c345",
   "pastas": [],
@@ -1735,7 +1735,7 @@
   "versao": ""
  },
  "ghcr.io/blizzhacker/romarr:latest": {
-  "digest": "sha256:3da36fece71094dca735dda49da04fc366238d29f86ac91ec9163cf585a5b801",
+  "digest": "sha256:05ddb2306aa43bd7ff2be5fe4188945548239637d8f4e07de5945ee9e00f774a",
   "leitor": 2,
   "lido": "sha256:3da36fece71094dca735dda49da04fc366238d29f86ac91ec9163cf585a5b801",
   "pastas": [
@@ -1771,7 +1771,7 @@
   "versao": "v2.4.0"
  },
  "ghcr.io/bookorbit/bookorbit:latest": {
-  "digest": "sha256:35efa51e56a50dc37df2d864da497395f3900cf8dd747ce8d8dc12e721b3d898",
+  "digest": "sha256:7311c33f36776d505b85e865b7a79e34590bfc9bdba1c02e2b87ee817ea067e4",
   "leitor": 2,
   "lido": "sha256:35efa51e56a50dc37df2d864da497395f3900cf8dd747ce8d8dc12e721b3d898",
   "pastas": [],
@@ -1793,7 +1793,7 @@
   "versao": "0.31.0"
  },
  "ghcr.io/bretzel-app/crumbs:latest": {
-  "digest": "sha256:61ac82d4f20ab26b68ea4903f81b65920820970014bbb43d236841e05de91a6b",
+  "digest": "sha256:b0dfb4ffa090e704f42f0fe7ee0bac629b2383bec868c407c871c6eedfd479c7",
   "leitor": 2,
   "lido": "sha256:61ac82d4f20ab26b68ea4903f81b65920820970014bbb43d236841e05de91a6b",
   "pastas": [
@@ -1817,7 +1817,7 @@
   "versao": "0.9.0"
  },
  "ghcr.io/bulwarkmail/webmail:latest": {
-  "digest": "sha256:0cc53003a3d563d826911610b062d1202f1717f642019c6fe5fc1fa958b7ff62",
+  "digest": "sha256:2c6407a40c4a0413a7d1007978382c4076c4dba6f43d32a9a3f8b37b5eaeaf59",
   "leitor": 2,
   "lido": "sha256:0cc53003a3d563d826911610b062d1202f1717f642019c6fe5fc1fa958b7ff62",
   "pastas": [],
@@ -1883,7 +1883,7 @@
   "versao": ""
  },
  "ghcr.io/cenodude/crosswatch:latest": {
-  "digest": "sha256:7aec0efe84e1d20fdcd7324ac3b0dbf4e64da0b99052d29513dc0e57e9b8a819",
+  "digest": "sha256:0f91a6adcf6143a9bd80d1ef4fc2f6ab8ee35c9d0dc878cc566a70f17855639b",
   "leitor": 2,
   "lido": "sha256:7aec0efe84e1d20fdcd7324ac3b0dbf4e64da0b99052d29513dc0e57e9b8a819",
   "pastas": [
@@ -1950,7 +1950,7 @@
   "versao": "1.21.0"
  },
  "ghcr.io/chattocorp/chatto:latest": {
-  "digest": "sha256:7cff741ec2737d9c3511a107f958f21c511f6f2707d8bf998d02a0bfb7484d29",
+  "digest": "sha256:1ab85a99e00f4d4437b5ae51ee35958f4922bb64bc43c4826b3f060d93ed70d9",
   "leitor": 2,
   "lido": "sha256:7cff741ec2737d9c3511a107f958f21c511f6f2707d8bf998d02a0bfb7484d29",
   "pastas": [],
@@ -1961,7 +1961,7 @@
   "versao": "0.6.2"
  },
  "ghcr.io/chevereto/chevereto:latest": {
-  "digest": "sha256:9c22c83043cf2c7ed730c36debfad9312fcbfbd8bf45478cd182191f3c8c9e41",
+  "digest": "sha256:1d0914d78b71cb7ceb730f81d16e2268972a63026180fa5a617cf3aee4c8a05e",
   "leitor": 2,
   "lido": "sha256:9c22c83043cf2c7ed730c36debfad9312fcbfbd8bf45478cd182191f3c8c9e41",
   "pastas": [],
@@ -1973,7 +1973,7 @@
   "versao": "5.0.3"
  },
  "ghcr.io/chibisafe/chibisafe:latest": {
-  "digest": "sha256:17d1da83ba5645651a15882958717d7b929a4cf01c1ab4e17119f63f8b6f846f",
+  "digest": "sha256:df74f1ee86b4925bc9c857a7f85291370da8b61968c1a2500377432af3c0e2b4",
   "leitor": 2,
   "lido": "sha256:17d1da83ba5645651a15882958717d7b929a4cf01c1ab4e17119f63f8b6f846f",
   "pastas": [],
@@ -1984,7 +1984,7 @@
   "versao": ""
  },
  "ghcr.io/chr0nzz/traefik-manager:latest": {
-  "digest": "sha256:8aa8c47272c4a79225a51f75c988a28f0d3594a3e34c67b1e21ab69e5f54f202",
+  "digest": "sha256:a919266079eba3d9f68bff27749026eb639c004b68abbfc61c069797d874d35f",
   "leitor": 2,
   "lido": "sha256:8aa8c47272c4a79225a51f75c988a28f0d3594a3e34c67b1e21ab69e5f54f202",
   "pastas": [],
@@ -2017,7 +2017,7 @@
   "versao": "v1.1.7"
  },
  "ghcr.io/clusterzx/paperless-ai:latest": {
-  "digest": "sha256:7b2e0ebbcb908eeaf8565786fba6ed6490c440bdfdb5845ff5e1a527285fb9cd",
+  "digest": "sha256:6f8af41aa7dfd05ada62101ea409d7ebaa222b058e8a51f5eeaa79aa0eb6b293",
   "leitor": 2,
   "lido": "sha256:7b2e0ebbcb908eeaf8565786fba6ed6490c440bdfdb5845ff5e1a527285fb9cd",
   "pastas": [
@@ -2054,7 +2054,7 @@
   "versao": "v.21"
  },
  "ghcr.io/connorgallopo/tracearr:latest": {
-  "digest": "sha256:e40dd4576ff3278f8b2d134a7587745ecabce5d934780b5edb507da2dc47acea",
+  "digest": "sha256:6af09827a7b955f0da1592e610f2a906a248fbec7dbef3414d3c39f8bb0e1df9",
   "leitor": 2,
   "lido": "sha256:e40dd4576ff3278f8b2d134a7587745ecabce5d934780b5edb507da2dc47acea",
   "pastas": [],
@@ -2065,7 +2065,7 @@
   "versao": "v3.4.0"
  },
  "ghcr.io/cooklang/cookcli:latest": {
-  "digest": "sha256:87b4f1fff15a4bcbcf4f96a44a183cfc9eea3a9f16f4d257e80e44e71da3dd89",
+  "digest": "sha256:67b8a4142efc5f75c9752d2484e1d01365042b026d388fefc008348d32886783",
   "leitor": 2,
   "lido": "sha256:87b4f1fff15a4bcbcf4f96a44a183cfc9eea3a9f16f4d257e80e44e71da3dd89",
   "pastas": [
@@ -2091,7 +2091,7 @@
   "versao": "4.7.13"
  },
  "ghcr.io/cross-seed/cross-seed:latest": {
-  "digest": "sha256:9485158e070d710118140c5b043b2e9f1217b6e97d5b6455febcef912d54a967",
+  "digest": "sha256:d09a4e032a667e2f9d25042dff03c360a6a3b29da7d47c2d94167781e13b670a",
   "leitor": 2,
   "lido": "sha256:9485158e070d710118140c5b043b2e9f1217b6e97d5b6455febcef912d54a967",
   "pastas": [],
@@ -2102,7 +2102,7 @@
   "versao": "version-6.13.10"
  },
  "ghcr.io/crosstalk-solutions/project-nomad:latest": {
-  "digest": "sha256:fb096e3a3d016cc430c8d980be574702aa6694714a872a7cf8ae67d05a6199dd",
+  "digest": "sha256:91c40405b5b18184024d0c61ceeb3027fe9583bac03551d900f3a1bc0bb0a53e",
   "leitor": 2,
   "lido": "sha256:fb096e3a3d016cc430c8d980be574702aa6694714a872a7cf8ae67d05a6199dd",
   "pastas": [],
@@ -2124,7 +2124,7 @@
   "versao": ""
  },
  "ghcr.io/dagucloud/dagu:latest": {
-  "digest": "sha256:8132f4ccba348a135137264dd7e97f42823d540b1b5c72a981342a07dcbd8744",
+  "digest": "sha256:b62d721459968ffdfbbaad1d07bad9fcf9cd3d2c9955c57858723ee3cf71a60c",
   "leitor": 2,
   "lido": "sha256:8132f4ccba348a135137264dd7e97f42823d540b1b5c72a981342a07dcbd8744",
   "pastas": [],
@@ -2146,7 +2146,7 @@
   "versao": "v2.5.1"
  },
  "ghcr.io/danielbrendel/hortusfox-web:latest": {
-  "digest": "sha256:796588177b3a2e1df500362aeb2618e2447e98ed2926e3dc0415177fd4de0a6b",
+  "digest": "sha256:4dfdf520be39231a186be5eb0a5027f183dc7e26b2634d0d7d646136226904c6",
   "leitor": 2,
   "lido": "sha256:796588177b3a2e1df500362aeb2618e2447e98ed2926e3dc0415177fd4de0a6b",
   "pastas": [
@@ -2364,7 +2364,7 @@
   "versao": "1"
  },
  "ghcr.io/endurain-project/endurain:latest": {
-  "digest": "sha256:0b2bc3b2ce6274b0189997ae7563d7968d7979d0e870661434077ad67c2557bd",
+  "digest": "sha256:b5363e449f8455a89990b157b8040a1b1b91de4c0dc171f823f471593e1de860",
   "leitor": 2,
   "lido": "sha256:0b2bc3b2ce6274b0189997ae7563d7968d7979d0e870661434077ad67c2557bd",
   "pastas": [],
@@ -2375,7 +2375,7 @@
   "versao": ""
  },
  "ghcr.io/ergochat/ergo:latest": {
-  "digest": "sha256:ef885e44f7fa19101bbbc41baef11dc280dc8107465dccaf6f0860f41b48a682",
+  "digest": "sha256:d02ccdb9193428519acbd3a533818b4a7d05d55633212d2d57c6b7237964c080",
   "leitor": 2,
   "lido": "sha256:ef885e44f7fa19101bbbc41baef11dc280dc8107465dccaf6f0860f41b48a682",
   "pastas": [
@@ -2400,7 +2400,7 @@
   "versao": "0.5.2"
  },
  "ghcr.io/esphome/esphome:latest": {
-  "digest": "sha256:fdb7390acb8882e11648b96b1fb40c0dff3955ae49ff3c589e111bec717ca122",
+  "digest": "sha256:ea612bdd139049795a2198cf11535867a393342de2e4c131d3d776be808cfa22",
   "leitor": 2,
   "lido": "sha256:fdb7390acb8882e11648b96b1fb40c0dff3955ae49ff3c589e111bec717ca122",
   "pastas": [
@@ -2492,7 +2492,7 @@
   "versao": "1.33.0-amd64"
  },
  "ghcr.io/fclairamb/solidping:latest": {
-  "digest": "sha256:3b677e9b6f9963a866e60ed48159da1f29fcb6ea8b669c8be8bde2516a80b9b3",
+  "digest": "sha256:c0f1fc53e7f24638f079466ab20a6ba55e88e4fb013e7f7b03234952ea9cdc24",
   "leitor": 2,
   "lido": "sha256:3b677e9b6f9963a866e60ed48159da1f29fcb6ea8b669c8be8bde2516a80b9b3",
   "pastas": [
@@ -2552,7 +2552,7 @@
   "versao": "v3.5.2"
  },
  "ghcr.io/flohoss/gocron:latest": {
-  "digest": "sha256:5b95c0b4cf9524f811433e63d35688575a90e3c9ec0b565005d6a31b6cc206a5",
+  "digest": "sha256:b9d5d5c92c2c0437f647f33bb056ac8c69ed43b195bb960115a7f50f0de97a24",
   "leitor": 2,
   "lido": "sha256:5b95c0b4cf9524f811433e63d35688575a90e3c9ec0b565005d6a31b6cc206a5",
   "pastas": [],
@@ -2563,7 +2563,7 @@
   "versao": "v0.15.4"
  },
  "ghcr.io/fluxerapp/fluxer:latest": {
-  "digest": "sha256:5f88ad8652001f2568f2d43e25e7a209803f01e5ce67602277dbf4d70ea9ab3d",
+  "digest": "sha256:78eb87fbfc9fdbf61e8054ea038c64f6b764ca24d5c09acef7c9214fd6feb648",
   "leitor": 2,
   "lido": "sha256:5f88ad8652001f2568f2d43e25e7a209803f01e5ce67602277dbf4d70ea9ab3d",
   "pastas": [
@@ -2642,7 +2642,7 @@
   "versao": "4.0.13"
  },
  "ghcr.io/fuzzygrim/yamtrack:latest": {
-  "digest": "sha256:78497b454b2b52d3b1062f6fd238351d714cff0895db4369e49ace36f4622e75",
+  "digest": "sha256:c45b8057eee7f924871edb67463ceab012707a666516be32c5f5ec043ccf19f6",
   "leitor": 2,
   "lido": "sha256:78497b454b2b52d3b1062f6fd238351d714cff0895db4369e49ace36f4622e75",
   "pastas": [],
@@ -2758,7 +2758,7 @@
   "versao": ""
  },
  "ghcr.io/giuseppe99barchetta/suggestarr:latest": {
-  "digest": "sha256:5245450a1e8c49f738c68461dbfe36769c802ab34e51b786ed8ae112e547e27e",
+  "digest": "sha256:21e064c96d82e687ab0103c711c278be185609869a271cd57a046f36a87fe4e5",
   "leitor": 2,
   "lido": "sha256:5245450a1e8c49f738c68461dbfe36769c802ab34e51b786ed8ae112e547e27e",
   "pastas": [],
@@ -2780,7 +2780,7 @@
   "versao": ""
  },
  "ghcr.io/gohugoio/hugo:latest": {
-  "digest": "sha256:de8d15c3cdc2b0b595e83231d8d0bc4ca741516e57fdd5c41a0988ab258ae227",
+  "digest": "sha256:0529a63bdeefc210bf91fda7beb9db9a9a98bb385e3453b3e3936b6b33a992e1",
   "leitor": 2,
   "lido": "sha256:de8d15c3cdc2b0b595e83231d8d0bc4ca741516e57fdd5c41a0988ab258ae227",
   "pastas": [
@@ -2853,7 +2853,7 @@
   "versao": "v1.3.0"
  },
  "ghcr.io/hargata/lubelogger:latest": {
-  "digest": "sha256:cdfd841eea84b652cca5401dc7edfca9f400970ab472025246f92323b2ce36e1",
+  "digest": "sha256:3cae94c009e150f2d9a60d1c9b9a7ef6eaf6bac50c73a8fd598d55d6b9210c78",
   "leitor": 2,
   "lido": "sha256:cdfd841eea84b652cca5401dc7edfca9f400970ab472025246f92323b2ce36e1",
   "pastas": [],
@@ -2951,7 +2951,7 @@
   "versao": ""
  },
  "ghcr.io/home-assistant/home-assistant:stable": {
-  "digest": "sha256:fa89e5dd48140095bf5294949a4c8fdf5fd1bcf25bd2ef5b94638a68a140bbae",
+  "digest": "sha256:c3df3045f5b54ba0d889fe0f584284fb0c0feb249e2cfd93c1908e831d6cbfea",
   "leitor": 2,
   "lido": "sha256:fa89e5dd48140095bf5294949a4c8fdf5fd1bcf25bd2ef5b94638a68a140bbae",
   "pastas": [],
@@ -2960,7 +2960,7 @@
   "versao": "2026.12.3"
  },
  "ghcr.io/hoshinosuzumi/chronoframe:latest": {
-  "digest": "sha256:08425c4924af5bc343cb32bfd89cfa87e69fce03ea84cb182519c7b22a70a731",
+  "digest": "sha256:250fbb1646c7601a4994098e9763f4edc7229070c1ae8d81b3caf3be37492108",
   "leitor": 2,
   "lido": "sha256:08425c4924af5bc343cb32bfd89cfa87e69fce03ea84cb182519c7b22a70a731",
   "pastas": [
@@ -2973,7 +2973,7 @@
   "versao": ""
  },
  "ghcr.io/hotio/whisparr:latest": {
-  "digest": "sha256:1df11120e82c0df28f10338beb05ba3212518acd693d179d45184e6eb7824e91",
+  "digest": "sha256:cdd8473f1d101eac95a7b93d307be32026b8c899b7dcd8c71cd57b0b16ce7b61",
   "leitor": 2,
   "lido": "sha256:1df11120e82c0df28f10338beb05ba3212518acd693d179d45184e6eb7824e91",
   "pastas": [
@@ -3159,7 +3159,7 @@
   "versao": "2.2.1"
  },
  "ghcr.io/jeffcaldwellca/mkcertweb:latest": {
-  "digest": "sha256:a9e29a008957eeb37578fccc547d41b48794fb47ba6934c647850f0f845f0ba9",
+  "digest": "sha256:c750ef4757c1c8bce88aa410b4e7d8b68897f76e2a8b2e8ef29238bd3ed181d4",
   "leitor": 2,
   "lido": "sha256:a9e29a008957eeb37578fccc547d41b48794fb47ba6934c647850f0f845f0ba9",
   "pastas": [],
@@ -3266,7 +3266,7 @@
   "versao": "v0.9.0"
  },
  "ghcr.io/karakeep-app/karakeep:latest": {
-  "digest": "sha256:3429371ea206a3a09e304b90289a37c7b9c2e3de9e0b8af86ab2213197489249",
+  "digest": "sha256:0eec4a6d0984edb0eced70a04102c200f659f0cab4df8ba4d92862f1745d1f56",
   "leitor": 2,
   "lido": "sha256:3429371ea206a3a09e304b90289a37c7b9c2e3de9e0b8af86ab2213197489249",
   "pastas": [],
@@ -3300,7 +3300,7 @@
   "versao": "1.4.0"
  },
  "ghcr.io/kimdre/doco-cd:latest": {
-  "digest": "sha256:33a8660fdc6670fcbdb101020d80b4a852b0ee86febc0ba9bba2ba0dcfd21173",
+  "digest": "sha256:f1e08e724653f290d4dc5fd08bcf9dd93bd538993eb1917d86e9331be4b73ad6",
   "leitor": 2,
   "lido": "sha256:33a8660fdc6670fcbdb101020d80b4a852b0ee86febc0ba9bba2ba0dcfd21173",
   "pastas": [],
@@ -3348,7 +3348,7 @@
   "versao": ""
  },
  "ghcr.io/koala73/worldmonitor:latest": {
-  "digest": "sha256:2955c0c5e0bee97817c17570bd8b7fa63fe5cb49f7d95f2a4b46864947253297",
+  "digest": "sha256:4a06687a4d7a396d338453877e9d19f00639d040d642ffb095c7851a85f3eab7",
   "leitor": 2,
   "lido": "sha256:2955c0c5e0bee97817c17570bd8b7fa63fe5cb49f7d95f2a4b46864947253297",
   "pastas": [],
@@ -3359,7 +3359,7 @@
   "versao": "2.11.11"
  },
  "ghcr.io/kobii-git/rackpad:latest": {
-  "digest": "sha256:522a79ca0c712ff1788a778a51777e6fa4afe0beae6d40b061972a2981264cca",
+  "digest": "sha256:3792dba35328eb60954964860cae60536ca734157c340647e6ea7da11f9dac7f",
   "leitor": 2,
   "lido": "sha256:522a79ca0c712ff1788a778a51777e6fa4afe0beae6d40b061972a2981264cca",
   "pastas": [
@@ -3372,7 +3372,7 @@
   "versao": ""
  },
  "ghcr.io/kolapsis/maintenant:latest": {
-  "digest": "sha256:66ac12999acc2ccf51250ae8536109f1ff1f1e90f57b704040a8cea220fe2942",
+  "digest": "sha256:8f8428ddb637bda18758ad32f20d36d351c6658cf2a20c1af864de8137ff556d",
   "leitor": 2,
   "lido": "sha256:66ac12999acc2ccf51250ae8536109f1ff1f1e90f57b704040a8cea220fe2942",
   "pastas": [
@@ -3429,7 +3429,7 @@
   "versao": "v2.5.5-ls9"
  },
  "ghcr.io/lissy93/dashy:latest": {
-  "digest": "sha256:15b92152b19cd2dec175d7ea09d29148b39503d47402854b18f7a3c0570655b5",
+  "digest": "sha256:1f8a4883304ff5e7d4337c05ed4832b6efc472c296c155cd4cc02cc2096812d9",
   "leitor": 2,
   "lido": "sha256:15b92152b19cd2dec175d7ea09d29148b39503d47402854b18f7a3c0570655b5",
   "pastas": [],
@@ -3451,7 +3451,7 @@
   "versao": "ghcr.io-lissy93-networking-toolbox-latest"
  },
  "ghcr.io/lissy93/web-check:latest": {
-  "digest": "sha256:1eeee5ba663af9b6b39ecd4eade19779c440996ac159bbb1a741a278965f3add",
+  "digest": "sha256:6e1c2cdb5314677bab5b456bddbdc67b06dcc2afd085978b3c13380034b67a8a",
   "leitor": 2,
   "lido": "sha256:1eeee5ba663af9b6b39ecd4eade19779c440996ac159bbb1a741a278965f3add",
   "pastas": [],
@@ -3546,7 +3546,7 @@
   "versao": "3.2.0"
  },
  "ghcr.io/maelgangloff/domain-watchdog:latest": {
-  "digest": "sha256:14f630a69830860774a95bca5993469cd9e363cccfc6b0dea21574c344884097",
+  "digest": "sha256:7cedcd9f602d786c439b10319d5277500e9237b1fcbd26452f47762e5017769e",
   "leitor": 2,
   "lido": "sha256:14f630a69830860774a95bca5993469cd9e363cccfc6b0dea21574c344884097",
   "pastas": [
@@ -3561,7 +3561,7 @@
   "versao": "v1.4.7"
  },
  "ghcr.io/magweter/spacepad:latest": {
-  "digest": "sha256:57566f8d58e93656f50bf450bbedd238d4d2b277776c5a833e425d9f247e34e8",
+  "digest": "sha256:2b0c8c36d621d278cb695398fd18a39a5408fb42d11d4ba53e4d21e695314491",
   "leitor": 2,
   "lido": "sha256:57566f8d58e93656f50bf450bbedd238d4d2b277776c5a833e425d9f247e34e8",
   "pastas": [],
@@ -3585,7 +3585,7 @@
   "versao": "v2"
  },
  "ghcr.io/maintainerr/maintainerr:latest": {
-  "digest": "sha256:89dc965ed21a531b30580219ba3b9903bcc201427f8abf2efc5ff2b2ffec4e2f",
+  "digest": "sha256:ed961c3beeaffe85a5863f18deee58a73ab9877041f6724770aca10efe054b56",
   "leitor": 2,
   "lido": "sha256:89dc965ed21a531b30580219ba3b9903bcc201427f8abf2efc5ff2b2ffec4e2f",
   "pastas": [
@@ -3695,7 +3695,7 @@
   "versao": "v0.6.3-amd64"
  },
  "ghcr.io/meeb/tubesync:latest": {
-  "digest": "sha256:8dff664be17bc1c7907f5169b06fa37a9ae6c71dbfc81e10b980e7a8cb7a2973",
+  "digest": "sha256:c5acfba2a29e4c4276fcc0357e129d5fbc42c3bf67a79ab4126dad873a9dc6b0",
   "leitor": 2,
   "lido": "sha256:8dff664be17bc1c7907f5169b06fa37a9ae6c71dbfc81e10b980e7a8cb7a2973",
   "pastas": [
@@ -3768,7 +3768,7 @@
   "versao": "v4.2.1-20260907275"
  },
  "ghcr.io/mr-karan/logchef:latest": {
-  "digest": "sha256:29bd4e434616e333a5ceffc1830f459674ca57905c55465d79b01f3dff268014",
+  "digest": "sha256:a839391dfe806594fa41025b3b769647875e38c295096f83a7ad51a930f08fa4",
   "leitor": 2,
   "lido": "sha256:29bd4e434616e333a5ceffc1830f459674ca57905c55465d79b01f3dff268014",
   "pastas": [],
@@ -3779,7 +3779,7 @@
   "versao": "2.9.0"
  },
  "ghcr.io/msgbyte/tianji:latest": {
-  "digest": "sha256:3056ce3afbaf16c21180b5c58e07c4d366886fc1545aa9b06faeed2f5d0e6617",
+  "digest": "sha256:706222621c066159eeb7fddb50af4bacaade0fcfc187baca28520a0c4d67ab7b",
   "leitor": 2,
   "lido": "sha256:3056ce3afbaf16c21180b5c58e07c4d366886fc1545aa9b06faeed2f5d0e6617",
   "pastas": [],
@@ -3790,7 +3790,7 @@
   "versao": "2.2.7"
  },
  "ghcr.io/muchobien/pocketbase:latest": {
-  "digest": "sha256:d40091ad05225033f8004ae578298675c10ef657391617df5d2b1f96d84589dc",
+  "digest": "sha256:46be34a94fb365ce104c62b7ddba3f2b43556a65ffce0b886c3e8e11853de2ce",
   "leitor": 2,
   "lido": "sha256:d40091ad05225033f8004ae578298675c10ef657391617df5d2b1f96d84589dc",
   "pastas": [],
@@ -3799,7 +3799,7 @@
   "versao": "0.43.3"
  },
  "ghcr.io/muety/wakapi:latest": {
-  "digest": "sha256:aae8ad1fcc0c369ed38d3ba0bcac66169b02c6b0773712249a297b36b9729a9c",
+  "digest": "sha256:7da3fc20b49d87fb1c56e1f71651f3d5c735204e43585e69476ac01b08e72869",
   "leitor": 2,
   "lido": "sha256:aae8ad1fcc0c369ed38d3ba0bcac66169b02c6b0773712249a297b36b9729a9c",
   "pastas": [],
@@ -3810,7 +3810,7 @@
   "versao": ""
  },
  "ghcr.io/music-assistant/server:latest": {
-  "digest": "sha256:07fb767987d2589d797416bd5616b72c6f7833776becfeb35bff03117c2effdb",
+  "digest": "sha256:76c2bbd2aad8557a600a68861ab917f5cbe181daf041500a77a3e6481628744c",
   "leitor": 2,
   "lido": "sha256:07fb767987d2589d797416bd5616b72c6f7833776becfeb35bff03117c2effdb",
   "pastas": [
@@ -3823,7 +3823,7 @@
   "versao": "2.11.2"
  },
  "ghcr.io/nezhahq/nezha:latest": {
-  "digest": "sha256:f80ce22eb6f51f9c6d4d4fc26ee2756066b76932b845368f73c0665140799b15",
+  "digest": "sha256:854b0c3c1a0f27286129e9a12553eb0eacf1b432b1bb82143a67f2b2f6097ee0",
   "leitor": 2,
   "lido": "sha256:f80ce22eb6f51f9c6d4d4fc26ee2756066b76932b845368f73c0665140799b15",
   "pastas": [
@@ -3877,7 +3877,7 @@
   "versao": "v3.0"
  },
  "ghcr.io/nodebb/nodebb:latest": {
-  "digest": "sha256:33d199be5ffa5779c8355e68a5e679ed549358e366badbe9a4b7cb4730d5f8c1",
+  "digest": "sha256:08cce2245c6f7920f68a3951c16569c25b59e427e8782cdb742da815ee6c00b4",
   "leitor": 2,
   "lido": "sha256:33d199be5ffa5779c8355e68a5e679ed549358e366badbe9a4b7cb4730d5f8c1",
   "pastas": [
@@ -3973,7 +3973,7 @@
   "versao": ""
  },
  "ghcr.io/openclaw/openclaw:latest": {
-  "digest": "sha256:38464f4e1e145342bb937df81968ef6883ecd02e8db7acb71a1cbf0c00a4d791",
+  "digest": "sha256:909fb2622dd9aa6bf7f64357ecab1a697e03cf2b708fa61ee47658e7ab4c15ae",
   "leitor": 2,
   "lido": "sha256:38464f4e1e145342bb937df81968ef6883ecd02e8db7acb71a1cbf0c00a4d791",
   "pastas": [],
@@ -3990,18 +3990,8 @@
   "usuario": "root",
   "versao": "main-amd64"
  },
- "ghcr.io/opentodoapp/opentodo:latest": {
-  "digest": "sha256:f2dbbac21e9756d9ddc99c195f9394d41a1f6761aec85c39db4749b237ba6e0e",
-  "leitor": 2,
-  "lido": "sha256:f2dbbac21e9756d9ddc99c195f9394d41a1f6761aec85c39db4749b237ba6e0e",
-  "pastas": [
-   "/data"
-  ],
-  "portas": [
-   8080
-  ],
-  "usuario": "nonroot:nonroot",
-  "versao": ""
+ "ghcr.io/opentodoapp/opentodo:stable": {
+  "digest": "sha256:38de0d55e63f5a714b362a49a9747667d3745c5ed2c3a16abd6f07f706c6c0a3"
  },
  "ghcr.io/operational-co/operational.co:latest": {
   "digest": "sha256:48b5fa069d46e8170004d67a479283bec6aeedc593da68ebd87193122c8c6e61",
@@ -4087,7 +4077,7 @@
   "versao": ""
  },
  "ghcr.io/pelican/panel:latest": {
-  "digest": "sha256:b23be40dc1c0f145c1d63d05003fe66607279d18a7881fe88df31ad6cb14f8fa",
+  "digest": "sha256:52f8f37351245bf7f8d6ac9a719f6797bf2025399c5116e4f31cc54716f8482f",
   "leitor": 2,
   "lido": "sha256:b23be40dc1c0f145c1d63d05003fe66607279d18a7881fe88df31ad6cb14f8fa",
   "pastas": [
@@ -4151,7 +4141,7 @@
   "versao": ""
  },
  "ghcr.io/piratuks/invoice-builder:latest": {
-  "digest": "sha256:419bf9a4105c7e1470cefdc835133eb77ef25ea65493761158fdae5fe0d050e7",
+  "digest": "sha256:92c8d132595b79fa56dddf37d6b5395446b12b37a90010cc7614d58dc393c6c9",
   "leitor": 2,
   "lido": "sha256:419bf9a4105c7e1470cefdc835133eb77ef25ea65493761158fdae5fe0d050e7",
   "pastas": [
@@ -4178,7 +4168,7 @@
   "versao": "v4.5.1-33486634677"
  },
  "ghcr.io/pixlcore/xyops:latest": {
-  "digest": "sha256:e78450509ad903d60976c0030ece48f2b3097670bdda7dabe329db24cd76d8a4",
+  "digest": "sha256:7b8772c6d2e77bc1e7913ae46ba88e28280353dd9ef3aeaf2e914c3569eb5ff3",
   "leitor": 2,
   "lido": "sha256:e78450509ad903d60976c0030ece48f2b3097670bdda7dabe329db24cd76d8a4",
   "pastas": [
@@ -4253,7 +4243,7 @@
   "versao": ""
  },
  "ghcr.io/pterodactyl/panel:latest": {
-  "digest": "sha256:d51e724898d7dc67dabf4c0d9e805ae0146bb4cd539232bf993f8912e89bbae7",
+  "digest": "sha256:2df53b61accc529c602cacd4d66f9d2664b9ca47badcd8c70987cd615a4f79f4",
   "leitor": 2,
   "lido": "sha256:d51e724898d7dc67dabf4c0d9e805ae0146bb4cd539232bf993f8912e89bbae7",
   "pastas": [],
@@ -4310,7 +4300,7 @@
   "versao": "26.12.2"
  },
  "ghcr.io/rajnandan1/kener:latest": {
-  "digest": "sha256:041e2e46567f1136261a6e6f83a4fa0f721f724ee82ea785f902d304ea6a27bf",
+  "digest": "sha256:1547cab554bda8773d1ceeec6efad32cb50f7300805245c4323e6b5721b0573b",
   "leitor": 2,
   "lido": "sha256:041e2e46567f1136261a6e6f83a4fa0f721f724ee82ea785f902d304ea6a27bf",
   "pastas": [],
@@ -4332,7 +4322,7 @@
   "versao": ""
  },
  "ghcr.io/raylabshq/gitea-mirror:latest": {
-  "digest": "sha256:f91398610b3bd63d6f46fbf90b824118be7fdc1c78321efc984d48e73edfcdd3",
+  "digest": "sha256:359ecb7f488a4a6807c9b71a37e19b6edda048ef1d3cdddd5abfabfee18ed22a",
   "leitor": 2,
   "lido": "sha256:f91398610b3bd63d6f46fbf90b824118be7fdc1c78321efc984d48e73edfcdd3",
   "pastas": [
@@ -4367,7 +4357,7 @@
   "versao": "8.8.1"
  },
  "ghcr.io/relaticle/relaticle:latest": {
-  "digest": "sha256:44ed2d3342b2ac85da483eaf404b8cb650f46b1496fe514a7008904a604eef7e",
+  "digest": "sha256:f9f5441fc3e778a9dc462e7a7bc9283f1f29ec96b7607096f217d13f5f657779",
   "leitor": 2,
   "lido": "sha256:44ed2d3342b2ac85da483eaf404b8cb650f46b1496fe514a7008904a604eef7e",
   "pastas": [],
@@ -4433,7 +4423,7 @@
   "versao": ""
  },
  "ghcr.io/rohitkumbhar/surmai:latest": {
-  "digest": "sha256:0779537024a07643793629befe660882f11cbbc8c6b201afd4e52331fbd21d0b",
+  "digest": "sha256:e9cd048d20f5d9d4ba943c25760ef08755a107030c86fa8ffc3c640e2b72de19",
   "leitor": 2,
   "lido": "sha256:0779537024a07643793629befe660882f11cbbc8c6b201afd4e52331fbd21d0b",
   "pastas": [],
@@ -4595,7 +4585,7 @@
   "versao": ""
  },
  "ghcr.io/skyfay/skysend:latest": {
-  "digest": "sha256:aef3d4571cc4607a2d256dd11f2f358cb9ab6380a14a01964dc9757f533c7215",
+  "digest": "sha256:f3eb6173210baab7eac1eb7c2e54b4c972201904817a2393ad6f8c1c7d2f2f04",
   "leitor": 2,
   "lido": "sha256:aef3d4571cc4607a2d256dd11f2f358cb9ab6380a14a01964dc9757f533c7215",
   "pastas": [
@@ -4692,7 +4682,7 @@
   "versao": "5.0.0"
  },
  "ghcr.io/suitux/tagr:latest": {
-  "digest": "sha256:a4dc9eaee44ba48e1515c626c138a957baed739076c86d5df58f696d9ec13ef2",
+  "digest": "sha256:f0f1e5e899134fe87864163ee9363676dd2787ed4043f4243962c769b70476cf",
   "leitor": 2,
   "lido": "sha256:a4dc9eaee44ba48e1515c626c138a957baed739076c86d5df58f696d9ec13ef2",
   "pastas": [],
@@ -4830,7 +4820,7 @@
   "versao": "1"
  },
  "ghcr.io/timothepoznanski/poznote:latest": {
-  "digest": "sha256:894ceaa02758354142432495760708e11cb8563ee7efca2ccff5c2613533181b",
+  "digest": "sha256:234d5c6b6c61b025dc3d94548204b0d9aa885e0f17f7f717d7ef7fc1f563db6e",
   "leitor": 2,
   "lido": "sha256:894ceaa02758354142432495760708e11cb8563ee7efca2ccff5c2613533181b",
   "pastas": [],
@@ -4866,7 +4856,7 @@
   "versao": ""
  },
  "ghcr.io/toddsundsted/ktistec:latest": {
-  "digest": "sha256:df3d3f65e7360e3021bd7b8c47591049ac5f79b46fdf5d0298e7853e1aeafe50",
+  "digest": "sha256:634da247b0b67ac8bc0c409cb28d120cc7d59d9a2e1e6af4195cc30486406a48",
   "leitor": 2,
   "lido": "sha256:df3d3f65e7360e3021bd7b8c47591049ac5f79b46fdf5d0298e7853e1aeafe50",
   "pastas": [
@@ -4913,7 +4903,7 @@
   "versao": ""
  },
  "ghcr.io/tt-rss/tt-rss:latest": {
-  "digest": "sha256:cc36c2497cc45fe080c059536c3daeef57c8df8461df31a24cc37306d7f6a562",
+  "digest": "sha256:c50295a66dc08ec1ff3ba7d9ac077c8c31094c41edb2e63eb3e4d80a5ce72baf",
   "leitor": 2,
   "lido": "sha256:cc36c2497cc45fe080c059536c3daeef57c8df8461df31a24cc37306d7f6a562",
   "pastas": [],
@@ -4924,7 +4914,7 @@
   "versao": ""
  },
  "ghcr.io/typetype-video/typetype:latest": {
-  "digest": "sha256:6e68f0482a7b26126c527f7be7a6860ab73c3d7e663fe342c0e7cfcdb5ceefc0",
+  "digest": "sha256:78c12ce3db06a204064bb9fa20b71fbced85e22326d49933dfa04e2889f7e499",
   "leitor": 2,
   "lido": "sha256:6e68f0482a7b26126c527f7be7a6860ab73c3d7e663fe342c0e7cfcdb5ceefc0",
   "pastas": [],
@@ -4935,7 +4925,7 @@
   "versao": ""
  },
  "ghcr.io/ulsklyc/yuvomi:latest": {
-  "digest": "sha256:08c58894a14e2317e92c479e1d009c30bad5e486f62687716cea1676558c305f",
+  "digest": "sha256:2948d84590f81700af509dfee350cfdd0351307722a268bba814600a6cc7b7d8",
   "leitor": 2,
   "lido": "sha256:08c58894a14e2317e92c479e1d009c30bad5e486f62687716cea1676558c305f",
   "pastas": [],
@@ -5045,7 +5035,7 @@
   "versao": "3.2.7"
  },
  "ghcr.io/we-promise/sure:latest": {
-  "digest": "sha256:72f3888a172869da085f498ee1c0b1a86b5a7d580d4021f17801f93fc5c1b863",
+  "digest": "sha256:c7b53914061987d2a8bd48075e95aecba919d956056dabc47df5a964e60480b4",
   "leitor": 2,
   "lido": "sha256:72f3888a172869da085f498ee1c0b1a86b5a7d580d4021f17801f93fc5c1b863",
   "pastas": [],
@@ -5056,7 +5046,7 @@
   "versao": "2026.12.22-alpha"
  },
  "ghcr.io/wekan/wekan:latest": {
-  "digest": "sha256:e4543cf29c3187291bc1598b189b7a407e2f00e30d4545ca78c58dec3bde9654",
+  "digest": "sha256:7fa50773016d1c0311407ebad5f25257a795e3f11fb8c02ff2e6782bc7c467e7",
   "leitor": 2,
   "lido": "sha256:e4543cf29c3187291bc1598b189b7a407e2f00e30d4545ca78c58dec3bde9654",
   "pastas": [],
@@ -5078,7 +5068,7 @@
   "versao": "v4.3.5"
  },
  "ghcr.io/windmill-labs/windmill:latest": {
-  "digest": "sha256:e2482e80e46d81d180d260466655a73a6da44e04e542717818213109541fb409",
+  "digest": "sha256:ff024b7a83c9b57b305dd4eb20a124a8918c3b822f8b620ab2b4c8fa4456c1fd",
   "leitor": 2,
   "lido": "sha256:e2482e80e46d81d180d260466655a73a6da44e04e542717818213109541fb409",
   "pastas": [],
@@ -5167,7 +5157,7 @@
   "versao": ""
  },
  "ghcr.io/zoneminder/zoneminder:latest": {
-  "digest": "sha256:e1964fb5218c3bd1a05784d1173f26cce2e048487e88553d032b5cef5143c9ba",
+  "digest": "sha256:0d1d81cf5de0554eae816d2239d8c9bb990a634c2ebc6ac6b658a8fb325280d0",
   "leitor": 2,
   "lido": "sha256:e1964fb5218c3bd1a05784d1173f26cce2e048487e88553d032b5cef5143c9ba",
   "pastas": [
@@ -5183,9 +5173,9 @@
   "versao": "1.38.6"
  },
  "ghost:latest": {
-  "digest": "sha256:ed828750b117c82aa6d35fcb65e8581df2ac68a1820bc4cd10a0d81df1449295",
+  "digest": "sha256:a120d3f6c0ee507c36246d6e911bc43f2e88f49a829f6cca714d1365ada55a4b",
   "leitor": 2,
-  "lido": "sha256:ed828750b117c82aa6d35fcb65e8581df2ac68a1820bc4cd10a0d81df1449295",
+  "lido": "sha256:a120d3f6c0ee507c36246d6e911bc43f2e88f49a829f6cca714d1365ada55a4b",
   "pastas": [
    "/var/lib/ghost/content"
   ],
@@ -5196,20 +5186,20 @@
   "versao": ""
  },
  "ghostfolio/ghostfolio:latest": {
-  "digest": "sha256:e760ae17f055ccf09810a922edd6d82b0b9a33c0876b0010361c027846d1967e",
+  "digest": "sha256:c7de73f0d13b32be57021406cb8f4dec1fef661dd7878ec3da14ec16f1bd3209",
   "leitor": 2,
-  "lido": "sha256:e760ae17f055ccf09810a922edd6d82b0b9a33c0876b0010361c027846d1967e",
+  "lido": "sha256:c7de73f0d13b32be57021406cb8f4dec1fef661dd7878ec3da14ec16f1bd3209",
   "pastas": [],
   "portas": [
    3333
   ],
   "usuario": "node",
-  "versao": "3.109.0"
+  "versao": "3.111.0"
  },
  "gitea/gitea:latest": {
-  "digest": "sha256:619803f3608fee9d3689e7747343f09ca341230a0c32122740802609b097fa3d",
+  "digest": "sha256:33bc0c980fc8e4b4760f14b4c0beeed6c0539127f8c14d7b1a474091b54b2605",
   "leitor": 2,
-  "lido": "sha256:619803f3608fee9d3689e7747343f09ca341230a0c32122740802609b097fa3d",
+  "lido": "sha256:33bc0c980fc8e4b4760f14b4c0beeed6c0539127f8c14d7b1a474091b54b2605",
   "pastas": [
    "/data"
   ],
@@ -5260,9 +5250,9 @@
   "versao": ""
  },
  "glauth/glauth:latest": {
-  "digest": "sha256:075172abb6bbb675994c426c9f0eddd010cabb3a93dd44c45956e1bb206c5590",
+  "digest": "sha256:00d36985450b21850fcb474e8be74f74c732e4fc833ec1d7abd830f1517d6b25",
   "leitor": 2,
-  "lido": "sha256:075172abb6bbb675994c426c9f0eddd010cabb3a93dd44c45956e1bb206c5590",
+  "lido": "sha256:00d36985450b21850fcb474e8be74f74c732e4fc833ec1d7abd830f1517d6b25",
   "pastas": [],
   "portas": [
    389,
@@ -5284,9 +5274,9 @@
   "versao": ""
  },
  "glpi/glpi:latest": {
-  "digest": "sha256:6fe8f06ff17efa166040753f7f0024d7a4368a68b271f97954aff7edc1b42553",
+  "digest": "sha256:888e80a530fb943cf94c096fce5feba2cad1296f4e27afb93698872ddec5785c",
   "leitor": 2,
-  "lido": "sha256:6fe8f06ff17efa166040753f7f0024d7a4368a68b271f97954aff7edc1b42553",
+  "lido": "sha256:888e80a530fb943cf94c096fce5feba2cad1296f4e27afb93698872ddec5785c",
   "pastas": [
    "/var/glpi"
   ],
@@ -5312,15 +5302,15 @@
   "versao": ""
  },
  "gotenberg/gotenberg:latest": {
-  "digest": "sha256:eac714ad0bcbf9d89bc714ad25798ee2518eea819f2774034d2ac9531bad64f3",
+  "digest": "sha256:b3bb460eec075dc80f5d53275954cc56f0ea4e108672b6249141e7b6ea53003c",
   "leitor": 2,
-  "lido": "sha256:eac714ad0bcbf9d89bc714ad25798ee2518eea819f2774034d2ac9531bad64f3",
+  "lido": "sha256:b3bb460eec075dc80f5d53275954cc56f0ea4e108672b6249141e7b6ea53003c",
   "pastas": [],
   "portas": [
    3000
   ],
   "usuario": "gotenberg",
-  "versao": "9.17.0"
+  "versao": "9.18.1"
  },
  "gotify/server:latest": {
   "digest": "sha256:0d136716127ca81f2ffd451b9aaf98c3e9e335e50c0c16d5a49180b5a40468eb",
@@ -5369,9 +5359,9 @@
   "versao": "v3.7.0"
  },
  "gristlabs/grist:latest": {
-  "digest": "sha256:99974957f4a4d9c72cf485d2ebb2f4957fb4a92b756f6908a804a88e48445d07",
+  "digest": "sha256:5fb4d7cd35879ab25355e61035b7786cf1a94102e374d16a6eb40b787a00a953",
   "leitor": 2,
-  "lido": "sha256:99974957f4a4d9c72cf485d2ebb2f4957fb4a92b756f6908a804a88e48445d07",
+  "lido": "sha256:5fb4d7cd35879ab25355e61035b7786cf1a94102e374d16a6eb40b787a00a953",
   "pastas": [],
   "portas": [
    8484
@@ -5380,9 +5370,9 @@
   "versao": ""
  },
  "guacamole/guacamole:latest": {
-  "digest": "sha256:137fe49d58f6e2c7be6baeb36f27b830aee2d1180abbe309cc8178c5deb261d0",
+  "digest": "sha256:c46a0dc1f7933e5dbf05c1c71b8d48a62278949b04fb901000723f8a48b06f9f",
   "leitor": 2,
-  "lido": "sha256:137fe49d58f6e2c7be6baeb36f27b830aee2d1180abbe309cc8178c5deb261d0",
+  "lido": "sha256:c46a0dc1f7933e5dbf05c1c71b8d48a62278949b04fb901000723f8a48b06f9f",
   "pastas": [],
   "portas": [
    8080
@@ -5391,9 +5381,9 @@
   "versao": "26.04"
  },
  "haproxy:latest": {
-  "digest": "sha256:8d60bbe05933ed78b6608369fdb425d5344a486b2ecdda10bf407cf67b80c65a",
+  "digest": "sha256:23953a9b5c6125b6d593d95627e511734ca7007973c894f0a5931bb19a9c1455",
   "leitor": 2,
-  "lido": "sha256:8d60bbe05933ed78b6608369fdb425d5344a486b2ecdda10bf407cf67b80c65a",
+  "lido": "sha256:23953a9b5c6125b6d593d95627e511734ca7007973c894f0a5931bb19a9c1455",
   "pastas": [],
   "portas": [],
   "usuario": "haproxy",
@@ -5409,9 +5399,9 @@
   "versao": ""
  },
  "henrygd/beszel:latest": {
-  "digest": "sha256:b0be90bd4aee2993fde763032a5098ce4386fba43cfe5031ec017b8d9e8c97a2",
+  "digest": "sha256:656c76dd6673ad5ae6455b1eb467f681145822bcaa9269bf7c6841e6241a9fe4",
   "leitor": 2,
-  "lido": "sha256:b0be90bd4aee2993fde763032a5098ce4386fba43cfe5031ec017b8d9e8c97a2",
+  "lido": "sha256:656c76dd6673ad5ae6455b1eb467f681145822bcaa9269bf7c6841e6241a9fe4",
   "pastas": [
    "/beszel_data"
   ],
@@ -5419,7 +5409,7 @@
    8090
   ],
   "usuario": "",
-  "versao": "0.21.2"
+  "versao": "0.22.0"
  },
  "homebridge/homebridge:latest": {
   "digest": "sha256:3d3a8e879f5ac59800b666a779b24ce5f1fb7cf3a1b418175907a25aaf50bf62",
@@ -5472,9 +5462,9 @@
   "versao": ""
  },
  "iib0011/omni-tools:latest": {
-  "digest": "sha256:1163e7de66830e3de6a1ec6ae89b7eba1d5a4e1bcbaf36d44752086b8aa930b1",
+  "digest": "sha256:e586789d46c8570b82e49c0636b0e193e9f20234866e8c1257942f16b1fcea6b",
   "leitor": 2,
-  "lido": "sha256:1163e7de66830e3de6a1ec6ae89b7eba1d5a4e1bcbaf36d44752086b8aa930b1",
+  "lido": "sha256:e586789d46c8570b82e49c0636b0e193e9f20234866e8c1257942f16b1fcea6b",
   "pastas": [],
   "portas": [
    80
@@ -5483,16 +5473,16 @@
   "versao": ""
  },
  "infisical/infisical:latest": {
-  "digest": "sha256:2cf70ad7b72d15074fac3ba3ca14a12d4b9ccacd7cc09d0287d2371e3b52bf6a",
+  "digest": "sha256:d557edb65d346e072f7ce5e75692a60482438dd9d11b9398c3d6be6c5c470336",
   "leitor": 2,
-  "lido": "sha256:2cf70ad7b72d15074fac3ba3ca14a12d4b9ccacd7cc09d0287d2371e3b52bf6a",
+  "lido": "sha256:d557edb65d346e072f7ce5e75692a60482438dd9d11b9398c3d6be6c5c470336",
   "pastas": [],
   "portas": [
    443,
    8080
   ],
   "usuario": "1001",
-  "versao": "v0.167.31"
+  "versao": "v0.167.32"
  },
  "influxdb:latest": {
   "digest": "sha256:31744e294887be53884d2f1dc4b933d652c6be0517f3334171ca3be2d945b065",
@@ -5509,9 +5499,9 @@
   "versao": ""
  },
  "inovector/mixpost:latest": {
-  "digest": "sha256:eea79a3ed70cd83382c430b3f900d3421ba51f29f7cc89cdb38de5fae10b4e6d",
+  "digest": "sha256:ca18cbba01cadad8462f6851e30f17ea25f577b12c539ef6b16066492d86d468",
   "leitor": 2,
-  "lido": "sha256:eea79a3ed70cd83382c430b3f900d3421ba51f29f7cc89cdb38de5fae10b4e6d",
+  "lido": "sha256:ca18cbba01cadad8462f6851e30f17ea25f577b12c539ef6b16066492d86d468",
   "pastas": [],
   "portas": [
    80
@@ -5545,9 +5535,9 @@
   "versao": "7.2.7"
  },
  "inventree/inventree:latest": {
-  "digest": "sha256:506d456199867cea709cfbfb2150ef3f7070599b9bfeff8cff3e0ccb1e413be1",
+  "digest": "sha256:1a7bc6ab56af5a43204ddd04d90143fde9965e736953999a5af4d50681220cb2",
   "leitor": 2,
-  "lido": "sha256:506d456199867cea709cfbfb2150ef3f7070599b9bfeff8cff3e0ccb1e413be1",
+  "lido": "sha256:1a7bc6ab56af5a43204ddd04d90143fde9965e736953999a5af4d50681220cb2",
   "pastas": [],
   "portas": [
    8000
@@ -5610,9 +5600,9 @@
   "versao": ""
  },
  "jeedom/jeedom:latest": {
-  "digest": "sha256:fd70a28b172fd4184dd77ce848839c3e1f61edce332fbf9fd0092ee85431d6f4",
+  "digest": "sha256:e334b941940bd4118f3eaaab0a5fe026345dc93678e2b78959cd04e3d3e32806",
   "leitor": 2,
-  "lido": "sha256:fd70a28b172fd4184dd77ce848839c3e1f61edce332fbf9fd0092ee85431d6f4",
+  "lido": "sha256:e334b941940bd4118f3eaaab0a5fe026345dc93678e2b78959cd04e3d3e32806",
   "pastas": [
    "/var/lib/mysql",
    "/var/www/html"
@@ -5812,9 +5802,9 @@
   "versao": ""
  },
  "kestra/kestra:latest": {
-  "digest": "sha256:f0ff7fd41efe39550f4b1c28fa39a01f3e98538ef9be1fa7b9c7d9e00ace889a",
+  "digest": "sha256:53d3268406c940259f4c903be493c197debb200ff01f0ce83ddb7973ebf715b3",
   "leitor": 2,
-  "lido": "sha256:f0ff7fd41efe39550f4b1c28fa39a01f3e98538ef9be1fa7b9c7d9e00ace889a",
+  "lido": "sha256:53d3268406c940259f4c903be493c197debb200ff01f0ce83ddb7973ebf715b3",
   "pastas": [],
   "portas": [],
   "usuario": "kestra",
@@ -5834,9 +5824,9 @@
   "versao": "26.8.4"
  },
  "kimai/kimai2:latest": {
-  "digest": "sha256:7dfed4ef967a747416a03c9377c810bee8a02499c3815d10174aa73e87827db6",
+  "digest": "sha256:c5a4308a8ec9447972b279b9c2d7e26fd3773b675c4eefbebdf3ce2c1a207e91",
   "leitor": 2,
-  "lido": "sha256:7dfed4ef967a747416a03c9377c810bee8a02499c3815d10174aa73e87827db6",
+  "lido": "sha256:c5a4308a8ec9447972b279b9c2d7e26fd3773b675c4eefbebdf3ce2c1a207e91",
   "pastas": [
    "/opt/kimai/var"
   ],
@@ -5844,7 +5834,7 @@
    9000
   ],
   "usuario": "",
-  "versao": "2.77.0"
+  "versao": "2.78.0"
  },
  "koenkk/zigbee2mqtt:latest": {
   "digest": "sha256:c8148d9f81561af71078b4d74515911748366c32ca6e8a722923b6d2e53ec76a",
@@ -5882,9 +5872,9 @@
   "versao": "24.04"
  },
  "krakend:latest": {
-  "digest": "sha256:de6f79be17a2b4d5cfa8d84fe634b440b1d1f59c14e4bb95fe6af3e99f7be6b6",
+  "digest": "sha256:4ee1bd58ebf7aff63032269e606df9cd098a9312bf793046a888301b16ed5af4",
   "leitor": 2,
-  "lido": "sha256:de6f79be17a2b4d5cfa8d84fe634b440b1d1f59c14e4bb95fe6af3e99f7be6b6",
+  "lido": "sha256:4ee1bd58ebf7aff63032269e606df9cd098a9312bf793046a888301b16ed5af4",
   "pastas": [],
   "portas": [
    8080,
@@ -5916,9 +5906,9 @@
   "versao": ""
  },
  "kutt/kutt:latest": {
-  "digest": "sha256:d9b9df8751d65b94ec3c25b80932175e16205cc8c8c48e8ab0ecce3a0d8f4e36",
+  "digest": "sha256:17b447cf8541ce42ea25a928c24dec95fdfbdbeb59f8c302590b7674058eb93b",
   "leitor": 2,
-  "lido": "sha256:d9b9df8751d65b94ec3c25b80932175e16205cc8c8c48e8ab0ecce3a0d8f4e36",
+  "lido": "sha256:17b447cf8541ce42ea25a928c24dec95fdfbdbeb59f8c302590b7674058eb93b",
   "pastas": [],
   "portas": [
    3000
@@ -5954,18 +5944,18 @@
   "versao": ""
  },
  "langfuse/langfuse:latest": {
-  "digest": "sha256:e624f3c74093c8c3824adae1e2aca9e671f4a570fd77a514b83702ae8322a2b7",
+  "digest": "sha256:81af1b0608ef598ed221f9c01497ce15b1b8b61e11f8ad9a36af688552f5da80",
   "leitor": 2,
-  "lido": "sha256:e624f3c74093c8c3824adae1e2aca9e671f4a570fd77a514b83702ae8322a2b7",
+  "lido": "sha256:81af1b0608ef598ed221f9c01497ce15b1b8b61e11f8ad9a36af688552f5da80",
   "pastas": [],
   "portas": [],
   "usuario": "1001",
-  "versao": "4.105.0"
+  "versao": "4.107.0"
  },
  "leantime/leantime:latest": {
-  "digest": "sha256:e5bf25958b1386851f1ec6eb18d4d58aac5b3a7e7ba6035a81d17016d9a64292",
+  "digest": "sha256:c68d2bbaf41a0dd53eca9cb66019b89b72ad91b26c5a71706bcc24bb0f69633d",
   "leitor": 2,
-  "lido": "sha256:e5bf25958b1386851f1ec6eb18d4d58aac5b3a7e7ba6035a81d17016d9a64292",
+  "lido": "sha256:c68d2bbaf41a0dd53eca9cb66019b89b72ad91b26c5a71706bcc24bb0f69633d",
   "pastas": [],
   "portas": [
    8080,
@@ -5987,15 +5977,15 @@
   "versao": "0.84.2"
  },
  "libredb/libredb-studio:latest": {
-  "digest": "sha256:e65e4e08d9c74f9a9355c5c8da68849ef4630fdbc97bd83e4afe5d44821fee3e",
+  "digest": "sha256:faf6e325685d7c91ade71ba51ceba0bff4fde2983c0ed69afc7204c0f5e62e81",
   "leitor": 2,
-  "lido": "sha256:e65e4e08d9c74f9a9355c5c8da68849ef4630fdbc97bd83e4afe5d44821fee3e",
+  "lido": "sha256:faf6e325685d7c91ade71ba51ceba0bff4fde2983c0ed69afc7204c0f5e62e81",
   "pastas": [],
   "portas": [
    3000
   ],
   "usuario": "",
-  "versao": "2.7.0"
+  "versao": "2.8.0"
  },
  "librenms/librenms:latest": {
   "digest": "sha256:8be9c44610046c425789dd180e062d7962b7686ff106ac67c0e48949129e5760",
@@ -6013,9 +6003,9 @@
   "versao": "26.12.2"
  },
  "libretranslate/libretranslate:latest": {
-  "digest": "sha256:c8c79a3cb672ca300b0b34f2091c3ccf8027676305abd0f2a357d595e7e78bba",
+  "digest": "sha256:5c6668ebcb06f7f9427ce6c0545b33e36e283a971173740ea10f17f84e78c9be",
   "leitor": 2,
-  "lido": "sha256:c8c79a3cb672ca300b0b34f2091c3ccf8027676305abd0f2a357d595e7e78bba",
+  "lido": "sha256:5c6668ebcb06f7f9427ce6c0545b33e36e283a971173740ea10f17f84e78c9be",
   "pastas": [],
   "portas": [
    5000
@@ -6035,9 +6025,9 @@
   "versao": "1.5.0"
  },
  "linkace/linkace:latest": {
-  "digest": "sha256:1663fc1eac8c3662fd0213eb6c57275669c5e1eac484b5e2cce0afc5bed82130",
+  "digest": "sha256:e2cd3d7771ab220b5984cc2593b534183a2edaa76f37ef6b7a06ecee1c8e276f",
   "leitor": 2,
-  "lido": "sha256:1663fc1eac8c3662fd0213eb6c57275669c5e1eac484b5e2cce0afc5bed82130",
+  "lido": "sha256:e2cd3d7771ab220b5984cc2593b534183a2edaa76f37ef6b7a06ecee1c8e276f",
   "pastas": [],
   "portas": [
    80,
@@ -6084,9 +6074,9 @@
   "versao": "6.2.0"
  },
  "litellm/litellm:latest": {
-  "digest": "sha256:77a5829661ef3bcf03ba661ce9e59668ceaab6e1d1dc6dc52b14811209c43110",
+  "digest": "sha256:3da50b8ad7c69c7188b1da1bde3c42f0b60d87abdf4d931a374e916dfc041c31",
   "leitor": 2,
-  "lido": "sha256:77a5829661ef3bcf03ba661ce9e59668ceaab6e1d1dc6dc52b14811209c43110",
+  "lido": "sha256:3da50b8ad7c69c7188b1da1bde3c42f0b60d87abdf4d931a374e916dfc041c31",
   "pastas": [],
   "portas": [
    3000,
@@ -6204,7 +6194,7 @@
   "versao": "v0.10.4-ls187"
  },
  "lscr.io/linuxserver/audiosilo:latest": {
-  "digest": "sha256:521125fc6117a0ec06053b7e00be65af991693623d127666d892fc649f1f1aa3",
+  "digest": "sha256:b70b192b75368d101b7e4cd99999a5d12240bbe10c9f5c5a0cc572eef2c9b91e",
   "leitor": 2,
   "lido": "sha256:521125fc6117a0ec06053b7e00be65af991693623d127666d892fc649f1f1aa3",
   "pastas": [
@@ -6217,7 +6207,7 @@
   "versao": "v2.7.1-ls20"
  },
  "lscr.io/linuxserver/babybuddy:latest": {
-  "digest": "sha256:89f3703442eb2767ef5486e2b7a00c9ef7c1ee90ec7626030cacdb0ef647ff36",
+  "digest": "sha256:0797c5d21e353813c3dbfad0c26ac9ceac38684b5c4e35e732205fb20b7f3418",
   "leitor": 2,
   "lido": "sha256:89f3703442eb2767ef5486e2b7a00c9ef7c1ee90ec7626030cacdb0ef647ff36",
   "pastas": [
@@ -6259,7 +6249,7 @@
   "versao": "5.3.1-ls253"
  },
  "lscr.io/linuxserver/bookstack:latest": {
-  "digest": "sha256:cf3c407ddca8e1bdfac13d0ef46e9c8cc1ae9972ac4b417a153fc5c7e90b3b78",
+  "digest": "sha256:24ccccb15a4f5b8de01eee6c0a8a59482977a8286a0699b357a152f8ea2e760e",
   "leitor": 2,
   "lido": "sha256:cf3c407ddca8e1bdfac13d0ef46e9c8cc1ae9972ac4b417a153fc5c7e90b3b78",
   "pastas": [
@@ -6273,7 +6263,7 @@
   "versao": "v26.12.1-ls307"
  },
  "lscr.io/linuxserver/calibre-web:latest": {
-  "digest": "sha256:280408b88e21b7ea835ab8b2840ac042fe82b22dfa06623439dafe1c88ead430",
+  "digest": "sha256:116efb31d67d1b46481fd3e4365ef7ae65fea8c84bdc155022b49a167cd4a4ad",
   "leitor": 2,
   "lido": "sha256:280408b88e21b7ea835ab8b2840ac042fe82b22dfa06623439dafe1c88ead430",
   "pastas": [
@@ -6300,7 +6290,7 @@
   "versao": "v9.21.0-ls440"
  },
  "lscr.io/linuxserver/ddclient:latest": {
-  "digest": "sha256:6861d9894690347c8d685b96c37bda2c0da1a03663696cda7d8ef18c23f15f7d",
+  "digest": "sha256:d88b46c004b45ee36fff5cc0e3fd48c5243bec72a26ceca99c1fb1794fe338d3",
   "leitor": 2,
   "lido": "sha256:6861d9894690347c8d685b96c37bda2c0da1a03663696cda7d8ef18c23f15f7d",
   "pastas": [
@@ -6311,7 +6301,7 @@
   "versao": "v4.0.0-ls242"
  },
  "lscr.io/linuxserver/deluge:latest": {
-  "digest": "sha256:3556f1100d9ea06c26db0daf3cf395eb615355fde0526cdbf5520114be457752",
+  "digest": "sha256:be7e2533d8dab5dca054352016393033a333c7162e7a3e5fb2c84104af21dae3",
   "leitor": 2,
   "lido": "sha256:3556f1100d9ea06c26db0daf3cf395eb615355fde0526cdbf5520114be457752",
   "pastas": [
@@ -6326,7 +6316,7 @@
   "versao": "2.2.0-ls391"
  },
  "lscr.io/linuxserver/digikam:latest": {
-  "digest": "sha256:5f5b5d080a874181c891058eb10275a7f5ad5497b53062a76fe217fa09a9f8e3",
+  "digest": "sha256:5b6a57b6c6bc2e7ff0c6d3ea1761807d70487e9312e31c9d6d759e3122fdde43",
   "leitor": 2,
   "lido": "sha256:5f5b5d080a874181c891058eb10275a7f5ad5497b53062a76fe217fa09a9f8e3",
   "pastas": [
@@ -6408,7 +6398,7 @@
   "versao": "1.1.0-r2-ls53"
  },
  "lscr.io/linuxserver/filezilla:latest": {
-  "digest": "sha256:e7a69db80a07c6dad62fbbb107b8621f46c66f0499ccd17233b389be4249e2ba",
+  "digest": "sha256:598f588c0de57e68d87f8bbbb7a129fcebbdf4ffd7879eacb00bb58fc1074f23",
   "leitor": 2,
   "lido": "sha256:e7a69db80a07c6dad62fbbb107b8621f46c66f0499ccd17233b389be4249e2ba",
   "pastas": [
@@ -6450,7 +6440,7 @@
   "versao": "v4.7.1-ls354"
  },
  "lscr.io/linuxserver/healthchecks:latest": {
-  "digest": "sha256:a09aba2f239ff338bd765952477454a6cfe4ab0e200235ed6a084affcbe9efee",
+  "digest": "sha256:9a66cd963fec8abdb2bbdc9ec429bd06d70578e4e1387f640801d6741c377a28",
   "leitor": 2,
   "lido": "sha256:a09aba2f239ff338bd765952477454a6cfe4ab0e200235ed6a084affcbe9efee",
   "pastas": [
@@ -6476,7 +6466,7 @@
   "versao": "1.12.3-ls220"
  },
  "lscr.io/linuxserver/heimdall:latest": {
-  "digest": "sha256:93133c855969ed6db1ca9ec4ffdf23d78d5e6edac7bd795d3a200447d4017d80",
+  "digest": "sha256:0f00529a3cc34bcf5f05b0f2d6908e91af61d05239e49b9825c9bb74ae78c032",
   "leitor": 2,
   "lido": "sha256:93133c855969ed6db1ca9ec4ffdf23d78d5e6edac7bd795d3a200447d4017d80",
   "pastas": [
@@ -6490,7 +6480,7 @@
   "versao": "v2.8.8-ls379"
  },
  "lscr.io/linuxserver/jackett:latest": {
-  "digest": "sha256:6b538b14310bd056fca46ac8aac9594edc896c739c3ebdad813e3d0710dfbf4a",
+  "digest": "sha256:5ce159d4e2e974c48857a4d379e5de6ba5dd28463885837d38445ad28ef461cf",
   "leitor": 2,
   "lido": "sha256:6b538b14310bd056fca46ac8aac9594edc896c739c3ebdad813e3d0710dfbf4a",
   "pastas": [
@@ -6503,7 +6493,7 @@
   "versao": "v0.25.282-ls78"
  },
  "lscr.io/linuxserver/jellyfin:latest": {
-  "digest": "sha256:fde80fd0b765cc26d60ae1d61ad33c486c04c76a2f1bce0eb9abacd1febf4448",
+  "digest": "sha256:934dee66596a9e6c81ea838cb9c436ca22f6fa34642c2b87ca1b36c8e975e924",
   "leitor": 2,
   "lido": "sha256:fde80fd0b765cc26d60ae1d61ad33c486c04c76a2f1bce0eb9abacd1febf4448",
   "pastas": [
@@ -6545,7 +6535,7 @@
   "versao": "2.8.0-r1-ls144"
  },
  "lscr.io/linuxserver/lazylibrarian:latest": {
-  "digest": "sha256:aaf2b173425999e14ce4a034bbdc8c6d3e7c2dd4ed3e2459ed67665e19b76f91",
+  "digest": "sha256:e3c15f4c67dc323af7c25d7c04100ac5eb241c9614b3e017a470f18df424701d",
   "leitor": 2,
   "lido": "sha256:aaf2b173425999e14ce4a034bbdc8c6d3e7c2dd4ed3e2459ed67665e19b76f91",
   "pastas": [
@@ -6558,7 +6548,7 @@
   "versao": "121721ba-ls430"
  },
  "lscr.io/linuxserver/libreoffice:latest": {
-  "digest": "sha256:69f76f9aed04264bf13557aaf43dcaa1db05feac1b97f6de311ac0bc82f4972d",
+  "digest": "sha256:a3e02547e8946c06e89d18e9ca64d17c6fd628b7f3240eddc67b7acced04686e",
   "leitor": 2,
   "lido": "sha256:69f76f9aed04264bf13557aaf43dcaa1db05feac1b97f6de311ac0bc82f4972d",
   "pastas": [
@@ -6572,7 +6562,7 @@
   "versao": "25.8.7.3-r5-ls17"
  },
  "lscr.io/linuxserver/librespeed:latest": {
-  "digest": "sha256:1091b6a15fe7972bbd83ceee2dcc989e5111243226cb3c8cc606a796ca058080",
+  "digest": "sha256:52473e2e0aa24a84391d66b0f1aeb591864af7de9cb4aaa229773aba351b94ed",
   "leitor": 2,
   "lido": "sha256:1091b6a15fe7972bbd83ceee2dcc989e5111243226cb3c8cc606a796ca058080",
   "pastas": [
@@ -6599,7 +6589,7 @@
   "versao": "3.1.6.5079-ls54"
  },
  "lscr.io/linuxserver/lychee:latest": {
-  "digest": "sha256:9b57155a5c51a608e70a8e5c20781d9e87a9e434703aa724730dff674e030d18",
+  "digest": "sha256:d2649c8eb542e39b59e0dd88849b44211147394a48cdd0d53cc937d709139757",
   "leitor": 2,
   "lido": "sha256:9b57155a5c51a608e70a8e5c20781d9e87a9e434703aa724730dff674e030d18",
   "pastas": [
@@ -6613,7 +6603,7 @@
   "versao": "v8.0.0-ls96"
  },
  "lscr.io/linuxserver/manyfold:latest": {
-  "digest": "sha256:f1bc8b12afca96ab14e624f5739be823b2f15fce154276ebafa75af74223972d",
+  "digest": "sha256:6085f582203a5c419924abdcadc2bcae19ac34a359f55f0487d01a7499b8ca46",
   "leitor": 2,
   "lido": "sha256:f1bc8b12afca96ab14e624f5739be823b2f15fce154276ebafa75af74223972d",
   "pastas": [],
@@ -6624,7 +6614,7 @@
   "versao": "v0.156.0-ls181"
  },
  "lscr.io/linuxserver/mariadb:latest": {
-  "digest": "sha256:47ccee764b4749c5071013575333f5a24c50b0aba678179b3fd30637cbcce7ee",
+  "digest": "sha256:b08af57f55bc978acbbe211f82c6b343aaa4756a21caaea454efa9694b8dfa0d",
   "leitor": 2,
   "lido": "sha256:47ccee764b4749c5071013575333f5a24c50b0aba678179b3fd30637cbcce7ee",
   "pastas": [
@@ -6717,7 +6707,7 @@
   "versao": "v26.3-ls278"
  },
  "lscr.io/linuxserver/ombi:latest": {
-  "digest": "sha256:4c16d9946529cb8006d1ed77fd29795e49363c6051de98ab86ab3c51f1c3ec0f",
+  "digest": "sha256:d493ea6aeeb50f92e22c6c0c9ef70b630b0b2cc7446aa999b056631bb3c115cc",
   "leitor": 2,
   "lido": "sha256:4c16d9946529cb8006d1ed77fd29795e49363c6051de98ab86ab3c51f1c3ec0f",
   "pastas": [],
@@ -6742,7 +6732,7 @@
   "versao": "v10.0.0-ls79"
  },
  "lscr.io/linuxserver/oscam:latest": {
-  "digest": "sha256:d1ea9ea5889339267823420d639446b9e7eae495f7af3f91cf7bc770f18a50ac",
+  "digest": "sha256:9e21fb3ee7682a10ee314cec54d3048f4ad2f0c8a495a95ecc1b7d19b72eb4b9",
   "leitor": 2,
   "lido": "sha256:d1ea9ea5889339267823420d639446b9e7eae495f7af3f91cf7bc770f18a50ac",
   "pastas": [
@@ -6791,7 +6781,7 @@
   "versao": "5.2.3-ls267"
  },
  "lscr.io/linuxserver/piwigo:latest": {
-  "digest": "sha256:56f83ae35f071e4c0c56ec47d4699c75ae2c7fdec9987515c1b58f7c7ad91900",
+  "digest": "sha256:4748cfd16ee43816fbbf4f273eedc5c099c215ff18175e05f402b818e9987bc1",
   "leitor": 2,
   "lido": "sha256:56f83ae35f071e4c0c56ec47d4699c75ae2c7fdec9987515c1b58f7c7ad91900",
   "pastas": [
@@ -6806,7 +6796,7 @@
   "versao": "16.5.0-ls373"
  },
  "lscr.io/linuxserver/plex:latest": {
-  "digest": "sha256:67a0607a3f48c68bc88d6be7973b23cda4ee83abea72b62e9a234c9e14d6b0df",
+  "digest": "sha256:61b02a5581f539c418fd3aea890852ca35609ca8f47dba84283586cc168a1292",
   "leitor": 2,
   "lido": "sha256:67a0607a3f48c68bc88d6be7973b23cda4ee83abea72b62e9a234c9e14d6b0df",
   "pastas": [
@@ -6821,7 +6811,7 @@
   "versao": "1.43.6.11212-fa660d0cd-ls339"
  },
  "lscr.io/linuxserver/projectsend:latest": {
-  "digest": "sha256:5a916995eb46bff3e5d16b28a5d80c0cd40627569a187b189e23dd2cef24d044",
+  "digest": "sha256:52133586c5f7624fa3519514e6b3db33afd7daab1a9fccbbd73585fe5f0a00c4",
   "leitor": 2,
   "lido": "sha256:5a916995eb46bff3e5d16b28a5d80c0cd40627569a187b189e23dd2cef24d044",
   "pastas": [
@@ -6861,7 +6851,7 @@
   "versao": "0.5.0b3.dev102-ls270"
  },
  "lscr.io/linuxserver/qbittorrent:latest": {
-  "digest": "sha256:9bcd82a33cb07a1e22b132f3cc68bb3ac999442da8bed17728d5cf1f4b3eb5af",
+  "digest": "sha256:5f60c84225b8798b5e5d80773b5f9788858062ae925984be76718bea912f32a7",
   "leitor": 2,
   "lido": "sha256:9bcd82a33cb07a1e22b132f3cc68bb3ac999442da8bed17728d5cf1f4b3eb5af",
   "pastas": [
@@ -6889,7 +6879,7 @@
   "versao": "2.0.1-ls255"
  },
  "lscr.io/linuxserver/radarr:latest": {
-  "digest": "sha256:70ac2568d013c5dbdd19c4d44096aa21bf6bd4f72df1c0acbb5a032074b3ca3d",
+  "digest": "sha256:19c62708aa10459ab1a71261e0b3d4827f619a08a6b0d9b10deea854b587f25a",
   "leitor": 2,
   "lido": "sha256:70ac2568d013c5dbdd19c4d44096aa21bf6bd4f72df1c0acbb5a032074b3ca3d",
   "pastas": [
@@ -6902,7 +6892,7 @@
   "versao": "7.1.2.11103-ls332"
  },
  "lscr.io/linuxserver/raneto:latest": {
-  "digest": "sha256:396673c0a99475a462555a7476dd854113463534e29d32d3a3f9c4616ec015e6",
+  "digest": "sha256:cbbd5fde822b5ef5b56af1c0b43a173a983540a14e710113813767dfdfa45b8f",
   "leitor": 2,
   "lido": "sha256:396673c0a99475a462555a7476dd854113463534e29d32d3a3f9c4616ec015e6",
   "pastas": [
@@ -6942,7 +6932,7 @@
   "versao": "1.4.43dfsg-0ubuntu0.26.04.2-ls240"
  },
  "lscr.io/linuxserver/resilio-sync:latest": {
-  "digest": "sha256:4c20ed517d1126f7b26c233fe78041a9d64acfbd10db327f1020dd4c78f0f410",
+  "digest": "sha256:9f39edad00e724d36a242e1c3f7e977e29d118cc75f2af56520377fc036ae89a",
   "leitor": 2,
   "lido": "sha256:4c20ed517d1126f7b26c233fe78041a9d64acfbd10db327f1020dd4c78f0f410",
   "pastas": [
@@ -6984,7 +6974,7 @@
   "versao": "5.2.0-ls289"
  },
  "lscr.io/linuxserver/smokeping:latest": {
-  "digest": "sha256:5a5907841f4a4f5dae037e704f6a9a4483b1db8bf802e99db0c257c7b7ae76c9",
+  "digest": "sha256:c5f23a8d4ae609b02180a25d6b76f5667064f084ffdabb6aa98c06fd66d811a0",
   "leitor": 2,
   "lido": "sha256:5a5907841f4a4f5dae037e704f6a9a4483b1db8bf802e99db0c257c7b7ae76c9",
   "pastas": [
@@ -7011,7 +7001,7 @@
   "versao": "4.0.20.3014-ls11"
  },
  "lscr.io/linuxserver/speedtest-tracker:latest": {
-  "digest": "sha256:86d16096a03ec2c436c4b385d1567c240bf7618ee26b9aaa6bdbc1783c109c2a",
+  "digest": "sha256:a46e1e0869bfe4b793560218b82a31619e6f770b86808f0a4e4903d1960fb1a1",
   "leitor": 2,
   "lido": "sha256:86d16096a03ec2c436c4b385d1567c240bf7618ee26b9aaa6bdbc1783c109c2a",
   "pastas": [
@@ -7052,7 +7042,7 @@
   "versao": "v2.19.2-ls257"
  },
  "lscr.io/linuxserver/transmission:latest": {
-  "digest": "sha256:4b6f09cc5c6664182f957b8fa2096e80e56f53cc9fde2da6ea2ea10a848fd582",
+  "digest": "sha256:53e08c2847a9208e8b94c554d92c115b1b4f0c72a74918b980ed8e6b1471ed62",
   "leitor": 2,
   "lido": "sha256:4b6f09cc5c6664182f957b8fa2096e80e56f53cc9fde2da6ea2ea10a848fd582",
   "pastas": [
@@ -7094,7 +7084,7 @@
   "versao": "1.143.17232-ls304"
  },
  "lscr.io/linuxserver/webtop:latest": {
-  "digest": "sha256:911f82450d51c91453393b425e3b3d3ff24acbc2f2ca9b5a54901945d8c94ea6",
+  "digest": "sha256:449162be58ec3f60f0bc83b2f3c303d12c4bb5d780e65e091fcd6fed550ceb38",
   "leitor": 2,
   "lido": "sha256:911f82450d51c91453393b425e3b3d3ff24acbc2f2ca9b5a54901945d8c94ea6",
   "pastas": [
@@ -7108,7 +7098,7 @@
   "versao": "f5434e18-ls336"
  },
  "lscr.io/linuxserver/xbackbone:latest": {
-  "digest": "sha256:639864b7f050ba6d1beeef8d9e7f6b1ae38c8d397a7ca4101ea6b29c27f03c19",
+  "digest": "sha256:24ef167171a2e9f9929bbadf6ff38ad6e60c8e30859230bd9770cd2151e68c61",
   "leitor": 2,
   "lido": "sha256:639864b7f050ba6d1beeef8d9e7f6b1ae38c8d397a7ca4101ea6b29c27f03c19",
   "pastas": [
@@ -7146,9 +7136,9 @@
   "versao": ""
  },
  "machines/filestash:latest": {
-  "digest": "sha256:32c4731436cc90f35208010b51e01d25653222f602eb0151b133ef474d8180cf",
+  "digest": "sha256:59d1e489ae915e771aecb1c36a919a098c234b0f056e0552af8649c134c71530",
   "leitor": 2,
-  "lido": "sha256:32c4731436cc90f35208010b51e01d25653222f602eb0151b133ef474d8180cf",
+  "lido": "sha256:59d1e489ae915e771aecb1c36a919a098c234b0f056e0552af8649c134c71530",
   "pastas": [],
   "portas": [
    8334
@@ -7223,26 +7213,26 @@
   "versao": ""
  },
  "mauriceboe/trek:latest": {
-  "digest": "sha256:f65ad939cf6edc8528b5648bd065e554b252fc23a0664494fb891ecddceccf7d",
+  "digest": "sha256:80696f66e6df61a52632dfaac8f6b73053c6186943adb7e3d173de2af96669c7",
   "leitor": 2,
-  "lido": "sha256:f65ad939cf6edc8528b5648bd065e554b252fc23a0664494fb891ecddceccf7d",
+  "lido": "sha256:80696f66e6df61a52632dfaac8f6b73053c6186943adb7e3d173de2af96669c7",
   "pastas": [],
   "portas": [
    3000
   ],
   "usuario": "",
-  "versao": "5.3.0"
+  "versao": "5.3.1"
  },
  "mauricenino/dashdot:latest": {
-  "digest": "sha256:020db10d28a297ac8ed96e89a60eb9a975308922d40744374aa481aa172fd1eb",
+  "digest": "sha256:33bf157dc935d6361af47eac5c5e88b719fba94c79c5d9c6f0ebe3366b7142fd",
   "leitor": 2,
-  "lido": "sha256:020db10d28a297ac8ed96e89a60eb9a975308922d40744374aa481aa172fd1eb",
+  "lido": "sha256:33bf157dc935d6361af47eac5c5e88b719fba94c79c5d9c6f0ebe3366b7142fd",
   "pastas": [],
   "portas": [
    3001
   ],
   "usuario": "",
-  "versao": "8.0.0"
+  "versao": "8.0.1"
  },
  "mautic/mautic:latest": {
   "digest": "sha256:b163d05f9e87abff2696a948d23197699acaac0593a1a5cd9ca02ca872a2cb99",
@@ -7272,9 +7262,9 @@
   "versao": ""
  },
  "metabase/metabase:latest": {
-  "digest": "sha256:da29289d0ef13444c6e78384812dfc0f3190297e900b4367552970172ad67f9c",
+  "digest": "sha256:e82be28e3c79f87db204c1208f69572bbbe7f280d66ec56927a8548446590338",
   "leitor": 2,
-  "lido": "sha256:da29289d0ef13444c6e78384812dfc0f3190297e900b4367552970172ad67f9c",
+  "lido": "sha256:e82be28e3c79f87db204c1208f69572bbbe7f280d66ec56927a8548446590338",
   "pastas": [],
   "portas": [
    3000
@@ -7294,13 +7284,13 @@
   "versao": ""
  },
  "misskey/misskey:latest": {
-  "digest": "sha256:b8ab7fe234c70c4f43db6c615e296a1cea388fb050430dd7cb980f2793f87db6",
+  "digest": "sha256:298bf930aa2dda37a44f940adb991c605f13cfb3fc0dcd57933ad2182dd94409",
   "leitor": 2,
-  "lido": "sha256:b8ab7fe234c70c4f43db6c615e296a1cea388fb050430dd7cb980f2793f87db6",
+  "lido": "sha256:298bf930aa2dda37a44f940adb991c605f13cfb3fc0dcd57933ad2182dd94409",
   "pastas": [],
   "portas": [],
   "usuario": "misskey",
-  "versao": "2026.12.0"
+  "versao": "2026.12.1"
  },
  "mongo:latest": {
   "digest": "sha256:798193aa1672bb8afd04afd2d1cca5db88e9f2f4a269215e984fbb9ecebcdee5",
@@ -7399,15 +7389,15 @@
   "versao": ""
  },
  "netdata/netdata:latest": {
-  "digest": "sha256:268fe4fb79cd50a07be2c43bbee2f9d2a07cf4fa4f207bf45217e35f9e77fde7",
+  "digest": "sha256:99b36a6e55368d2734a15bf36af9c400f9ae87c2007b5d78b5ee566039eaa5d1",
   "leitor": 2,
-  "lido": "sha256:268fe4fb79cd50a07be2c43bbee2f9d2a07cf4fa4f207bf45217e35f9e77fde7",
+  "lido": "sha256:99b36a6e55368d2734a15bf36af9c400f9ae87c2007b5d78b5ee566039eaa5d1",
   "pastas": [],
   "portas": [
    19999
   ],
   "usuario": "",
-  "versao": "v2.13.0-907-nightly"
+  "versao": "v2.13.0-970-nightly"
  },
  "nextcloud:latest": {
   "digest": "sha256:8c1f902eaa3790823facb734357a6697d606ef483a19a9db2b4999635085cfe1",
@@ -7480,9 +7470,9 @@
   "versao": ""
  },
  "nocobase/nocobase:latest": {
-  "digest": "sha256:1e2b31e44161dd95b51d022c25ea69d893a6fc5dd22318936eebd754a56924d2",
+  "digest": "sha256:026a0a3e10c98251b1e2e4ba7087ba199abd941a70310e64d1154ab6ef68c692",
   "leitor": 2,
-  "lido": "sha256:1e2b31e44161dd95b51d022c25ea69d893a6fc5dd22318936eebd754a56924d2",
+  "lido": "sha256:026a0a3e10c98251b1e2e4ba7087ba199abd941a70310e64d1154ab6ef68c692",
   "pastas": [],
   "portas": [],
   "usuario": "",
@@ -7537,9 +7527,9 @@
   "versao": ""
  },
  "odoo:latest": {
-  "digest": "sha256:6db78f0b6876775dca62bd693b847e589b0c6b9c49ff5dea3a805c0f614d0655",
+  "digest": "sha256:839a056252415d56c130ac520c2fdb0cca2d851ad6c9d5f5eccce94f047aa5be",
   "leitor": 2,
-  "lido": "sha256:6db78f0b6876775dca62bd693b847e589b0c6b9c49ff5dea3a805c0f614d0655",
+  "lido": "sha256:839a056252415d56c130ac520c2fdb0cca2d851ad6c9d5f5eccce94f047aa5be",
   "pastas": [
    "/mnt/extra-addons",
    "/var/lib/odoo"
@@ -7589,9 +7579,9 @@
   "versao": "9.1.2"
  },
  "openemr/openemr:latest": {
-  "digest": "sha256:43207f8b3107a30453eea05c86cce0ba5ed754d9317a7a1e28fe4cd1b3986fed",
+  "digest": "sha256:a04808a1af499a946c910236b8cae5854bfba1b907c75c725162e49959505db7",
   "leitor": 2,
-  "lido": "sha256:43207f8b3107a30453eea05c86cce0ba5ed754d9317a7a1e28fe4cd1b3986fed",
+  "lido": "sha256:a04808a1af499a946c910236b8cae5854bfba1b907c75c725162e49959505db7",
   "pastas": [
    "/etc/letsencrypt/",
    "/etc/ssl"
@@ -7708,9 +7698,9 @@
   "versao": ""
  },
  "owncloud/server:latest": {
-  "digest": "sha256:da7a0f709f8a4d9452c9f301935661a522529f3c6bec98d830d5ff5d4a234ccb",
+  "digest": "sha256:199a7aed6e4339da02cdd6d100ba8bd9614186fd3d83482b9e0bf3f02f5a2f2f",
   "leitor": 2,
-  "lido": "sha256:da7a0f709f8a4d9452c9f301935661a522529f3c6bec98d830d5ff5d4a234ccb",
+  "lido": "sha256:199a7aed6e4339da02cdd6d100ba8bd9614186fd3d83482b9e0bf3f02f5a2f2f",
   "pastas": [
    "/mnt/data"
   ],
@@ -7839,15 +7829,15 @@
   "versao": "2026.12.0"
  },
  "pocketid/pocket-id:latest": {
-  "digest": "sha256:a8ea109244b62dec1384f70715ba6a9b1a3a155f86c6bcf8792a08915f85611d",
+  "digest": "sha256:020da8d8b8c851c068fde0aa57940dd4cf85570d0970288fe6b838870b54b72b",
   "leitor": 2,
-  "lido": "sha256:a8ea109244b62dec1384f70715ba6a9b1a3a155f86c6bcf8792a08915f85611d",
+  "lido": "sha256:020da8d8b8c851c068fde0aa57940dd4cf85570d0970288fe6b838870b54b72b",
   "pastas": [],
   "portas": [
    1411
   ],
   "usuario": "65532:65532",
-  "versao": "3.4.0"
+  "versao": "3.5.0"
  },
  "pomerium/pomerium:latest": {
   "digest": "sha256:640d7a664424f34827b88309800043fa2cb16c3c5839ced7cb30a55ce2bf01b7",
@@ -7859,9 +7849,9 @@
   "versao": "0.34.4"
  },
  "portabase/portabase:latest": {
-  "digest": "sha256:ff2ac73a5934c8a00d1e43f58cc7c68563705a998938f1378b0488b592d5fa10",
+  "digest": "sha256:130403fc0fc2ad74b15c574d723f0565404048a0ae4e6c1c06bd4ef29591f500",
   "leitor": 2,
-  "lido": "sha256:ff2ac73a5934c8a00d1e43f58cc7c68563705a998938f1378b0488b592d5fa10",
+  "lido": "sha256:130403fc0fc2ad74b15c574d723f0565404048a0ae4e6c1c06bd4ef29591f500",
   "pastas": [],
   "portas": [
    80
@@ -7921,9 +7911,9 @@
   "versao": ""
  },
  "privatebin/nginx-fpm-alpine:latest": {
-  "digest": "sha256:bbfac6c86b0af050d7a8c3706ed21c9adf3e1ff792e3f790f683f279f682e47c",
+  "digest": "sha256:e2a891654b069506fa994909f47fc1f35392c5c518cee0185ec079f1878ff3f2",
   "leitor": 2,
-  "lido": "sha256:bbfac6c86b0af050d7a8c3706ed21c9adf3e1ff792e3f790f683f279f682e47c",
+  "lido": "sha256:e2a891654b069506fa994909f47fc1f35392c5c518cee0185ec079f1878ff3f2",
   "pastas": [
    "/run",
    "/srv/data",
@@ -8014,9 +8004,9 @@
   "versao": "v0.9.3"
  },
  "rabbitmq:latest": {
-  "digest": "sha256:adbc4978c0a963c7318bae4ba862473c9ed50d0383c647d27ee22de5af5e13e8",
+  "digest": "sha256:af3a0072cf55bac9745554d5655efd2fe88ee796757977040f09b85f5f2bbf62",
   "leitor": 2,
-  "lido": "sha256:adbc4978c0a963c7318bae4ba862473c9ed50d0383c647d27ee22de5af5e13e8",
+  "lido": "sha256:af3a0072cf55bac9745554d5655efd2fe88ee796757977040f09b85f5f2bbf62",
   "pastas": [
    "/var/lib/rabbitmq"
   ],
@@ -8090,15 +8080,15 @@
   "versao": ""
  },
  "revenz/fileflows:latest": {
-  "digest": "sha256:13f9515294807a7c5bb715ed5dc83040086d97ab9952b0ee04996e9864526d55",
+  "digest": "sha256:cd4b2126f0467091bfea64523833ccab097bffd1678b998d516a505332847530",
   "leitor": 2,
-  "lido": "sha256:13f9515294807a7c5bb715ed5dc83040086d97ab9952b0ee04996e9864526d55",
+  "lido": "sha256:cd4b2126f0467091bfea64523833ccab097bffd1678b998d516a505332847530",
   "pastas": [],
   "portas": [
    5000
   ],
   "usuario": "",
-  "versao": "26.12.3.9081"
+  "versao": "26.12.4.9117"
  },
  "rocketchat/rocket.chat:latest": {
   "digest": "sha256:1c6164e0587097b6942d4f4aae32150775cfa18d1b2508e24b195fca08a9cc4b",
@@ -8129,9 +8119,9 @@
   "versao": "v1.44.3"
  },
  "rssbridge/rss-bridge:latest": {
-  "digest": "sha256:7c100c137370b3f958007a7d5ec0827bfd4fea23260b53efa593ec47763b0a54",
+  "digest": "sha256:a7e7e03816b19b18a852ff1a38a5c211df45663427da97b22e323bc8df6445e3",
   "leitor": 2,
-  "lido": "sha256:7c100c137370b3f958007a7d5ec0827bfd4fea23260b53efa593ec47763b0a54",
+  "lido": "sha256:a7e7e03816b19b18a852ff1a38a5c211df45663427da97b22e323bc8df6445e3",
   "pastas": [],
   "portas": [
    80
@@ -8163,9 +8153,9 @@
   "versao": ""
  },
  "samuel19982/podfetch:latest": {
-  "digest": "sha256:e5c7abc9cde453af2b372cc557929ba070294bbf473854ea347ef962451741d4",
+  "digest": "sha256:934282e736d1e815826b1ca15bafac596a8c8040d97202c75d9f0002fd6ff3e2",
   "leitor": 2,
-  "lido": "sha256:e5c7abc9cde453af2b372cc557929ba070294bbf473854ea347ef962451741d4",
+  "lido": "sha256:934282e736d1e815826b1ca15bafac596a8c8040d97202c75d9f0002fd6ff3e2",
   "pastas": [],
   "portas": [
    8000
@@ -8199,9 +8189,9 @@
   "versao": ""
  },
  "searxng/searxng:latest": {
-  "digest": "sha256:65fbc80818551d6709ec3e231a4c33fa10fa51102be750fae1cffa0f5d29103b",
+  "digest": "sha256:98cd9865379b7e9140baffe5f2f6682a707ace5360c1f8dc4b47ae94f3790fa8",
   "leitor": 2,
-  "lido": "sha256:65fbc80818551d6709ec3e231a4c33fa10fa51102be750fae1cffa0f5d29103b",
+  "lido": "sha256:98cd9865379b7e9140baffe5f2f6682a707ace5360c1f8dc4b47ae94f3790fa8",
   "pastas": [
    "/etc/searxng",
    "/var/cache/searxng"
@@ -8210,7 +8200,7 @@
    8080
   ],
   "usuario": "",
-  "versao": "2026.12.26-34c191342"
+  "versao": "2026.12.29-66aa12c6f"
  },
  "selfhostedpro/yacht:latest": {
   "digest": "sha256:3ad42381ff110f19e38ca80696488517a99e252932a6b2e2c8d5e099df6c6013",
@@ -8237,9 +8227,9 @@
   "versao": "v2.20.26"
  },
  "shaarli/shaarli:latest": {
-  "digest": "sha256:a3cb36d7a94c3122d4cb50a39d80ac7fd66ddfe2a39bb81962fe9c9617b89c70",
+  "digest": "sha256:e982a2630cbf20badac97feccf4638b9849abd36f7a648f58dc085debf5c53fb",
   "leitor": 2,
-  "lido": "sha256:a3cb36d7a94c3122d4cb50a39d80ac7fd66ddfe2a39bb81962fe9c9617b89c70",
+  "lido": "sha256:e982a2630cbf20badac97feccf4638b9849abd36f7a648f58dc085debf5c53fb",
   "pastas": [
    "/var/www/shaarli/cache",
    "/var/www/shaarli/data"
@@ -8251,9 +8241,9 @@
   "versao": ""
  },
  "shaneisrael/fireshare:latest": {
-  "digest": "sha256:b146f1ac5ab5b04c7edfe8d7bfb04235e4413cf788b52385d2456a93e4858d55",
+  "digest": "sha256:b149db0da37a5b5feb216b806a7425a0b6db0afe9d0abde99c46905406e0f613",
   "leitor": 2,
-  "lido": "sha256:b146f1ac5ab5b04c7edfe8d7bfb04235e4413cf788b52385d2456a93e4858d55",
+  "lido": "sha256:b149db0da37a5b5feb216b806a7425a0b6db0afe9d0abde99c46905406e0f613",
   "pastas": [],
   "portas": [
    80,
@@ -8263,18 +8253,18 @@
   "versao": ""
  },
  "signoz/signoz:latest": {
-  "digest": "sha256:9317fbd5fbb253dbba1e0d8335132165b4e6c2de9fc475a2820f3d24b4f66077",
+  "digest": "sha256:1becf39fe9d8103765ded9cb5ef8d75de314d04339a18c740e6b7b43e57f76e0",
   "leitor": 2,
-  "lido": "sha256:9317fbd5fbb253dbba1e0d8335132165b4e6c2de9fc475a2820f3d24b4f66077",
+  "lido": "sha256:1becf39fe9d8103765ded9cb5ef8d75de314d04339a18c740e6b7b43e57f76e0",
   "pastas": [],
   "portas": [],
   "usuario": "",
   "versao": ""
  },
  "sinamics/ztnet:latest": {
-  "digest": "sha256:5253bb77caf5508c8620d234b592008c9d68fe9cc556eb06b7beed97acbb46ec",
+  "digest": "sha256:52a83c922823b055ab653f1d148384697977cd461d4b2327e7cbba711cacc1f3",
   "leitor": 2,
-  "lido": "sha256:5253bb77caf5508c8620d234b592008c9d68fe9cc556eb06b7beed97acbb46ec",
+  "lido": "sha256:52a83c922823b055ab653f1d148384697977cd461d4b2327e7cbba711cacc1f3",
   "pastas": [],
   "portas": [
    3000
@@ -8371,9 +8361,9 @@
   "versao": "24.04"
  },
  "stalwartlabs/stalwart:latest": {
-  "digest": "sha256:387e8b7a1ff8b51356c67b7f9df2e4832d6f9015ed17237324a5d0207619028a",
+  "digest": "sha256:268bd7156574885e3ef61bda9875a3cf264210461a006930543af978854c1353",
   "leitor": 2,
-  "lido": "sha256:387e8b7a1ff8b51356c67b7f9df2e4832d6f9015ed17237324a5d0207619028a",
+  "lido": "sha256:268bd7156574885e3ef61bda9875a3cf264210461a006930543af978854c1353",
   "pastas": [
    "/etc/stalwart",
    "/var/lib/stalwart"
@@ -8391,7 +8381,7 @@
    8080
   ],
   "usuario": "stalwart",
-  "versao": "v1.3"
+  "versao": "v1.4"
  },
  "stirlingtools/stirling-pdf:latest": {
   "digest": "sha256:140fb187a1a4d6b3fc2d10713c24c52eced6f0898743ce277a77d14ca57d8667",
@@ -8471,9 +8461,9 @@
   "versao": ""
  },
  "teableio/teable:latest": {
-  "digest": "sha256:bcbfb2cdfe536032a69a3edae2c5ab725615f175006119f675b5cf6109012aae",
+  "digest": "sha256:ac9d70487db6bc38c8079dbb4590a40b2a5f48d186de8b1fcd18db1a1d7ffb34",
   "leitor": 2,
-  "lido": "sha256:bcbfb2cdfe536032a69a3edae2c5ab725615f175006119f675b5cf6109012aae",
+  "lido": "sha256:ac9d70487db6bc38c8079dbb4590a40b2a5f48d186de8b1fcd18db1a1d7ffb34",
   "pastas": [],
   "portas": [
    3000
@@ -8482,9 +8472,9 @@
   "versao": ""
  },
  "teampass/teampass:latest": {
-  "digest": "sha256:ef6aa76dafdd88c00d8a1e3c103a38c659cf0e42b3cb939ec59961327bff926c",
+  "digest": "sha256:3cb6c11ddcf7c47039766844ccc60be6700278e9f32ceccac64b85955e0ab9ec",
   "leitor": 2,
-  "lido": "sha256:ef6aa76dafdd88c00d8a1e3c103a38c659cf0e42b3cb939ec59961327bff926c",
+  "lido": "sha256:3cb6c11ddcf7c47039766844ccc60be6700278e9f32ceccac64b85955e0ab9ec",
   "pastas": [
    "/var/www/html/secrets",
    "/var/www/html/storage/config",
@@ -8497,7 +8487,7 @@
    9000
   ],
   "usuario": "",
-  "versao": "3.2.5.2"
+  "versao": "3.2.5.3"
  },
  "telegraf:latest": {
   "digest": "sha256:ee9a722c3624091e0cd106ebcd3197924d5f54c329f9011c3a392abf96790c6e",
@@ -8522,9 +8512,9 @@
   "versao": "v4.6.0"
  },
  "tolgee/tolgee:latest": {
-  "digest": "sha256:a85fb9aa173bff5ceaff27477e4d31620fa606f07cd745a87706a76c7f0ae831",
+  "digest": "sha256:ff34bf67664b982a36523b3baa9f2db1e15cde66f6c329ca875525a34594f87f",
   "leitor": 2,
-  "lido": "sha256:a85fb9aa173bff5ceaff27477e4d31620fa606f07cd745a87706a76c7f0ae831",
+  "lido": "sha256:ff34bf67664b982a36523b3baa9f2db1e15cde66f6c329ca875525a34594f87f",
   "pastas": [
    "/data",
    "/var/lib/postgresql/data"
@@ -8550,9 +8540,9 @@
   "versao": ""
  },
  "tomsquest/docker-radicale:latest": {
-  "digest": "sha256:7652d33aac0f9c7c7788d70ff1dba5e2f6eb43c5401c2c07031b55cdbc0f0a9f",
+  "digest": "sha256:58fcb5d41f655878e664dddae4c02c0ef38d62efee741140384fd660ee341a10",
   "leitor": 2,
-  "lido": "sha256:7652d33aac0f9c7c7788d70ff1dba5e2f6eb43c5401c2c07031b55cdbc0f0a9f",
+  "lido": "sha256:58fcb5d41f655878e664dddae4c02c0ef38d62efee741140384fd660ee341a10",
   "pastas": [
    "/config",
    "/data"
@@ -8595,9 +8585,9 @@
   "versao": "v0.109.0"
  },
  "twinproduction/gatus:latest": {
-  "digest": "sha256:380c038daf304e29296a0a943b4e5da7b9e678bb28b6a2bef68df5bda44bbf05",
+  "digest": "sha256:760acae3414309dc112ec033207e3c75bdcde333a5265c8cd2468fe9e70e834a",
   "leitor": 2,
-  "lido": "sha256:380c038daf304e29296a0a943b4e5da7b9e678bb28b6a2bef68df5bda44bbf05",
+  "lido": "sha256:760acae3414309dc112ec033207e3c75bdcde333a5265c8cd2468fe9e70e834a",
   "pastas": [],
   "portas": [
    8080
@@ -8606,9 +8596,9 @@
   "versao": ""
  },
  "unsloth/unsloth:latest": {
-  "digest": "sha256:6d46c3f319cd300e6193ab4d5beda72933d42a61d44d3f8ac6e9856054ea6cb7",
+  "digest": "sha256:dfa7285612ce7ed42df470d0837b78471281a33a670e5c4bde7e1c7ba03ed039",
   "leitor": 2,
-  "lido": "sha256:6d46c3f319cd300e6193ab4d5beda72933d42a61d44d3f8ac6e9856054ea6cb7",
+  "lido": "sha256:dfa7285612ce7ed42df470d0837b78471281a33a670e5c4bde7e1c7ba03ed039",
   "pastas": [],
   "portas": [
    22,
@@ -8692,9 +8682,9 @@
   "versao": ""
  },
  "verdaccio/verdaccio:latest": {
-  "digest": "sha256:246ec50392b5c89f78fd1b8670d047d264ee1ea392963b1b970309e57ece8b5a",
+  "digest": "sha256:066adb1fff3cb19118d2a67165f59b12cf32b2d54fbe23b67f657dc65c9ed7d3",
   "leitor": 2,
-  "lido": "sha256:246ec50392b5c89f78fd1b8670d047d264ee1ea392963b1b970309e57ece8b5a",
+  "lido": "sha256:066adb1fff3cb19118d2a67165f59b12cf32b2d54fbe23b67f657dc65c9ed7d3",
   "pastas": [
    "/verdaccio/storage"
   ],
@@ -8702,7 +8692,7 @@
    4873
   ],
   "usuario": "10001",
-  "versao": "7.2.0"
+  "versao": "7.2.1"
  },
  "vernemq/vernemq:latest": {
   "digest": "sha256:d731e5c71c81dd664c07ea1a92c649e52ce50db83f769f80df7ced300a0bcb9e",
@@ -8746,9 +8736,9 @@
   "versao": "2.9.1"
  },
  "voidauth/voidauth:latest": {
-  "digest": "sha256:f8cdc998e0f3dc1e010ca9e9d9e2c03072c70662b936b4ffdd525831c94df1ee",
+  "digest": "sha256:1b5f58ace8b621146537d7353035431d41f88f73849d63648311d64d5840303b",
   "leitor": 2,
-  "lido": "sha256:f8cdc998e0f3dc1e010ca9e9d9e2c03072c70662b936b4ffdd525831c94df1ee",
+  "lido": "sha256:1b5f58ace8b621146537d7353035431d41f88f73849d63648311d64d5840303b",
   "pastas": [
    "/app/config",
    "/app/db"
@@ -8758,7 +8748,7 @@
    3890
   ],
   "usuario": "0:0",
-  "versao": "1.19.6"
+  "versao": "1.19.8"
  },
  "wahyd4/aria2-ui:latest": {
   "digest": "sha256:a0045f84030fa54720a7be3be76d1a05581bfa72c6475ca629eb72c4720b392d",
@@ -8855,9 +8845,9 @@
   "versao": "v3.70.0"
  },
  "xwiki:latest": {
-  "digest": "sha256:eada00e8c7cf68a2f3d9dda80880515b185c731311d6b063eb67f3a76e4de059",
+  "digest": "sha256:9ca810911452b54864d374c926f74c656bf880bfb10ca6d934e56a60a6ee0bee",
   "leitor": 2,
-  "lido": "sha256:eada00e8c7cf68a2f3d9dda80880515b185c731311d6b063eb67f3a76e4de059",
+  "lido": "sha256:9ca810911452b54864d374c926f74c656bf880bfb10ca6d934e56a60a6ee0bee",
   "pastas": [
    "/usr/local/xwiki"
   ],
@@ -8881,13 +8871,13 @@
   "versao": ""
  },
  "zammad/zammad:latest": {
-  "digest": "sha256:475076eec00ed4a19c6d6d2df44b60e3139d5769c26a8ac70534ff502dcde931",
+  "digest": "sha256:f7b0a63ceec736dc3cd36136db039ae9ca02c3e118c3b5efd3e344c605b7464b",
   "leitor": 2,
-  "lido": "sha256:475076eec00ed4a19c6d6d2df44b60e3139d5769c26a8ac70534ff502dcde931",
+  "lido": "sha256:f7b0a63ceec736dc3cd36136db039ae9ca02c3e118c3b5efd3e344c605b7464b",
   "pastas": [],
   "portas": [],
   "usuario": "1000:1000",
-  "versao": "sha-8849598-amd64"
+  "versao": "sha-48e591b-amd64"
  },
  "zedeus/nitter:latest": {
   "digest": "sha256:8ca440fa51d8ce4618d51a6341dabbce784407025e2531343c36e540e0e3c4ba",
@@ -8932,14 +8922,14 @@
   "versao": ""
  },
  "zwavejs/zwave-js-ui:latest": {
-  "digest": "sha256:3cb6d586b87213e376a91705ad0ad1bbf22e30189e2e26c63e3aadfce79b2f5e",
+  "digest": "sha256:d542105530f3a49e3ae293a85915fcd9f04852e2a15af73c5a2d95c84a25deda",
   "leitor": 2,
-  "lido": "sha256:3cb6d586b87213e376a91705ad0ad1bbf22e30189e2e26c63e3aadfce79b2f5e",
+  "lido": "sha256:d542105530f3a49e3ae293a85915fcd9f04852e2a15af73c5a2d95c84a25deda",
   "pastas": [],
   "portas": [
    8091
   ],
   "usuario": "",
-  "versao": "11.28.1"
+  "versao": "11.29.0"
  }
 }
