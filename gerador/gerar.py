@@ -145,7 +145,7 @@ def entry(base: dict, source: dict, origin: str, state: dict, summary: str) -> d
     app = {**base, "origin": origin, "icon": icon_url(base)}
     if summary:
         app["summary"] = summary
-    for key in ("description", "suggest", "defaults", "user", "screenshots", "needs"):
+    for key in ("description", "suggest", "defaults", "user", "screenshots", "needs", "networks", "labels"):
         if source.get(key) not in (None, [], {}, ""):
             app[key] = source[key]
     if not source.get("image") or state.get("falhas", 0) >= MAX_FAILURES:
